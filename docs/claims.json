@@ -12,7 +12,9 @@
       "verdict": "An inference, with no public demonstration. The NSA document does not say any algorithm is broken, and the NSA has not confirmed this reading.",
       "caveats": [
         "The advisory tells readers to flag elliptic curves other than P-384 and P-521, and points to RSA-3072 or P-384 for roots of trust.",
-        "Cloudflare's chief executive told engineers to assume anything using RSA or elliptic curves is at risk. That is a precaution, not a claim of a break."
+        "Cloudflare's chief executive told engineers to assume anything using RSA or elliptic curves is at risk. That is a precaution, not a claim of a break.",
+        "The NSA said AI companies had disclosed discoveries that affect some encryption in use, The Next Web reported. It did not name the companies or describe the findings.",
+        "The NSA, CISA and the White House cyber office say the discoveries pose no immediate and widespread threat, according to The Next Web."
       ],
       "pushback": [],
       "sources": [
@@ -154,7 +156,8 @@
         { "label": "The Next Web: what is public and what is missing", "url": "https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge" }
       ],
       "history": [
-        { "date": "2026-11-20", "status": "review", "note": "Paper and Lean formalisation posted on GitHub." }
+        { "date": "2026-11-20", "status": "review", "note": "Paper and Lean formalisation posted on GitHub." },
+        { "date": "2026-12-04", "status": "review", "note": "Re-checked. The repository's README still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt." }
       ]
     },
     {
