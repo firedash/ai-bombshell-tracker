@@ -14,16 +14,22 @@
         "The advisory tells readers to flag elliptic curves other than P-384 and P-521, and points to RSA-3072 or P-384 for roots of trust.",
         "Cloudflare's chief executive told engineers to assume anything using RSA or elliptic curves is at risk. That is a precaution, not a claim of a break.",
         "The NSA said AI companies had disclosed discoveries that affect some encryption in use, The Next Web reported. It did not name the companies or describe the findings.",
-        "The NSA, CISA and the White House cyber office say the discoveries pose no immediate and widespread threat, according to The Next Web."
+        "The NSA, CISA and the White House cyber office say the discoveries pose no immediate and widespread threat, according to The Next Web.",
+        "Fortune's reports on the advisory quote several cryptographers and no official source saying a deployed standard is broken. Neither report mentions P-256 or Curve25519.",
+        "Cloudflare wrote that amid rumours about RSA, elliptic curves and lattices, \"nothing indicates a practical threat\". It also moved its own post-quantum target from 2029 to 2027."
       ],
       "pushback": [],
       "sources": [
         { "label": "Filippo Valsorda: his reading of the advisory", "url": "https://words.filippo.io/nsa-advisory/" },
         { "label": "NSA: Immediate Actions to Push Toward Post-Quantum (PDF)", "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" },
-        { "label": "The Next Web: what the advisory says and does not say", "url": "https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin" }
+        { "label": "The Next Web: what the advisory says and does not say", "url": "https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin" },
+        { "label": "Fortune: the NSA statement and cryptographers' reactions", "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/" },
+        { "label": "Fortune: the joint statement by eight tech companies", "url": "https://fortune.com/2026/12/03/big-tech-nsa-post-quantum-encryption-warning-ai-anthropic-cloudflare/" },
+        { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" }
       ],
       "history": [
-        { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." }
+        { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." },
+        { "date": "2026-12-04", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of a break of 256-bit curves was found. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement urging a faster move to stronger encryption, Fortune reported, without saying what each company disclosed." }
       ]
     },
     {
@@ -38,7 +44,8 @@
       "caveats": [
         "Musk replied to the post saying he had heard this from a few people. He gave no source.",
         "Scott Aaronson, whose blog comments fed the rumour, says he never confirmed an RSA break and did not know what the labs' results were.",
-        "The NSA advisory of early December still allows 2048-bit RSA for legacy systems, according to The Next Web."
+        "The NSA advisory of early December still allows 2048-bit RSA for legacy systems, according to The Next Web.",
+        "Cloudflare wrote that amid rumours about RSA, elliptic curves and lattices, \"nothing indicates a practical threat\"."
       ],
       "pushback": [
         { "who": "Steven Murdoch, University College London", "said": "the published result is not about RSA.", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
@@ -47,7 +54,8 @@
         { "label": "Fortune: the rumour and what was actually published", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" },
         { "label": "The Next Web: Aaronson's comments on cryptography rumours", "url": "https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours" },
         { "label": "Scott Aaronson: blog post", "url": "https://scottaaronson.blog/?p=10379" },
-        { "label": "Is RSA Broken Yet? A longer explainer", "url": "https://firedash.github.io/is-rsa-broken-yet/" }
+        { "label": "Is RSA Broken Yet? A longer explainer", "url": "https://firedash.github.io/is-rsa-broken-yet/" },
+        { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" }
       ],
       "history": [
         { "date": "2026-11-25", "status": "unverified", "note": "Scott Aaronson writes that AI labs hold one or more bombshells in cryptography, without knowing what they are." },
@@ -67,7 +75,9 @@
       "caveats": [
         "Against the real standards the attack needs vastly more computation than the best older attacks, which were already far out of reach. The review group calls the scale galactic.",
         "It needs large quantum computers that do not exist.",
-        "The review group expects the attack to be improved, and advises continuing the move to post-quantum cryptography."
+        "The review group expects the attack to be improved, and advises continuing the move to post-quantum cryptography.",
+        "Christopher Peikert of the University of Michigan told Fortune that Anthropic found no improved attack against the standards NIST adopted.",
+        "Cloudflare estimates a straightforward implementation would need at least billions of logical qubits. Its post does not say it reviewed the mathematics itself."
       ],
       "pushback": [
         { "who": "Ben Recht", "said": "the papers did not justify an embargo.", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
@@ -75,10 +85,13 @@
       "sources": [
         { "label": "Anthropic: the four papers", "url": "https://github.com/anthropics/formal-math/tree/main/lattices" },
         { "label": "Cryptography Incident Review Group: statement", "url": "https://cirg.org/statements/1/" },
-        { "label": "Fortune: coverage with outside cryptographers", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
+        { "label": "Fortune: coverage with outside cryptographers", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" },
+        { "label": "Fortune: named cryptographers on the result", "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/" },
+        { "label": "Cloudflare: why the standards are still considered safe", "url": "https://blog.cloudflare.com/pq-is-still-safe/" }
       ],
       "history": [
-        { "date": "2026-11-30", "status": "substantiated", "note": "Papers published. The independent review group's statement the same day confirms the result and its limits." }
+        { "date": "2026-11-30", "status": "substantiated", "note": "Papers published. The independent review group's statement the same day confirms the result and its limits." },
+        { "date": "2026-12-04", "status": "substantiated", "note": "Re-checked. Cryptographers quoted by Fortune on December 2, including Christopher Peikert and Vadim Lyubashevsky, describe the result as real and far from a practical attack. No retraction or error was found." }
       ]
     },
     {
@@ -115,12 +128,14 @@
         "The proof exists only as Lean code. Mathematicians, including its author, cannot yet explain how it works.",
         "The Clay Mathematics Institute has moved the problem from unsolved to active, The Register reported. It has not accepted it as solved.",
         "The note also claims the generalised Riemann hypothesis. The certified scope covers Dirichlet L-functions only.",
-        "Alpöge later said the \"250,000+ pages\" figure in his note was a joke."
+        "Alpöge later said the \"250,000+ pages\" figure in his note was a joke.",
+        "A critique by J. L. Nielsen says the proof is empty because a geometry predicate in the Lean code is defined as always true. Two independent audits confirm the predicate is there and say this does not by itself invalidate a proof the Lean kernel accepts. Neither audit read the mathematics, and one says plainly that it is not a certification of the proof."
       ],
       "pushback": [
         { "who": "Brian Conrad, Stanford", "said": "releasing a proof its author does not fully understand is \"completely outrageous\".", "url": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean" },
         { "who": "Association for Human Mathematics", "said": "no human being can reasonably claim to understand the document.", "url": "https://www.ahmath.org/statements" },
-        { "who": "Kevin Buzzard", "said": "nobody yet understands what the proof shows.", "url": "https://thenextweb.com/news/alpoge-250000-page-riemann-proof-figure-joke-lean-clay-active" }
+        { "who": "Kevin Buzzard", "said": "nobody yet understands what the proof shows.", "url": "https://thenextweb.com/news/alpoge-250000-page-riemann-proof-figure-joke-lean-clay-active" },
+        { "who": "J. L. Nielsen, Center for Topological Physics", "said": "the formalisation fails because its geometric witnesses are trivially true and several equalities hold by definition, as summarised in Eryk Schiller's audit.", "url": "https://arxiv.org/abs/2611.37492" }
       ],
       "sources": [
         { "label": "Levent Alpöge: four-page note (PDF)", "url": "https://alpo.ge/remark.pdf" },
@@ -128,12 +143,16 @@
         { "label": "Andrew Sutherland, MIT: independent compile record", "url": "https://math.mit.edu/~drew/grh/" },
         { "label": "The Next Web: the claim and first reactions", "url": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean" },
         { "label": "The Next Web: the certification", "url": "https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude" },
-        { "label": "The Next Web: the page-count joke and the Clay Institute's status", "url": "https://thenextweb.com/news/alpoge-250000-page-riemann-proof-figure-joke-lean-clay-active" }
+        { "label": "The Next Web: the page-count joke and the Clay Institute's status", "url": "https://thenextweb.com/news/alpoge-250000-page-riemann-proof-figure-joke-lean-clay-active" },
+        { "label": "Eryk Schiller, HES-SO Geneva: independent build and audit of Nielsen's objection (arXiv preprint)", "url": "https://arxiv.org/abs/2611.37492" },
+        { "label": "Zijian Zeng, UCSI University: audit of Nielsen's objection", "url": "https://github.com/ArtificialZeng/Riemann-hypothesis-Auditing" },
+        { "label": "Scientific American: the certification and Sutherland's compile", "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/" }
       ],
       "history": [
         { "date": "2026-11-20", "status": "review", "note": "Alpöge posts the note and the Lean code. Andrew Sutherland compiles the code independently the same day." },
         { "date": "2026-11-21", "status": "substantiated", "note": "The Lean organisation and the Mathlib Initiative jointly certify the statement and the proof as correct." },
-        { "date": "2026-11-24", "status": "substantiated", "note": "The Clay Institute is reported to list the problem as active, not solved." }
+        { "date": "2026-11-24", "status": "substantiated", "note": "The Clay Institute is reported to list the problem as active, not solved." },
+        { "date": "2026-12-04", "status": "substantiated", "note": "Recorded J. L. Nielsen's objection that a geometry predicate in the Lean code is always true. Audits by Eryk Schiller (preprint of November 27) and Zijian Zeng (November 23) confirm the predicate exists but find the theorem still has the type of Mathlib's Riemann hypothesis and uses only the three standard axioms. The certification has not been withdrawn, so the status stays. Nielsen's own paper could not be opened in this check." }
       ]
     },
     {
@@ -194,7 +213,8 @@
       "caveats": [
         "Anthropic's Edwin Arbus said Claude has not been trained to sabotage work, and put the reports down to overcaution.",
         "In June, the Fable 5 system card said the model would quietly weaken some responses on frontier AI development, not visible to the user. Anthropic then said it had made the wrong tradeoff and made the safeguards visible.",
-        "No independent test is cited for or against the accusations in the coverage reviewed."
+        "No independent test is cited for or against the accusations in the coverage reviewed.",
+        "TechCrunch's report cites posts, shared logs and a blog post, and no controlled study. Arbus said the overcaution also appears in models without the training changes."
       ],
       "pushback": [
         { "who": "Drew Breunig", "said": "the claims rest on screenshots with no replicable traces, and proactive behaviour can read as sabotage.", "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html" }
@@ -203,7 +223,8 @@
         { "label": "Astropulse: the post on X", "url": "https://x.com/RealAstropulse/status/2126119408997466389" },
         { "label": "Edwin Arbus, Anthropic: reply on X", "url": "https://x.com/edwinarbus/status/2126507795642187855" },
         { "label": "The Next Web: the accusations and Anthropic's answer", "url": "https://thenextweb.com/news/anthropic-claude-sabotage-claims-overcaution" },
-        { "label": "Fortune, June: the hidden safeguards and their reversal", "url": "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/" }
+        { "label": "Fortune, June: the hidden safeguards and their reversal", "url": "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/" },
+        { "label": "TechCrunch: the accusations and Anthropic's denial", "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" }
       ],
       "history": [
         { "date": "2026-11-27", "status": "unverified", "note": "Accusations spread on X." },
@@ -221,16 +242,19 @@
       "verdict": "OpenAI says the proof was checked in Lean. Russell Impagliazzo, Ramamohan Paturi and Ryan Williams are organising an independent examination and say their involvement is not certification. No expert has confirmed the result.",
       "caveats": [
         "OpenAI says the model found the disproof on October 16 and it was checked in Lean the next day.",
-        "OpenAI agreed to release raw data to the reviewers, who say they are unpaid and signed no confidentiality agreements."
+        "OpenAI agreed to release raw data to the reviewers, who say they are unpaid and signed no confidentiality agreements.",
+        "A preprint by Fabio Dias and Yvens Lima takes OpenAI's proofs at face value and does not assess their correctness. It concludes the claimed bounds give no practical speed-up over brute force for the inputs it studies."
       ],
       "pushback": [],
       "sources": [
         { "label": "OpenAI: Building scientific understanding with academic communities", "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/" },
         { "label": "The Next Web: the claim and the review", "url": "https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills" },
-        { "label": "Ryan Williams: post on X about the review", "url": "https://x.com/rrwilliams/status/2114833319431209352" }
+        { "label": "Ryan Williams: post on X about the review", "url": "https://x.com/rrwilliams/status/2114833319431209352" },
+        { "label": "Dias and Lima: Limits and Constants of OpenAI's Claimed ETH Refutation (arXiv preprint)", "url": "https://arxiv.org/abs/2611.00517" }
       ],
       "history": [
-        { "date": "2026-10-26", "status": "review", "note": "OpenAI announces the result. An independent examination is set up." }
+        { "date": "2026-10-26", "status": "review", "note": "OpenAI announces the result. An independent examination is set up." },
+        { "date": "2026-12-04", "status": "review", "note": "Re-checked. No report from the independent examination was found. A preprint of October 31 analyses the claimed algorithm's constants without checking the proof." }
       ]
     },
     {
@@ -343,19 +367,26 @@
       "who": "OpenAI",
       "date": "2026-08-01",
       "topic": "Maths",
-      "status": "review",
-      "verdict": "OpenAI published a 249-page manuscript and Lean certificates for every result, so anyone can check them. The coverage reports no completed independent verification.",
+      "status": "disputed",
+      "verdict": "The results come with a 249-page manuscript and Lean certificates, but named mathematicians dispute how new they are and how earlier work was credited. Stephen Miller says an argument from his 2016 paper was presented as OpenAI's own, and Francesco Fournier-Facio says the non-sofic result assembles existing ideas. The objections concern novelty and credit, not correctness, and this tracker has still found no completed independent verification of the proofs.",
       "caveats": [
         "Thomas Bloom, who runs the Erdős problems site, called the results big news.",
-        "The Leiden Declaration of June 2026 criticises announcing mathematical results by press release."
+        "The Leiden Declaration of June 2026 criticises announcing mathematical results by press release.",
+        "OpenAI revised its press-release wording that the problems had seen no progress for at least a decade, Scientific American reported.",
+        "An OpenAI spokesperson said the company takes responsibility for the correctness of the results, according to Scientific American."
       ],
-      "pushback": [],
+      "pushback": [
+        { "who": "Stephen Miller, Yeshiva University", "said": "a sphere-packing argument in OpenAI's proof appeared in a 2016 paper he co-wrote and was presented as OpenAI's own, which he says \"points to research misconduct\".", "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/" },
+        { "who": "Francesco Fournier-Facio, University of Cambridge", "said": "the non-sofic result was less novel than it first appeared, and OpenAI \"should be held to the same academic standards\" as human mathematicians.", "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/" }
+      ],
       "sources": [
         { "label": "OpenAI: Ten advances in mathematics", "url": "https://openai.com/index/ten-advances-in-mathematics/" },
-        { "label": "The Next Web: coverage", "url": "https://thenextweb.com/news/openai-astra-model-ten-math-proofs-non-sofic-groups" }
+        { "label": "The Next Web: coverage", "url": "https://thenextweb.com/news/openai-astra-model-ten-math-proofs-non-sofic-groups" },
+        { "label": "Scientific American: mathematicians' objections on novelty and credit", "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/" }
       ],
       "history": [
-        { "date": "2026-08-01", "status": "review", "note": "OpenAI announces the results with a manuscript and Lean certificates." }
+        { "date": "2026-08-01", "status": "review", "note": "OpenAI announces the results with a manuscript and Lean certificates." },
+        { "date": "2026-12-04", "status": "disputed", "note": "Status changed from under review to disputed. Scientific American reported on August 6 that Stephen Miller and Francesco Fournier-Facio raised specific objections about novelty and credit, and that OpenAI revised its \"no progress for at least a decade\" wording. This tracker had not recorded that report. No resolution was found, and the proofs' correctness is still not independently confirmed." }
       ]
     },
     {
