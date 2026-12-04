@@ -40,11 +40,13 @@ A claim is listed when it comes from a lab, an executive or a known researcher, 
 
 ## What updates by itself
 
-A scheduled job re-checks the news every 6 hours.
+A scheduled job re-checks the news every 6 hours and pushes straight to `main`, with no human review:
 
-- It pushes straight to `main`: new entries (never starting as `substantiated` or `debunked`), new timeline notes, sources and pushback on existing entries, dead-link fixes, and the `updated` date.
-- It also pushes a change of status to `overstated`, `disputed`, `review` or `unverified`, with the sources that justify it.
-- It does **not** push a change of status to `substantiated` or `debunked`. It puts that change on a branch named `verdict/<id>-<date>` and opens a pull request, or reports the branch if it cannot open one. A person merges it.
+- new entries, at whatever status the evidence bar above supports;
+- status changes in either direction, including to `substantiated` and `debunked`, each with a dated timeline note and the sources that justify it;
+- new timeline notes, sources and pushback on existing entries, dead-link fixes, and the `updated` date.
+
+Check the commit history of `docs/claims.json` to see when and why a status changed.
 
 ## Rules for edits
 
