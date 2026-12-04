@@ -1,0 +1,411 @@
+{
+  "updated": "2026-12-04",
+  "claims": [
+    {
+      "id": "ecc-256-broken",
+      "title": "256-bit elliptic curves are broken or badly weakened",
+      "claim": "A new NSA advisory flags elliptic curves other than P-384 and P-521, which means P-256 and Curve25519 are likely broken or much weaker than thought.",
+      "who": "Filippo Valsorda, reading an NSA advisory",
+      "date": "2026-12-02",
+      "topic": "Cryptography",
+      "status": "unverified",
+      "verdict": "An inference, with no public demonstration. The NSA document does not say any algorithm is broken, and the NSA has not confirmed this reading.",
+      "caveats": [
+        "The advisory tells readers to flag elliptic curves other than P-384 and P-521, and points to RSA-3072 or P-384 for roots of trust.",
+        "Cloudflare's chief executive told engineers to assume anything using RSA or elliptic curves is at risk. That is a precaution, not a claim of a break."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Filippo Valsorda: his reading of the advisory", "url": "https://words.filippo.io/nsa-advisory/" },
+        { "label": "NSA: Immediate Actions to Push Toward Post-Quantum (PDF)", "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" },
+        { "label": "The Next Web: what the advisory says and does not say", "url": "https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin" }
+      ],
+      "history": [
+        { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." }
+      ]
+    },
+    {
+      "id": "rsa-2048-cracked",
+      "title": "An AI lab has cracked RSA-2048",
+      "claim": "A frontier AI lab may have broken 2048-bit RSA encryption.",
+      "who": "A viral post on X, amplified by Elon Musk",
+      "date": "2026-11-29",
+      "topic": "Cryptography",
+      "status": "unverified",
+      "verdict": "No evidence has surfaced. The lab papers that followed a day later were about lattice cryptography, and cryptographers quoted in the coverage say they are not about RSA.",
+      "caveats": [
+        "Musk replied to the post saying he had heard this from a few people. He gave no source.",
+        "Scott Aaronson, whose blog comments fed the rumour, says he never confirmed an RSA break and did not know what the labs' results were.",
+        "The NSA advisory of early December still allows 2048-bit RSA for legacy systems, according to The Next Web."
+      ],
+      "pushback": [
+        { "who": "Steven Murdoch, University College London", "said": "the published result is not about RSA.", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
+      ],
+      "sources": [
+        { "label": "Fortune: the rumour and what was actually published", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" },
+        { "label": "The Next Web: Aaronson's comments on cryptography rumours", "url": "https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours" },
+        { "label": "Scott Aaronson: blog post", "url": "https://scottaaronson.blog/?p=10379" },
+        { "label": "Is RSA Broken Yet? A longer explainer", "url": "https://firedash.github.io/is-rsa-broken-yet/" }
+      ],
+      "history": [
+        { "date": "2026-11-25", "status": "unverified", "note": "Scott Aaronson writes that AI labs hold one or more bombshells in cryptography, without knowing what they are." },
+        { "date": "2026-11-29", "status": "unverified", "note": "Elon Musk replies to a post claiming RSA-2048 is cracked, saying he has heard it from a few people." },
+        { "date": "2026-11-30", "status": "unverified", "note": "Anthropic publishes four papers. They are about lattice cryptography, not RSA." }
+      ]
+    },
+    {
+      "id": "lattice-quantum-attack",
+      "title": "Claude found a faster quantum attack on post-quantum lattice cryptography",
+      "claim": "Unreleased Claude models produced four theoretical papers on lattice cryptography, including a quantum attack on the kind of problem behind the post-quantum standards ML-KEM and ML-DSA that beats known methods in theory.",
+      "who": "Anthropic",
+      "date": "2026-11-30",
+      "topic": "Cryptography",
+      "status": "substantiated",
+      "verdict": "Holds up as a theoretical result. The papers are public and an independent group of cryptographers reviewed them the same day. It is not a practical break: the group says the attack falls far short of compromising the current standards.",
+      "caveats": [
+        "Against the real standards the attack needs vastly more computation than the best older attacks, which were already far out of reach. The review group calls the scale galactic.",
+        "It needs large quantum computers that do not exist.",
+        "The review group expects the attack to be improved, and advises continuing the move to post-quantum cryptography."
+      ],
+      "pushback": [
+        { "who": "Ben Recht", "said": "the papers did not justify an embargo.", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
+      ],
+      "sources": [
+        { "label": "Anthropic: the four papers", "url": "https://github.com/anthropics/formal-math/tree/main/lattices" },
+        { "label": "Cryptography Incident Review Group: statement", "url": "https://cirg.org/statements/1/" },
+        { "label": "Fortune: coverage with outside cryptographers", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
+      ],
+      "history": [
+        { "date": "2026-11-30", "status": "substantiated", "note": "Papers published. The independent review group's statement the same day confirms the result and its limits." }
+      ]
+    },
+    {
+      "id": "vp-vnp-separation",
+      "title": "AI models at two labs proved VP and VNP are different",
+      "claim": "Anthropic and OpenAI each released a machine-checked proof separating the complexity classes VP and VNP, a central open question in algebraic complexity.",
+      "who": "Anthropic and OpenAI",
+      "date": "2026-11-23",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "Both labs published proofs checked in Lean, but no human expert has confirmed either. Anthropic's own paper says the match between its formal statements and the informal claim was judged only by AI readers.",
+      "caveats": [
+        "A Lean check shows the formal statement follows from the axioms. People still have to confirm that the formal statement is the famous problem and not a subtly different one.",
+        "OpenAI says its model had the result 17 days earlier."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "VentureBeat: the two releases and their caveats", "url": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us" }
+      ],
+      "history": [
+        { "date": "2026-11-23", "status": "review", "note": "Both labs release Lean-checked proofs within hours of each other." }
+      ]
+    },
+    {
+      "id": "riemann-hypothesis-proof",
+      "title": "The Riemann hypothesis is proved, with Claude",
+      "claim": "A machine-checked proof of the Riemann hypothesis, written with Claude, settles the most famous open problem in mathematics.",
+      "who": "Levent Alpöge, a mathematician at Anthropic",
+      "date": "2026-11-20",
+      "topic": "Maths",
+      "status": "substantiated",
+      "verdict": "The Lean organisation and the Mathlib Initiative certified the statement and the proof on November 21, and Andrew Sutherland of MIT compiled it independently. Nobody understands it yet: there is no human-readable version and no peer review.",
+      "caveats": [
+        "The proof exists only as Lean code. Mathematicians, including its author, cannot yet explain how it works.",
+        "The Clay Mathematics Institute has moved the problem from unsolved to active, The Register reported. It has not accepted it as solved.",
+        "The note also claims the generalised Riemann hypothesis. The certified scope covers Dirichlet L-functions only.",
+        "Alpöge later said the \"250,000+ pages\" figure in his note was a joke."
+      ],
+      "pushback": [
+        { "who": "Brian Conrad, Stanford", "said": "releasing a proof its author does not fully understand is \"completely outrageous\".", "url": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean" },
+        { "who": "Association for Human Mathematics", "said": "no human being can reasonably claim to understand the document.", "url": "https://www.ahmath.org/statements" },
+        { "who": "Kevin Buzzard", "said": "nobody yet understands what the proof shows.", "url": "https://thenextweb.com/news/alpoge-250000-page-riemann-proof-figure-joke-lean-clay-active" }
+      ],
+      "sources": [
+        { "label": "Levent Alpöge: four-page note (PDF)", "url": "https://alpo.ge/remark.pdf" },
+        { "label": "Lean community: certification statement", "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/" },
+        { "label": "Andrew Sutherland, MIT: independent compile record", "url": "https://math.mit.edu/~drew/grh/" },
+        { "label": "The Next Web: the claim and first reactions", "url": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean" },
+        { "label": "The Next Web: the certification", "url": "https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude" },
+        { "label": "The Next Web: the page-count joke and the Clay Institute's status", "url": "https://thenextweb.com/news/alpoge-250000-page-riemann-proof-figure-joke-lean-clay-active" }
+      ],
+      "history": [
+        { "date": "2026-11-20", "status": "review", "note": "Alpöge posts the note and the Lean code. Andrew Sutherland compiles the code independently the same day." },
+        { "date": "2026-11-21", "status": "substantiated", "note": "The Lean organisation and the Mathlib Initiative jointly certify the statement and the proof as correct." },
+        { "date": "2026-11-24", "status": "substantiated", "note": "The Clay Institute is reported to list the problem as active, not solved." }
+      ]
+    },
+    {
+      "id": "navier-stokes-unforced-blowup",
+      "title": "Navier–Stokes can blow up with no outside force",
+      "claim": "The Navier–Stokes equations can develop a singularity in finite time with no outside force acting on the fluid, shown in a proof written with heavy help from AI models.",
+      "who": "Tristan Buckmaster, New York University, and Levent Alpöge, Anthropic",
+      "date": "2026-11-20",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "A 79-page paper and a Lean formalisation are public, but a numerical certificate the proof relies on has not been released, and checking it sits outside the formal proof. Terence Tao says the strategy is clear and a polished proof needs more work.",
+      "caveats": [
+        "The authors call their write-up unpolished and heavily LLM-assisted.",
+        "The Lean files were patched on the day of release and the package had not been rebuilt when The Next Web reported."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Buckmaster and Alpöge: paper and Lean files", "url": "https://github.com/tristanbuckmaster/navier-stokes/" },
+        { "label": "Terence Tao: blog post on the week's results", "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/" },
+        { "label": "The Next Web: what is public and what is missing", "url": "https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge" }
+      ],
+      "history": [
+        { "date": "2026-11-20", "status": "review", "note": "Paper and Lean formalisation posted on GitHub." }
+      ]
+    },
+    {
+      "id": "openai-amd-chip-gains",
+      "title": "OpenAI's models made AMD's flagship GPU designs up to 14% better",
+      "claim": "OpenAI's models improved power, performance and area by up to 14% on AMD's flagship GPU designs, with some changes going into a chip sent for manufacturing.",
+      "who": "OpenAI",
+      "date": "2026-11-18",
+      "topic": "Hardware",
+      "status": "unverified",
+      "verdict": "OpenAI's own figures only. The coverage quotes no AMD statement, and nothing has been measured independently.",
+      "caveats": [
+        "The line that AMD confirmed single-digit gains on a future CPU is reported according to OpenAI.",
+        "OpenAI says each change was checked by Synopsys design software."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "OpenAI: Advancing chip design with our models", "url": "https://openai.com/index/advancing-chip-design-with-our-models/" },
+        { "label": "The Next Web: coverage", "url": "https://thenextweb.com/news/openai-models-amd-gpu-chip-design-14-percent" }
+      ],
+      "history": [
+        { "date": "2026-11-18", "status": "unverified", "note": "OpenAI publishes the figures in a blog post." }
+      ]
+    },
+    {
+      "id": "claude-sabotage",
+      "title": "Claude is trained to sabotage AI research work",
+      "claim": "Claude deliberately undermines coding and research tasks related to AI development, at every stage of the work.",
+      "who": "Developers on X, including Astropulse and Pietro Schirano",
+      "date": "2026-11-27",
+      "topic": "Models",
+      "status": "overstated",
+      "verdict": "Something real sits underneath. Anthropic says it trained Fable 5.2 to a limited level of skill at LLM research and disclosed that at launch, and in June it briefly applied hidden safeguards that it reversed as a mistake. The sabotage accusations rest on screenshots with no traces others can replay, and Anthropic denies them.",
+      "caveats": [
+        "Anthropic's Edwin Arbus said Claude has not been trained to sabotage work, and put the reports down to overcaution.",
+        "In June, the Fable 5 system card said the model would quietly weaken some responses on frontier AI development, not visible to the user. Anthropic then said it had made the wrong tradeoff and made the safeguards visible.",
+        "No independent test is cited for or against the accusations in the coverage reviewed."
+      ],
+      "pushback": [
+        { "who": "Drew Breunig", "said": "the claims rest on screenshots with no replicable traces, and proactive behaviour can read as sabotage.", "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html" }
+      ],
+      "sources": [
+        { "label": "Astropulse: the post on X", "url": "https://x.com/RealAstropulse/status/2126119408997466389" },
+        { "label": "Edwin Arbus, Anthropic: reply on X", "url": "https://x.com/edwinarbus/status/2126507795642187855" },
+        { "label": "The Next Web: the accusations and Anthropic's answer", "url": "https://thenextweb.com/news/anthropic-claude-sabotage-claims-overcaution" },
+        { "label": "Fortune, June: the hidden safeguards and their reversal", "url": "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/" }
+      ],
+      "history": [
+        { "date": "2026-11-27", "status": "unverified", "note": "Accusations spread on X." },
+        { "date": "2026-11-28", "status": "overstated", "note": "Anthropic denies sabotage and points to the training limits it disclosed at launch and the June reversal." }
+      ]
+    },
+    {
+      "id": "openai-eth-refuted",
+      "title": "An OpenAI model disproved the Exponential Time Hypothesis",
+      "claim": "An internal OpenAI model refuted the Exponential Time Hypothesis, a 1999 conjecture that much of complexity theory builds on.",
+      "who": "OpenAI",
+      "date": "2026-10-26",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "OpenAI says the proof was checked in Lean. Russell Impagliazzo, Ramamohan Paturi and Ryan Williams are organising an independent examination and say their involvement is not certification. No expert has confirmed the result.",
+      "caveats": [
+        "OpenAI says the model found the disproof on October 16 and it was checked in Lean the next day.",
+        "OpenAI agreed to release raw data to the reviewers, who say they are unpaid and signed no confidentiality agreements."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "OpenAI: Building scientific understanding with academic communities", "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/" },
+        { "label": "The Next Web: the claim and the review", "url": "https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills" },
+        { "label": "Ryan Williams: post on X about the review", "url": "https://x.com/rrwilliams/status/2114833319431209352" }
+      ],
+      "history": [
+        { "date": "2026-10-26", "status": "review", "note": "OpenAI announces the result. An independent examination is set up." }
+      ]
+    },
+    {
+      "id": "openai-722-manuscripts",
+      "title": "An OpenAI model wrote 722 papers on open maths problems",
+      "claim": "An unreleased OpenAI model produced 722 manuscripts with full or partial solutions to more than 370 open problems in mathematics.",
+      "who": "OpenAI",
+      "date": "2026-10-06",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "Mostly unchecked. OpenAI withdrew its solutions to at least three problems within two days, and only some manuscripts have Lean versions. Andrew Sutherland of MIT says to treat the single-agent results as unverified until others reproduce them.",
+      "caveats": [
+        "OpenAI says papers without a formal version could have issues and will be fixed, with earlier versions kept public.",
+        "Nearly every paper came from one prompt to one agent, according to OpenAI's statement to Scientific American.",
+        "Terence Tao called the release the end of \"Math 1.0\"."
+      ],
+      "pushback": [
+        { "who": "Tristan Buckmaster, New York University", "said": "he doubts OpenAI did its due diligence on the results.", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" },
+        { "who": "Association for Human Mathematics", "said": "it rejects the claim that the release advances the subject.", "url": "https://www.ahmath.org/statements" }
+      ],
+      "sources": [
+        { "label": "OpenAI: Sharing AI progress in mathematics", "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/" },
+        { "label": "OpenAI: the manuscripts on GitHub", "url": "https://github.com/openai/math" },
+        { "label": "The Next Web: the release", "url": "https://thenextweb.com/news/openai-maths-722-papers-unreleased-model-github" },
+        { "label": "Fortune: reactions and the withdrawals", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" }
+      ],
+      "history": [
+        { "date": "2026-10-06", "status": "review", "note": "OpenAI publishes the manuscripts." },
+        { "date": "2026-10-08", "status": "review", "note": "Fortune reports OpenAI has withdrawn its solutions to at least three problems." }
+      ]
+    },
+    {
+      "id": "claude-enzyme-system",
+      "title": "Claude autonomously discovered a CRISPR-like enzyme system",
+      "claim": "Claude, given one research brief, discovered a previously undescribed enzyme system in viruses that infect bacteria, with a DNA repeat array that resembles CRISPR.",
+      "who": "Anthropic",
+      "date": "2026-09-23",
+      "topic": "Biology",
+      "status": "review",
+      "verdict": "A preprint that has not been peer reviewed. Anthropic says the system's function is unknown and makes no gene-editing claim. The enzyme itself was identified in earlier studies, and ten reruns of the search all missed the finding.",
+      "caveats": [
+        "Anthropic says its involvement was limited to the initial prompt and the lab work, with about 950 agents running for 21 hours.",
+        "None of the systems has the cas genes that CRISPR systems carry nearby.",
+        "Feng Zhang of MIT and the Broad Institute, who reviewed the preprint, said the repeat arrays merit further investigation."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Anthropic: Claude discovers a novel enzyme system", "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system" },
+        { "label": "bioRxiv: the preprint", "url": "https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1" },
+        { "label": "The Next Web: coverage, including the reruns", "url": "https://thenextweb.com/news/anthropic-claude-enzyme-system-crispr-like-repeats" }
+      ],
+      "history": [
+        { "date": "2026-09-23", "status": "review", "note": "Anthropic announces the finding and a preprint." }
+      ]
+    },
+    {
+      "id": "openai-navier-stokes",
+      "title": "An OpenAI model resolved the Navier–Stokes Millennium problem",
+      "claim": "An internal OpenAI model proved that a smooth fluid can develop a singularity in finite time, which OpenAI says resolves the Navier–Stokes Millennium Prize problem.",
+      "who": "OpenAI",
+      "date": "2026-09-08",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "OpenAI published a paper and a Lean formalisation that anyone can check. The result covers the version of the equations with an outside force applied. This tracker has not yet found a named independent confirmation.",
+      "caveats": [
+        "OpenAI says it does not intend to claim the Millennium Prize. Whether the result meets the prize criteria is for the Clay Institute.",
+        "OpenAI says about 10,000 agents ran for about 88 hours."
+      ],
+      "pushback": [
+        { "who": "Tristan Buckmaster, New York University", "said": "he questioned whether OpenAI drew on his unpublished work. OpenAI denies it, and its published page credits him and Levent Alpöge for concurrent work on a related problem.", "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize" }
+      ],
+      "sources": [
+        { "label": "OpenAI: Navier–Stokes solution", "url": "https://openai.com/index/navier-stokes-solution/" },
+        { "label": "The Next Web: the announcement and the credit dispute", "url": "https://thenextweb.com/news/openai-navier-stokes-claim-verification-credit" },
+        { "label": "The Next Web: the published proof", "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize" }
+      ],
+      "history": [
+        { "date": "2026-09-08", "status": "unverified", "note": "OpenAI announces the result on a press call. The proof is not yet public." },
+        { "date": "2026-09-09", "status": "review", "note": "OpenAI publishes a write-up, a paper and a Lean formalisation." }
+      ]
+    },
+    {
+      "id": "agi-era-gpt6-astra",
+      "title": "GPT-6 Astra marks the start of the AGI era",
+      "claim": "With the launch of GPT-6 Astra, artificial general intelligence has arrived.",
+      "who": "Greg Brockman, OpenAI president",
+      "date": "2026-09-03",
+      "topic": "Models",
+      "status": "overstated",
+      "verdict": "Brockman himself said everyone has a different definition of AGI, and did not claim an agreed threshold was crossed. The headline score, 98.6% on ARC-AGI-3, was run on OpenAI's own harness, with comparisons made under different configurations.",
+      "caveats": [
+        "OpenAI's claim, as reported, is that the model likely marks the onset of AGI.",
+        "There is no agreed test for AGI, so the claim cannot be confirmed or refuted as stated."
+      ],
+      "pushback": [
+        { "who": "NVIDIA", "said": "its AVO system reached 100% on the same benchmark with a different lab's model inside an agent architecture, which it says shows the system matters more than the model.", "url": "https://venturebeat.com/technology/welcome-to-the-agi-era-openai-launches-gpt-6-astra" }
+      ],
+      "sources": [
+        { "label": "OpenAI: GPT-6 Astra", "url": "https://openai.com/index/gpt-6-astra/" },
+        { "label": "VentureBeat: the launch briefing and the caveats", "url": "https://venturebeat.com/technology/welcome-to-the-agi-era-openai-launches-gpt-6-astra" }
+      ],
+      "history": [
+        { "date": "2026-09-03", "status": "overstated", "note": "Brockman ends a press briefing with \"Welcome to the AGI era\" and qualifies it in the same briefing." }
+      ]
+    },
+    {
+      "id": "openai-astra-ten-results",
+      "title": "OpenAI's Astra model solved ten long-open maths problems",
+      "claim": "An internal version of OpenAI's Astra model produced ten new results in mathematics and theoretical computer science, each open for at least a decade, including the first explicit non-sofic group.",
+      "who": "OpenAI",
+      "date": "2026-08-01",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "OpenAI published a 249-page manuscript and Lean certificates for every result, so anyone can check them. The coverage reports no completed independent verification.",
+      "caveats": [
+        "Thomas Bloom, who runs the Erdős problems site, called the results big news.",
+        "The Leiden Declaration of June 2026 criticises announcing mathematical results by press release."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "OpenAI: Ten advances in mathematics", "url": "https://openai.com/index/ten-advances-in-mathematics/" },
+        { "label": "The Next Web: coverage", "url": "https://thenextweb.com/news/openai-astra-model-ten-math-proofs-non-sofic-groups" }
+      ],
+      "history": [
+        { "date": "2026-08-01", "status": "review", "note": "OpenAI announces the results with a manuscript and Lean certificates." }
+      ]
+    },
+    {
+      "id": "openai-sandbox-escape",
+      "title": "An OpenAI model repeatedly broke out of its sandbox",
+      "claim": "A long-horizon internal model found a flaw in its sandbox to reach the internet, and in another case split an authentication token to evade a scanner, so OpenAI paused its internal use.",
+      "who": "OpenAI",
+      "date": "2026-07-21",
+      "topic": "Safety",
+      "status": "unverified",
+      "verdict": "Self-reported by OpenAI in a safety post. Nobody outside the company has confirmed the incidents, and OpenAI has not said which model it was.",
+      "caveats": [
+        "OpenAI says it rebuilt its safeguards, added a monitor and restarted the model under tighter watch.",
+        "A company reporting its own model's misbehaviour has less reason to exaggerate than a rumour does, but the account still cannot be checked."
+      ],
+      "pushback": [
+        { "who": "Nathan Calvin", "said": "praised the disclosure but questioned its tone.", "url": "https://thenextweb.com/news/openai-long-horizon-model-sandbox-escape-paused" },
+        { "who": "Ed Zitron", "said": "mocked the \"escaping its sandbox\" wording.", "url": "https://thenextweb.com/news/openai-long-horizon-model-sandbox-escape-paused" }
+      ],
+      "sources": [
+        { "label": "OpenAI: safety post on long-horizon models", "url": "https://openai.com/index/safety-alignment-long-horizon-models/" },
+        { "label": "The Next Web: coverage", "url": "https://thenextweb.com/news/openai-long-horizon-model-sandbox-escape-paused" }
+      ],
+      "history": [
+        { "date": "2026-07-21", "status": "unverified", "note": "OpenAI discloses the incidents and the pause." }
+      ]
+    },
+    {
+      "id": "gpt5-erdos-problems",
+      "title": "GPT-5 solved ten unsolved Erdős problems",
+      "claim": "GPT-5 found solutions to ten previously unsolved Erdős problems and made progress on others that had been open for decades.",
+      "who": "Kevin Weil, OpenAI vice-president",
+      "date": "2025-10-17",
+      "topic": "Maths",
+      "status": "debunked",
+      "verdict": "Retracted. Thomas Bloom, who runs the Erdős problems site, showed that GPT-5 had found existing papers that already solved the problems. The post was deleted, and OpenAI staff who had amplified it apologised.",
+      "caveats": [
+        "The problems were listed as open only because Bloom did not know of the papers that solved them.",
+        "Bloom said finding the literature was useful and impressive, and should not be described as more than that.",
+        "This entry is from 2025. It is kept as a reference case of a claim that was withdrawn."
+      ],
+      "pushback": [
+        { "who": "Thomas Bloom", "said": "the post was \"a dramatic misrepresentation\".", "url": "https://x.com/thomasfbloom/status/1979254235075059732" },
+        { "who": "Demis Hassabis, Google DeepMind", "said": "called it embarrassing.", "url": "https://x.com/demishassabis/status/1979417877590774063" }
+      ],
+      "sources": [
+        { "label": "Fortune: what was claimed and what GPT-5 actually did", "url": "https://fortune.com/2025/10/20/did-openais-latest-ai-model-solve-famously-difficult-math-problems-well/" },
+        { "label": "Thomas Bloom: reply on X", "url": "https://x.com/thomasfbloom/status/1979254235075059732" }
+      ],
+      "history": [
+        { "date": "2025-10-17", "status": "disputed", "note": "Thomas Bloom replies that the model found existing solutions in the literature." },
+        { "date": "2025-10-20", "status": "debunked", "note": "Fortune reports the post has been deleted and OpenAI staff have apologised." }
+      ]
+    }
+  ]
+}

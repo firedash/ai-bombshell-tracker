@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Bombshell Tracker</title>
+<meta name="description" content="The big AI claims of the moment, each marked substantiated, overstated, under review, unverified, disputed or debunked, with sources.">
+<meta property="og:title" content="AI Bombshell Tracker">
+<meta property="og:description" content="Which big AI claims held up, and which did not. Every entry has sources.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://firedash.github.io/ai-bombshell-tracker/">
+<meta property="og:image" content="https://firedash.github.io/ai-bombshell-tracker/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Bombshell Tracker: which big AI claims held up.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a docket. One column of claim records, each stamped with a status on its left edge. */
+:root{
+  --bg:#f4f5f8; --surface:#ffffff; --ink:#12151c; --muted:#5b6475; --line:#d9dde6; --accent:#2f3fd0;
+  --s-substantiated:#15803d; --s-overstated:#b45309; --s-review:#1d4ed8;
+  --s-unverified:#5b6475; --s-disputed:#8b2fd6; --s-debunked:#c81e1e;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0e1116; --surface:#171b22; --ink:#e9ecf2; --muted:#98a2b3; --line:#2a303b; --accent:#8ea2ff;
+    --s-substantiated:#4ade80; --s-overstated:#fbbf24; --s-review:#7db4ff;
+    --s-unverified:#a3adbd; --s-disputed:#c69cff; --s-debunked:#ff7b72;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans)}
+main{max-width:880px;margin:0 auto;padding:0 20px 72px}
+a{color:var(--accent);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+
+header{padding:48px 0 8px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.lede{font-size:18px;max-width:62ch;margin:0 0 10px}
+.dim{color:var(--muted);font-size:14px;max-width:70ch}
+h2{font-size:20px;margin:0 0 12px;text-wrap:balance}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 12px}
+.chip{font:600 13px/1 var(--sans);display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.chip .dot{width:9px;height:9px;border-radius:50%;background:var(--c,var(--muted))}
+.chip .n{font-family:var(--mono);font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{border-color:var(--c,var(--ink));box-shadow:inset 0 0 0 1px var(--c,var(--ink))}
+
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.controls input,.controls select{font:inherit;font-size:15px;color:var(--ink);background:var(--surface);
+  border:1px solid var(--line);border-radius:8px;padding:9px 12px;min-width:0}
+.controls input{flex:1 1 220px}
+.count{font-size:14px;color:var(--muted);margin:10px 0 14px}
+
+.list{display:flex;flex-direction:column;gap:14px;list-style:none;padding:0;margin:0}
+.claim{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;
+  padding:18px 20px;display:grid;grid-template-columns:116px 1fr;gap:6px 20px;scroll-margin-top:16px}
+.claim:target{box-shadow:0 0 0 2px var(--accent)}
+.meta{font:400 13px/1.5 var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.meta b{display:block;color:var(--ink);font-weight:600}
+.body{min-width:0}
+.pill{display:inline-block;font:600 12px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--c);
+  border:1px solid var(--c);border-radius:4px;padding:5px 7px;margin-bottom:8px;
+  background:color-mix(in srgb,var(--c) 10%,transparent)}
+.claim h3{font-size:19px;line-height:1.3;margin:0 0 4px;text-wrap:balance}
+.who{color:var(--muted);font-size:14px;margin:0 0 10px}
+.verdict{margin:0 0 10px;max-width:66ch}
+.flags{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted);margin:0 0 6px}
+details{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent)}
+details h4{font:600 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+details p{margin:0 0 8px;max-width:66ch}
+details ul{margin:0;padding-left:18px;max-width:66ch}
+details li{margin-bottom:6px;overflow-wrap:anywhere}
+.tl{list-style:none;padding:0}
+.tl li{display:grid;grid-template-columns:64px 1fr;gap:10px}
+.tl time{font:400 13px/1.7 var(--mono);color:var(--muted)}
+.tl .st{font:600 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--c)}
+.copy{font:600 13px/1 var(--sans);margin-top:14px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);
+  background:transparent;color:var(--ink);cursor:pointer}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:22px;color:var(--muted)}
+
+.method{margin-top:44px;border-top:1px solid var(--line);padding-top:28px}
+.method dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 18px;margin:0 0 20px}
+.method dt{font:600 12px/1.9 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--c)}
+.method dd{margin:0;max-width:62ch}
+.method p{max-width:66ch}
+footer{margin-top:32px}
+
+@media (max-width:560px){
+  .claim{grid-template-columns:1fr;padding:16px}
+  .meta b{display:inline}
+  .method dl{grid-template-columns:1fr;gap:2px 0}
+  .method dd{margin-bottom:10px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>AI Bombshell Tracker</h1>
+  <p class="lede">The big AI claims of the moment, and whether each one has held up. Every entry is marked with a status and links to its sources.</p>
+  <p class="dim">Last checked automatically: <time id="updated">loading…</time>. An automated check reviews the news every 6 hours, adds new claims and keeps the "last checked" date current. A move to Substantiated or Debunked is reviewed by a person before it is published. Check anything important against the linked sources.</p>
+</header>
+
+<section aria-label="Claims">
+  <div class="chips" id="chips" role="group" aria-label="Filter by status"></div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search claims, people, labs" aria-label="Search claims">
+    <select id="topic" aria-label="Filter by topic"><option value="">All topics</option></select>
+    <select id="sort" aria-label="Sort order">
+      <option value="date">Newest claim first</option>
+      <option value="changed">Latest status change first</option>
+    </select>
+  </div>
+  <p class="count" id="count" aria-live="polite">Loading claims…</p>
+  <ol class="list" id="list"></ol>
+  <noscript><p class="empty">This page needs JavaScript to show the claims. The raw data is in <a href="claims.json">claims.json</a>.</p></noscript>
+</section>
+
+<section class="method" id="method">
+  <h2>What the statuses mean</h2>
+  <dl>
+    <dt style="--c:var(--s-substantiated)">Substantiated</dt>
+    <dd>There is evidence anyone can inspect (a paper, code, a machine-checked proof), and at least one independent party has confirmed it.</dd>
+    <dt style="--c:var(--s-overstated)">Overstated</dt>
+    <dd>Something real exists, but the version in the headlines goes beyond what the evidence shows.</dd>
+    <dt style="--c:var(--s-review)">Under review</dt>
+    <dd>Evidence has been published, but nobody independent has confirmed it yet.</dd>
+    <dt style="--c:var(--s-unverified)">Unverified</dt>
+    <dd>Rests on rumour or on the claimant's word. Nothing has been published that others can check.</dd>
+    <dt style="--c:var(--s-disputed)">Disputed</dt>
+    <dd>Named experts have published specific objections, and the question is open.</dd>
+    <dt style="--c:var(--s-debunked)">Debunked or retracted</dt>
+    <dd>A credible named source has shown a specific error, or the claimant has withdrawn the claim.</dd>
+  </dl>
+  <h2>How entries are chosen and judged</h2>
+  <p>A claim is listed when it comes from an AI lab, an executive or a known researcher, or is a rumour that went viral, and at least two major outlets have covered it. Predictions about the future are left out because they cannot be checked yet.</p>
+  <p>Mockery does not change a status. Only evidence does. Notable criticism is listed under "Pushback" on each entry, whatever the status.</p>
+  <p>A machine-checked proof counts as evidence, and an independent re-run of the check counts as confirmation. It does not mean people understand the proof, and entries say so where that applies.</p>
+  <p>Entries are drafted by an AI model, Claude, made by Anthropic. Anthropic is the subject of several entries, so read those with that in mind and follow the sources. The full data, including every status change, is in <a href="claims.json">claims.json</a> and the <a href="https://github.com/firedash/ai-bombshell-tracker/commits/main/docs/claims.json">change history</a>.</p>
+</section>
+
+<footer class="dim">An independent tracker. Not affiliated with any company, lab or outlet named here. See also <a href="https://firedash.github.io/is-rsa-broken-yet/">Is RSA Broken Yet?</a></footer>
+</main>
+
+<script>
+// Analytics: sign up at goatcounter.com, then put your site code here (the "mysite" in mysite.goatcounter.com).
+// GoatCounter sets no cookies. Nothing loads while this is empty.
+const GOATCOUNTER_CODE = "";
+
+const STATUSES = [
+  ["substantiated", "Substantiated"],
+  ["overstated", "Overstated"],
+  ["review", "Under review"],
+  ["unverified", "Unverified"],
+  ["disputed", "Disputed"],
+  ["debunked", "Debunked or retracted"]
+];
+const LABEL = Object.fromEntries(STATUSES);
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+};
+const fmt = (iso, withYear = true) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-US",
+  { month: "short", day: "numeric", year: withYear ? "numeric" : undefined, timeZone: "UTC" });
+const link = (url, text) => {
+  const a = el("a", null, text);
+  if (/^https:\/\//.test(url)) { a.href = url; a.rel = "noopener"; }
+  return a;
+};
+const color = s => `var(--s-${s in LABEL ? s : "unverified"})`;
+// Date of the last entry in the timeline where the status differs from the one before it.
+const lastChange = c => c.history.reduce((m, h, i) => i && h.status !== c.history[i - 1].status ? h.date : m, c.date);
+
+let claims = [];
+const state = { status: "", topic: "", q: "", sort: "date" };
+
+function card(c) {
+  const li = el("li", "claim");
+  li.id = c.id;
+  li.style.setProperty("--c", color(c.status));
+
+  const meta = el("div", "meta");
+  meta.append(el("b", null, fmt(c.date)), el("span", null, " " + c.topic));
+
+  const body = el("div", "body");
+  body.append(el("span", "pill", LABEL[c.status] || c.status), el("h3", null, c.title), el("p", "who", c.who),
+    el("p", "verdict", c.verdict));
+
+  const flags = el("p", "flags");
+  if (c.pushback && c.pushback.length) flags.append(el("span", null, `Pushback: ${c.pushback.length}`));
+  flags.append(el("span", null, `Sources: ${c.sources.length}`));
+  if (new Set(c.history.map(h => h.status)).size > 1) flags.append(el("span", null, `Status changed ${fmt(lastChange(c))}`));
+  body.append(flags);
+
+  const d = el("details");
+  d.append(el("summary", null, "Details, sources and timeline"));
+  d.append(el("h4", null, "The claim"), el("p", null, c.claim));
+  if (c.caveats && c.caveats.length) {
+    d.append(el("h4", null, "What to keep in mind"));
+    const ul = el("ul");
+    for (const t of c.caveats) ul.append(el("li", null, t));
+    d.append(ul);
+  }
+  if (c.pushback && c.pushback.length) {
+    d.append(el("h4", null, "Pushback"));
+    const ul = el("ul");
+    for (const p of c.pushback) {
+      const item = el("li", null, `${p.who}: ${p.said} `);
+      if (p.url) item.append(link(p.url, "Source"));
+      ul.append(item);
+    }
+    d.append(ul);
+  }
+  d.append(el("h4", null, "Sources"));
+  const src = el("ul");
+  for (const s of c.sources) {
+    const item = el("li");
+    item.append(link(s.url, s.label));
+    src.append(item);
+  }
+  d.append(src);
+  d.append(el("h4", null, "Timeline"));
+  const tl = el("ul", "tl");
+  for (const h of c.history) {
+    const item = el("li"), t = el("time", null, fmt(h.date, false)), text = el("div");
+    t.dateTime = h.date;
+    const st = el("span", "st", LABEL[h.status] || h.status);
+    st.style.setProperty("--c", color(h.status));
+    text.append(st, el("div", null, h.note));
+    item.append(t, text);
+    tl.append(item);
+  }
+  d.append(tl);
+  const copy = el("button", "copy", "Copy link to this claim");
+  copy.type = "button";
+  copy.onclick = async () => {
+    const url = location.origin + location.pathname + "#" + c.id;
+    try { await navigator.clipboard.writeText(url); copy.textContent = "Link copied"; }
+    catch { history.replaceState(null, "", "#" + c.id); copy.textContent = "Link is in the address bar"; }
+  };
+  d.append(copy);
+  body.append(d);
+
+  li.append(meta, body);
+  return li;
+}
+
+function render() {
+  const q = state.q.trim().toLowerCase();
+  const shown = claims.filter(c =>
+    (!state.status || c.status === state.status) &&
+    (!state.topic || c.topic === state.topic) &&
+    (!q || [c.title, c.claim, c.who, c.verdict, c.topic].join(" ").toLowerCase().includes(q)));
+  const key = state.sort === "changed" ? lastChange : c => c.date;
+  shown.sort((a, b) => key(b).localeCompare(key(a)) || b.date.localeCompare(a.date));
+
+  $("list").replaceChildren(...shown.map(card));
+  $("count").textContent = shown.length === claims.length
+    ? `Showing all ${claims.length} claims.`
+    : `Showing ${shown.length} of ${claims.length} claims.`;
+  if (!shown.length) {
+    const none = el("li", "empty", state.status && !q && !state.topic
+      ? `No claim is marked "${LABEL[state.status]}" right now.`
+      : "No claims match. Clear the search or pick another filter.");
+    $("list").append(none);
+  }
+  for (const b of $("chips").children) b.setAttribute("aria-pressed", String(b.dataset.status === state.status));
+}
+
+function openFromHash() {
+  const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (!target || !target.classList.contains("claim")) return;
+  target.querySelector("details").open = true;
+  target.scrollIntoView();
+}
+
+function setup(data) {
+  claims = data.claims;
+  $("updated").textContent = fmt(data.updated);
+  $("updated").dateTime = data.updated;
+
+  const chip = (status, label, n) => {
+    const b = el("button", "chip");
+    b.type = "button";
+    b.dataset.status = status;
+    if (status) { b.style.setProperty("--c", color(status)); b.append(el("span", "dot")); }
+    b.append(el("span", null, label), el("span", "n", String(n)));
+    b.onclick = () => { state.status = state.status === status ? "" : status; render(); };
+    return b;
+  };
+  $("chips").append(chip("", "All", claims.length),
+    ...STATUSES.map(([s, label]) => chip(s, label, claims.filter(c => c.status === s).length)));
+
+  for (const t of [...new Set(claims.map(c => c.topic))].sort()) $("topic").append(new Option(t, t));
+  $("q").oninput = e => { state.q = e.target.value; render(); };
+  $("topic").onchange = e => { state.topic = e.target.value; render(); };
+  $("sort").onchange = e => { state.sort = e.target.value; render(); };
+
+  render();
+  openFromHash();
+  addEventListener("hashchange", openFromHash);
+}
+
+fetch("claims.json", { cache: "no-cache" })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(setup)
+  .catch(() => {
+    $("updated").textContent = "unknown";
+    $("count").textContent = "The claims couldn't be loaded. Reload the page, or open claims.json directly.";
+  });
+
+if (GOATCOUNTER_CODE) {
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.dataset.goatcounter = `https://${GOATCOUNTER_CODE}.goatcounter.com/count`;
+  document.head.append(s);
+}
+</script>
+</body>
+</html>
