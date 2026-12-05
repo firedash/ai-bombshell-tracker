@@ -2,6 +2,41 @@
   "updated": "2026-12-05",
   "claims": [
     {
+      "id": "openai-matrix-exponent-nine-fourths",
+      "title": "The matrix multiplication exponent is exactly 9/4",
+      "claim": "An OpenAI model proved that the exponent of square matrix multiplication is exactly 9/4 over every field, with a matching lower bound.",
+      "who": "OpenAI",
+      "date": "2026-11-24",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "The paper is public and part of it is checked in Lean, but no named outside party has confirmed the lower bound, which is the new half. The upper bound of 9/4 came in an earlier OpenAI paper and has since been re-derived and explained in preprints by outside authors. Still missing: an independent check of the lower-bound argument, and a formal proof of the paper's gate-count bound.",
+      "caveats": [
+        "Two separate results are involved. OpenAI's paper of October 2 claimed the upper bound over the complex numbers. The paper of November 24 claims the exact value over every field and calls the upper bound already known.",
+        "OpenAI's Lean notes say the exponent statement is formalised and that the paper's bound of n^(9/4)/2 on multiplication or division gates \"remains unformalized\".",
+        "Scientific American reported that the proof is yet to be fully understood and verified by mathematicians.",
+        "The outside preprints cover the upper bound only. Rafael Pass's says it builds on a construction from OpenAI's work, and two others describe themselves as expositions.",
+        "The result is theoretical. Scientific American reported that the constants are so large the method only wins for impractically large matrices."
+      ],
+      "pushback": [
+        { "who": "Nick Trefethen, Harvard University", "said": "the result is rigorous mathematics that fails to fully touch what people really care about.", "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/" }
+      ],
+      "sources": [
+        { "label": "OpenAI: The matrix multiplication exponent is nine fourths (paper, November 24)", "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf" },
+        { "label": "OpenAI: what the Lean formalisation covers", "url": "https://github.com/openai/math/blob/main/lean/docs/379.md" },
+        { "label": "OpenAI: the earlier upper-bound paper (October 2)", "url": "https://github.com/openai/math/tree/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026" },
+        { "label": "Scientific American: the result and mathematicians' reactions", "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/" },
+        { "label": "Rafael Pass: a constructive proof of the upper bound (arXiv)", "url": "https://arxiv.org/abs/2610.28627" },
+        { "label": "Doğan, Lysikov, Sakabe and Walter: exposition of the upper bound (arXiv)", "url": "https://arxiv.org/abs/2611.09716" },
+        { "label": "Baitian Li: exposition of the technique (arXiv)", "url": "https://arxiv.org/abs/2611.04175" }
+      ],
+      "history": [
+        { "date": "2026-10-02", "status": "review", "note": "OpenAI's paper claiming an upper bound of 9/4 over the complex numbers is dated October 2." },
+        { "date": "2026-10-20", "status": "review", "note": "Rafael Pass posts a preprint with a constructive proof of the upper bound. Two expository preprints by other authors follow on November 3 and 6." },
+        { "date": "2026-11-24", "status": "review", "note": "OpenAI posts a paper claiming the exponent is exactly 9/4 over every field, adding a lower bound." },
+        { "date": "2026-12-05", "status": "review", "note": "Entry added. Scientific American reported on December 1 that the proof is not yet fully verified. No independent confirmation of the lower bound and no published objection were found." }
+      ]
+    },
+    {
       "id": "ecc-256-broken",
       "title": "256-bit elliptic curves are broken or badly weakened",
       "claim": "A new NSA advisory flags elliptic curves other than P-384 and P-521, which means P-256 and Curve25519 are likely broken or much weaker than thought.",
@@ -272,7 +307,8 @@
         "Terence Tao called the release the end of \"Math 1.0\".",
         "OpenAI put the three withdrawals down to a sign error that invalidated one argument and the construction two other papers depended on, Retraction Watch reported. It also revised 14 other manuscripts with proof repairs.",
         "A spokesperson said OpenAI found the errors in its own audit, according to Retraction Watch.",
-        "TechCrunch reported on October 8 that 42% of the proofs had been formalised."
+        "TechCrunch reported on October 8 that 42% of the proofs had been formalised.",
+        "The repository's README now counts 736 manuscripts in 376 families, more than the 722 first announced."
       ],
       "pushback": [
         { "who": "Tristan Buckmaster, New York University", "said": "he doubts OpenAI did its due diligence on the results.", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" },
@@ -291,7 +327,8 @@
       "history": [
         { "date": "2026-10-06", "status": "review", "note": "OpenAI publishes the manuscripts." },
         { "date": "2026-10-08", "status": "review", "note": "Fortune reports OpenAI has withdrawn its solutions to at least three problems." },
-        { "date": "2026-12-05", "status": "review", "note": "Re-checked. Added Retraction Watch's account of the withdrawals (a sign error, found in OpenAI's own audit, with 14 other manuscripts revised) and criticism from Alex Townsend and Melanie Wood. No later withdrawals or independent verification of the collection were found." }
+        { "date": "2026-12-05", "status": "review", "note": "Re-checked. Added Retraction Watch's account of the withdrawals (a sign error, found in OpenAI's own audit, with 14 other manuscripts revised) and criticism from Alex Townsend and Melanie Wood. No later withdrawals or independent verification of the collection were found." },
+        { "date": "2026-12-05", "status": "review", "note": "Re-checked. The repository's README now lists 736 manuscripts in 376 families and says about 42% of top-line results are formalised. Papers dated November 24 have been added, including one on the matrix multiplication exponent, tracked as a separate entry." }
       ]
     },
     {
