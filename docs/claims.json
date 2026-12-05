@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "claims": [
     {
       "id": "ecc-256-broken",
@@ -269,21 +269,29 @@
       "caveats": [
         "OpenAI says papers without a formal version could have issues and will be fixed, with earlier versions kept public.",
         "Nearly every paper came from one prompt to one agent, according to OpenAI's statement to Scientific American.",
-        "Terence Tao called the release the end of \"Math 1.0\"."
+        "Terence Tao called the release the end of \"Math 1.0\".",
+        "OpenAI put the three withdrawals down to a sign error that invalidated one argument and the construction two other papers depended on, Retraction Watch reported. It also revised 14 other manuscripts with proof repairs.",
+        "A spokesperson said OpenAI found the errors in its own audit, according to Retraction Watch.",
+        "TechCrunch reported on October 8 that 42% of the proofs had been formalised."
       ],
       "pushback": [
         { "who": "Tristan Buckmaster, New York University", "said": "he doubts OpenAI did its due diligence on the results.", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" },
-        { "who": "Association for Human Mathematics", "said": "it rejects the claim that the release advances the subject.", "url": "https://www.ahmath.org/statements" }
+        { "who": "Association for Human Mathematics", "said": "it rejects the claim that the release advances the subject.", "url": "https://www.ahmath.org/statements" },
+        { "who": "Alex Townsend, Cornell University", "said": "OpenAI should have announced the Lean-verified manuscripts first, and he suspects more errors will be found.", "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/" },
+        { "who": "Melanie Wood, Harvard University", "said": "model-generated solutions come with no human understanding at the point of release.", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" }
       ],
       "sources": [
         { "label": "OpenAI: Sharing AI progress in mathematics", "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/" },
         { "label": "OpenAI: the manuscripts on GitHub", "url": "https://github.com/openai/math" },
         { "label": "The Next Web: the release", "url": "https://thenextweb.com/news/openai-maths-722-papers-unreleased-model-github" },
-        { "label": "Fortune: reactions and the withdrawals", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" }
+        { "label": "Fortune: reactions and the withdrawals", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" },
+        { "label": "Retraction Watch: the three withdrawals and the sign error", "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/" },
+        { "label": "TechCrunch: how much was formalised, and mathematicians' criticism", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" }
       ],
       "history": [
         { "date": "2026-10-06", "status": "review", "note": "OpenAI publishes the manuscripts." },
-        { "date": "2026-10-08", "status": "review", "note": "Fortune reports OpenAI has withdrawn its solutions to at least three problems." }
+        { "date": "2026-10-08", "status": "review", "note": "Fortune reports OpenAI has withdrawn its solutions to at least three problems." },
+        { "date": "2026-12-05", "status": "review", "note": "Re-checked. Added Retraction Watch's account of the withdrawals (a sign error, found in OpenAI's own audit, with 14 other manuscripts revised) and criticism from Alex Townsend and Melanie Wood. No later withdrawals or independent verification of the collection were found." }
       ]
     },
     {
@@ -317,23 +325,32 @@
       "who": "OpenAI",
       "date": "2026-09-08",
       "topic": "Maths",
-      "status": "review",
-      "verdict": "OpenAI published a paper and a Lean formalisation that anyone can check. The result covers the version of the equations with an outside force applied. This tracker has not yet found a named independent confirmation.",
+      "status": "disputed",
+      "verdict": "OpenAI published a paper and a Lean formalisation that anyone can check, covering the version of the equations with an outside force applied. A preprint by Alexander Bastounis, Fabian Circelli and Anders Hansen says the Lean proof does not correspond to the written proof of blow-up, so the machine check does not vouch for the paper. The objection is about the match between the two, not a claim that the result is false, and this tracker has still not opened a named independent confirmation that the proof is correct.",
       "caveats": [
         "OpenAI says it does not intend to claim the Millennium Prize. Whether the result meets the prize criteria is for the Clay Institute.",
-        "OpenAI says about 10,000 agents ran for about 88 hours."
+        "OpenAI says about 10,000 agents ran for about 88 hours.",
+        "TechCrunch reported that the preprint documents at least two discrepancies between the written proof and the Lean code, and that these do not necessarily disprove the solution.",
+        "OpenAI officials first said the proof followed a programme by Diego Córdoba and Luis Martínez-Zoroa. Gonzalo Cao-Labora of EPFL told Scientific American that in the details it is a different approach.",
+        "Scientific American reported in October that even top experts found the 166-page proof hard to read, and reported no independent verdict that it is correct."
       ],
       "pushback": [
-        { "who": "Tristan Buckmaster, New York University", "said": "he questioned whether OpenAI drew on his unpublished work. OpenAI denies it, and its published page credits him and Levent Alpöge for concurrent work on a related problem.", "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize" }
+        { "who": "Tristan Buckmaster, New York University", "said": "he questioned whether OpenAI drew on his unpublished work. OpenAI denies it, and its published page credits him and Levent Alpöge for concurrent work on a related problem.", "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize" },
+        { "who": "Alexander Bastounis, Fabian Circelli and Anders C. Hansen", "said": "\"the formalised Lean proof does not correspond to the NL proof of blow-up\".", "url": "https://arxiv.org/abs/2610.08144" },
+        { "who": "Camillo De Lellis, Institute for Advanced Study", "said": "on the dispute over the proof's method and credit, \"I honestly don't see a factual resolution of this.\"", "url": "https://www.scientificamerican.com/article/openais-blockbuster-navier-stokes-proof-isnt-what-we-thought-it-was/" }
       ],
       "sources": [
         { "label": "OpenAI: Navier–Stokes solution", "url": "https://openai.com/index/navier-stokes-solution/" },
         { "label": "The Next Web: the announcement and the credit dispute", "url": "https://thenextweb.com/news/openai-navier-stokes-claim-verification-credit" },
-        { "label": "The Next Web: the published proof", "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize" }
+        { "label": "The Next Web: the published proof", "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize" },
+        { "label": "Bastounis, Circelli and Hansen: Navier-Stokes lost in translation (arXiv preprint)", "url": "https://arxiv.org/abs/2610.08144" },
+        { "label": "Scientific American: the method differs from the programme OpenAI first cited", "url": "https://www.scientificamerican.com/article/openais-blockbuster-navier-stokes-proof-isnt-what-we-thought-it-was/" },
+        { "label": "TechCrunch: the discrepancies between the written proof and the Lean code", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" }
       ],
       "history": [
         { "date": "2026-09-08", "status": "unverified", "note": "OpenAI announces the result on a press call. The proof is not yet public." },
-        { "date": "2026-09-09", "status": "review", "note": "OpenAI publishes a write-up, a paper and a Lean formalisation." }
+        { "date": "2026-09-09", "status": "review", "note": "OpenAI publishes a write-up, a paper and a Lean formalisation." },
+        { "date": "2026-12-05", "status": "disputed", "note": "Status changed from under review to disputed. A preprint of October 6 by Bastounis, Circelli and Hansen says the Lean proof does not correspond to the written proof, and TechCrunch reported on October 8 that it documents at least two discrepancies. Scientific American reported on October 13 that experts say the proof does not follow the programme OpenAI first cited. This tracker had not recorded these. No reply from OpenAI to the preprint and no named independent confirmation were found in the sources opened." }
       ]
     },
     {
