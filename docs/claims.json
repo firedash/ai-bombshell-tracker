@@ -44,14 +44,18 @@
       "date": "2026-12-02",
       "topic": "Cryptography",
       "status": "unverified",
-      "verdict": "An inference, with no public demonstration. The NSA document does not say any algorithm is broken, and the NSA has not confirmed this reading.",
+      "verdict": "Still an inference, with no public demonstration. The NSA document does not say any algorithm is broken, and the NSA has not confirmed this reading. Bruce Schneier wrote that a source he calls reliable told him P-256 was broken, but he names nobody and says he does not know the details, so nothing has been published that others can check.",
       "caveats": [
         "The advisory tells readers to flag elliptic curves other than P-384 and P-521, and points to RSA-3072 or P-384 for roots of trust.",
         "Cloudflare's chief executive told engineers to assume anything using RSA or elliptic curves is at risk. That is a precaution, not a claim of a break.",
         "The NSA said AI companies had disclosed discoveries that affect some encryption in use, The Next Web reported. It did not name the companies or describe the findings.",
         "The NSA, CISA and the White House cyber office say the discoveries pose no immediate and widespread threat, according to The Next Web.",
         "Fortune's reports on the advisory quote several cryptographers and no official source saying a deployed standard is broken. Neither report mentions P-256 or Curve25519.",
-        "Cloudflare wrote that amid rumours about RSA, elliptic curves and lattices, \"nothing indicates a practical threat\". It also moved its own post-quantum target from 2029 to 2027."
+        "Cloudflare wrote that amid rumours about RSA, elliptic curves and lattices, \"nothing indicates a practical threat\". It also moved its own post-quantum target from 2029 to 2027.",
+        "Bruce Schneier wrote on December 3 that the advisory \"implies a break to elliptic curve systems\", and that it is almost certainly not one that exposes working systems. In a later, undated addition he wrote that he had heard \"from a reliable source that ECC P-256 was broken\", and that he does not know the details.",
+        "Schneier notes that cryptographers call an algorithm broken when it is weaker than expected, not only when real systems can be read.",
+        "Vadim Lyubashevsky of IBM told Scientific American he is pretty sure something happened to classical encryption, and gave no specifics. The article says \"We don't know exactly what the NSA found.\"",
+        "VentureBeat reported on December 3 that no lab, researcher or agency has shown a working, public break of deployed internet encryption, and that which equations are affected remains classified."
       ],
       "pushback": [],
       "sources": [
@@ -60,11 +64,15 @@
         { "label": "The Next Web: what the advisory says and does not say", "url": "https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin" },
         { "label": "Fortune: the NSA statement and cryptographers' reactions", "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/" },
         { "label": "Fortune: the joint statement by eight tech companies", "url": "https://fortune.com/2026/12/03/big-tech-nsa-post-quantum-encryption-warning-ai-anthropic-cloudflare/" },
-        { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" }
+        { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" },
+        { "label": "Bruce Schneier: blog post on the NSA guidance, with later additions", "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" },
+        { "label": "Scientific American: what is known about the encryption warnings", "url": "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/" },
+        { "label": "VentureBeat: summary of what is confirmed and what is not", "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it" }
       ],
       "history": [
         { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." },
-        { "date": "2026-12-04", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of a break of 256-bit curves was found. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement urging a faster move to stronger encryption, Fortune reported, without saying what each company disclosed." }
+        { "date": "2026-12-04", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of a break of 256-bit curves was found. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement urging a faster move to stronger encryption, Fortune reported, without saying what each company disclosed." },
+        { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. Recorded Bruce Schneier's post of December 3 (https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html), including his later addition that a source he calls reliable told him P-256 was broken. The source is anonymous and no details are given, so the status stays at unverified. Scientific American and VentureBeat, both on December 3, report no public demonstration and no official confirmation." }
       ]
     },
     {
@@ -80,7 +88,8 @@
         "Musk replied to the post saying he had heard this from a few people. He gave no source.",
         "Scott Aaronson, whose blog comments fed the rumour, says he never confirmed an RSA break and did not know what the labs' results were.",
         "The NSA advisory of early December still allows 2048-bit RSA for legacy systems, according to The Next Web.",
-        "Cloudflare wrote that amid rumours about RSA, elliptic curves and lattices, \"nothing indicates a practical threat\"."
+        "Cloudflare wrote that amid rumours about RSA, elliptic curves and lattices, \"nothing indicates a practical threat\".",
+        "VentureBeat reported on December 3 that RSA-2048 has not been broken, that no public exploit exists, and that the NSA advisory leaves RSA off its list for urgent removal."
       ],
       "pushback": [
         { "who": "Steven Murdoch, University College London", "said": "the published result is not about RSA.", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
@@ -90,12 +99,14 @@
         { "label": "The Next Web: Aaronson's comments on cryptography rumours", "url": "https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours" },
         { "label": "Scott Aaronson: blog post", "url": "https://scottaaronson.blog/?p=10379" },
         { "label": "Is RSA Broken Yet? A longer explainer", "url": "https://firedash.github.io/is-rsa-broken-yet/" },
-        { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" }
+        { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" },
+        { "label": "VentureBeat: summary of what is confirmed and what is not", "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it" }
       ],
       "history": [
         { "date": "2026-11-25", "status": "unverified", "note": "Scott Aaronson writes that AI labs hold one or more bombshells in cryptography, without knowing what they are." },
         { "date": "2026-11-29", "status": "unverified", "note": "Elon Musk replies to a post claiming RSA-2048 is cracked, saying he has heard it from a few people." },
-        { "date": "2026-11-30", "status": "unverified", "note": "Anthropic publishes four papers. They are about lattice cryptography, not RSA." }
+        { "date": "2026-11-30", "status": "unverified", "note": "Anthropic publishes four papers. They are about lattice cryptography, not RSA." },
+        { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of an RSA break was found. VentureBeat's summary of December 3 (https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it) calls the claim an unsubstantiated rumour." }
       ]
     },
     {
