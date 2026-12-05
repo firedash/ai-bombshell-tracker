@@ -278,18 +278,57 @@
       "caveats": [
         "OpenAI says the model found the disproof on October 16 and it was checked in Lean the next day.",
         "OpenAI agreed to release raw data to the reviewers, who say they are unpaid and signed no confidentiality agreements.",
-        "A preprint by Fabio Dias and Yvens Lima takes OpenAI's proofs at face value and does not assess their correctness. It concludes the claimed bounds give no practical speed-up over brute force for the inputs it studies."
+        "A preprint by Fabio Dias and Yvens Lima takes OpenAI's proofs at face value and does not assess their correctness. It concludes the claimed bounds give no practical speed-up over brute force for the inputs it studies.",
+        "Hours after OpenAI's announcement, Anthropic posted its own result disproving the hypothesis, based on work by an internal model, Scientific American reported. A second lab's claim is not an independent check of the first, and this tracker has not opened Anthropic's paper."
       ],
       "pushback": [],
       "sources": [
         { "label": "OpenAI: Building scientific understanding with academic communities", "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/" },
         { "label": "The Next Web: the claim and the review", "url": "https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills" },
         { "label": "Ryan Williams: post on X about the review", "url": "https://x.com/rrwilliams/status/2114833319431209352" },
-        { "label": "Dias and Lima: Limits and Constants of OpenAI's Claimed ETH Refutation (arXiv preprint)", "url": "https://arxiv.org/abs/2611.00517" }
+        { "label": "Dias and Lima: Limits and Constants of OpenAI's Claimed ETH Refutation (arXiv preprint)", "url": "https://arxiv.org/abs/2611.00517" },
+        { "label": "Scientific American: the announcement and Anthropic's separate claim", "url": "https://www.scientificamerican.com/article/dueling-proofs-from-openai-and-anthropic-astound-scientists/" }
       ],
       "history": [
         { "date": "2026-10-26", "status": "review", "note": "OpenAI announces the result. An independent examination is set up." },
-        { "date": "2026-12-04", "status": "review", "note": "Re-checked. No report from the independent examination was found. A preprint of October 31 analyses the claimed algorithm's constants without checking the proof." }
+        { "date": "2026-12-04", "status": "review", "note": "Re-checked. No report from the independent examination was found. A preprint of October 31 analyses the claimed algorithm's constants without checking the proof." },
+        { "date": "2026-12-05", "status": "review", "note": "Re-checked. No report from the independent examination was found. Recorded that Anthropic posted a separate claimed disproof on the day of OpenAI's announcement, as Scientific American reported on October 27. OpenAI's Yang–Mills claim from the same announcement is now tracked as a separate entry." }
+      ]
+    },
+    {
+      "id": "openai-yang-mills-existence",
+      "title": "An OpenAI model proved that Yang–Mills theory exists in four dimensions",
+      "claim": "OpenAI's models produced a rigorous proof that pure Yang–Mills theory exists in four dimensions, which is one half of the Yang–Mills Millennium Prize problem.",
+      "who": "OpenAI",
+      "date": "2026-10-26",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "The Lean code has been public since November 10, and a five-physicist group led by David Gross says in its opinion the submission proves existence. That group was appointed through OpenAI and says it does not yet fully understand the proof, so this tracker does not count it as independent confirmation. Still missing: a check by mathematicians outside the group that the Lean statement means what is claimed, and a readable proof.",
+      "caveats": [
+        "The claim covers existence only. The group's assessment says the submission does not prove that the infinite-volume limit is unique or that there is a mass gap, so the Millennium Prize problem is not solved.",
+        "OpenAI chose Gross to lead the group and Gross picked the other four members, Scientific American reported. They are Michael Douglas, Arthur Jaffe, Igor Klebanov and Nikita Nekrasov.",
+        "The group wrote \"We do not claim to fully understand the proof yet\", Scientific American reported.",
+        "OpenAI says the model produced the natural-language proof on September 9 and the Lean formalisation was finished on October 16. It released nothing on the physics result when it announced it on October 26.",
+        "The group's repository says that posting a submission is not endorsement or certification of its claims. It lists a second OpenAI submission and one from Levent Alpöge and Ethan Sussman, the latter as work in progress.",
+        "OpenAI's announcement also claims existence proofs for other four-dimensional quantum field theories, including QCD. This entry tracks pure Yang–Mills only."
+      ],
+      "pushback": [
+        { "who": "Tristan Buckmaster, New York University", "said": "\"There is no way it took one month to Lean-verify Yang-Mills. It takes, at most, a couple of days.\"", "url": "https://www.scientificamerican.com/article/openai-just-scooped-human-researchers-on-a-million-dollar-quantum-math-problem/" },
+        { "who": "Levent Alpöge, Anthropic", "said": "Expressed \"a mix of disgust and dismay\" that OpenAI announced the result instead of contacting Ethan Sussman, who was working on the problem in public with him, Scientific American reported.", "url": "https://www.scientificamerican.com/article/openai-just-scooped-human-researchers-on-a-million-dollar-quantum-math-problem/" },
+        { "who": "Scott Armstrong, New York University", "said": "Welcomed the release of the Lean proof and said the review \"can be done more efficiently and quickly in the open.\"", "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/" }
+      ],
+      "sources": [
+        { "label": "OpenAI: the announcement", "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/" },
+        { "label": "Yang–Mills group: the Lean code, checks and assessment (GitHub)", "url": "https://github.com/yang-mills-group/YM" },
+        { "label": "Scientific American: the group's assessment", "url": "https://www.scientificamerican.com/article/openais-shepherds-affirm-blockbuster-physics-result/" },
+        { "label": "Scientific American: the announcement and the objections", "url": "https://www.scientificamerican.com/article/openai-just-scooped-human-researchers-on-a-million-dollar-quantum-math-problem/" },
+        { "label": "The Next Web: what was released on October 26 and what was not", "url": "https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills" }
+      ],
+      "history": [
+        { "date": "2026-10-26", "status": "unverified", "note": "OpenAI announces the result. The physics group holds back the AI-produced material, so nothing can be checked." },
+        { "date": "2026-11-10", "status": "review", "note": "The group led by David Gross posts the Lean code and an assessment saying that in its opinion the submission proves existence. It does not claim to fully understand the proof." },
+        { "date": "2026-11-25", "status": "review", "note": "The group's repository is updated. It lists a second OpenAI submission and a submission from Alpöge and Sussman marked as work in progress." },
+        { "date": "2026-12-05", "status": "review", "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at under review because the only assessment comes from a group appointed through OpenAI. No confirmation from outside that group and no published error were found." }
       ]
     },
     {
@@ -466,6 +505,41 @@
       ],
       "history": [
         { "date": "2026-07-21", "status": "unverified", "note": "OpenAI discloses the incidents and the pause." }
+      ]
+    },
+    {
+      "id": "jacobian-conjecture-counterexample",
+      "title": "The Jacobian conjecture is false, shown with Claude",
+      "claim": "A polynomial map in three dimensions, found with Anthropic's Fable 5 model, is a counterexample to the Jacobian conjecture, open since 1939.",
+      "who": "Levent Alpöge, a mathematician at Anthropic",
+      "date": "2026-07-19",
+      "topic": "Maths",
+      "status": "substantiated",
+      "verdict": "Holds up. The counterexample is an explicit list of polynomials that can be checked by hand, and outside mathematicians have reproduced and extended it: Arno van den Essen derived the same example by elementary methods, and Shuhong Gao built further counterexamples in every dimension above two. It settles dimensions three and higher only; the two-dimensional case is still open, and how much of the discovery was the model's work is not documented.",
+      "caveats": [
+        "The conjecture is refuted in dimension three and above. Gao's paper says the two-dimensional case remains open and is untouched by these counterexamples.",
+        "It is a counterexample, not a theory. Akhil Mathew of the University of Chicago, who suggested the problem, told Fortune that one can check it is correct but that it would be nice to be able to tell a story.",
+        "The model's share of the work rests on Alpöge's account. The Next Web reported that he credited the model in his post and that a full write-up was still to come.",
+        "Kevin Buzzard of Imperial College London told Fortune the result had been checked in Lean within a day. Fortune does not say who ran that check.",
+        "This tracker could not open the original post on X. Its account of the post comes from The Next Web and Fortune."
+      ],
+      "pushback": [
+        { "who": "Andrew Blumberg, Columbia University", "said": "\"This did not cause me to update my priors,\" he told Mashable, as quoted by The Next Web. He argued that a counterexample ends the argument without explaining why.", "url": "https://thenextweb.com/news/jacobian-conjecture-disproved-ai-fable-5" },
+        { "who": "Bartosz Naskręcki, mathematician", "said": "Cautioned that the result \"was not a one-line prompt\", as quoted by The Next Web.", "url": "https://thenextweb.com/news/jacobian-conjecture-disproved-ai-fable-5" }
+      ],
+      "sources": [
+        { "label": "Levent Alpöge: the announcement on X", "url": "https://x.com/__alpoge__/status/2079028340955197566" },
+        { "label": "Arno van den Essen: an elementary way to find the counterexample (arXiv)", "url": "https://arxiv.org/abs/2609.17795" },
+        { "label": "Shuhong Gao: counterexamples in every dimension greater than two (arXiv)", "url": "https://arxiv.org/abs/2608.00222" },
+        { "label": "The Next Web: the announcement and first reactions", "url": "https://thenextweb.com/news/jacobian-conjecture-disproved-ai-fable-5" },
+        { "label": "Fortune: mathematicians on the result", "url": "https://fortune.com/2026/07/21/ai-solves-jacobian-conjecture-levant-alpoge-claude-fable-5/" }
+      ],
+      "history": [
+        { "date": "2026-07-19", "status": "review", "note": "Alpöge posts the counterexample on X and credits the model." },
+        { "date": "2026-07-21", "status": "review", "note": "Fortune and The Next Web report the result. Akhil Mathew tells Fortune it can be checked and is correct, and Kevin Buzzard says it has been checked in Lean." },
+        { "date": "2026-07-31", "status": "review", "note": "Shuhong Gao posts a preprint that states Alpöge's map as a theorem and gives further counterexamples in dimensions three, four and five, with all identities verified in exact rational arithmetic." },
+        { "date": "2026-09-15", "status": "substantiated", "note": "Arno van den Essen posts a preprint that reaches a counterexample by elementary mathematics and says it is Alpöge's example up to linear coordinate changes." },
+        { "date": "2026-12-05", "status": "substantiated", "note": "Entry added, with the earlier dates above reconstructed from the sources. Substantiated because the map is public and checkable, and the preprints by van den Essen (https://arxiv.org/abs/2609.17795) and Gao (https://arxiv.org/abs/2608.00222) confirm it independently. No retraction or published error was found." }
       ]
     },
     {
