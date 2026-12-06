@@ -2,6 +2,41 @@
   "updated": "2026-12-06",
   "claims": [
     {
+      "id": "artex-china-cia-fbi-breaches",
+      "title": "China-linked hackers used the AI tool Artex to breach the CIA and FBI",
+      "claim": "US officials believe China-linked hackers used Artex, an AI hacking tool, to break into government networks including systems used by the CIA and the FBI, the New York Times reported.",
+      "who": "Unnamed US officials, quoted by the New York Times",
+      "date": "2026-12-04",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "Rests on unnamed officials. The reports opened give no document, no technical evidence and no formal US attribution for the breaches, and the FBI's cyber operations director says the bureau has not directly attributed an attack on critical infrastructure to the tool. That state-linked groups use Artex is better supported: Microsoft named six such groups on November 25, but its report mentions no breach of a US agency. Still missing: an on-record attribution, and evidence others can inspect that Artex was used in these breaches.",
+      "caveats": [
+        "The New York Times report of December 4 relies on unnamed officials, according to The Next Web's account. This tracker could not open the New York Times article.",
+        "Officials and experts told the paper the FBI's National Crime Information Center and the Agriculture Department were likely also hit, and it was unclear how significant the breaches were, The Next Web reported.",
+        "SpyCloud, a security firm, studied a server the hackers appeared to rent and concluded with high confidence that the Agriculture Department and Charter Communications were victims, The Next Web reported. Charter declined to comment. That is one firm's finding and does not cover the CIA or FBI systems.",
+        "China's embassy in Washington rejected the claims, The Next Web reported.",
+        "Artex has no AI model of its own. It is an open framework that directs agents running on outside models, and Microsoft says it \"does not introduce new attack techniques; it uses common, pre-existing penetration testing tools and techniques\".",
+        "Microsoft says it has seen Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon build Artex into their tooling. Its report does not mention the CIA, the FBI or any breach of US government systems.",
+        "An FBI notice of December 5 says hackers have used largely automated AI tools against government and critical infrastructure since at least October, and calls Artex one example. The notice names no victims and gives no count of incidents, The Next Web reported. This tracker could not open the notice itself."
+      ],
+      "pushback": [
+        { "who": "Brett Leatherman, FBI Cyber Branch", "said": "said the FBI has not directly attributed an attack on critical infrastructure to Artex, while activity on federal networks looks similar to what industry is tracking, as reported by The Next Web from a Nextgov/FCW interview.", "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" },
+        { "who": "Joe Lin, chief executive of Twenty", "said": "said the tool's speed comes at the cost of stealth and depth, as reported by The Next Web.", "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" }
+      ],
+      "sources": [
+        { "label": "Microsoft: What defenders need to know about ARTEX (November 25)", "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" },
+        { "label": "The Next Web: the New York Times report and the responses", "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" },
+        { "label": "The Next Web: the FBI notice of December 5", "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure" },
+        { "label": "The Next Web: Microsoft's report on groups using Artex", "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers" }
+      ],
+      "history": [
+        { "date": "2026-11-25", "status": "unverified", "note": "Microsoft reports that six groups, including the China-linked Salt Typhoon and Crystal Typhoon, are using Artex. It names no US government victim." },
+        { "date": "2026-12-04", "status": "unverified", "note": "The New York Times reports that US officials believe China-linked hackers are most likely behind several breaches of government networks, including systems used by the CIA and FBI, and that Artex was used." },
+        { "date": "2026-12-05", "status": "unverified", "note": "The FBI issues a public notice on largely automated AI-driven attacks, naming Artex as one example and no victims." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the attribution and the tool's role in these breaches rest on unnamed officials, with no formal attribution and no evidence others can inspect. The New York Times article, the FBI notice and several other reports could not be opened in this check." }
+      ]
+    },
+    {
       "id": "perplexity-autonomous-ai-attacker",
       "title": "An autonomous AI agent attacked Perplexity to steal access to frontier models",
       "claim": "Perplexity says an autonomous AI hacking agent attacked its systems for about two weeks to steal cloud credentials for frontier AI models, failed there, and broke into two other companies.",
@@ -39,7 +74,7 @@
       "date": "2026-12-05",
       "topic": "Cryptography",
       "status": "unverified",
-      "verdict": "The companies' word only. They name no algorithm, publish no method and say they have restricted access to the findings, so nobody outside can check what was found or how serious it is. Three US agencies said on December 2 that disclosures by AI companies affect some cryptography in use, which shows something was reported to the government, but it is not evidence others can inspect. Still missing: the affected algorithms, the mathematics, and a check by named outside cryptographers.",
+      "verdict": "The companies' word only. They name no algorithm, publish no method and say they have restricted access to the findings, so nobody outside can check what was found or how serious it is. Three US agencies said on December 2 that disclosures by AI companies affect some cryptography in use, which shows something was reported to the government, but it is not evidence others can inspect. A UK cyber security official has called the discovery new and valid, without details. Still missing: the affected algorithms, the mathematics, and a check by named outside cryptographers.",
       "caveats": [
         "The statement says the weaknesses \"are in the underlying mathematics and have always existed\", and that the findings \"aren't an immediate threat to the public\".",
         "It says the findings do not affect NIST's post-quantum standards, and that they are unrelated to Anthropic's lattice papers of November 30.",
@@ -48,7 +83,10 @@
         "The Office of the National Cyber Director, the NSA and CISA wrote on December 2 that the advances \"do not present an immediate and widespread threat\" to cryptography in use. Their statement names no company and no algorithm.",
         "Both companies say they are bringing their own move to post-quantum cryptography forward to the first half of 2027.",
         "Whether the findings concern RSA, elliptic curves or something else is not stated. The rumours about each are tracked in separate entries.",
-        "Cloudflare's chief executive, Matthew Prince, wrote that \"we were briefed on something\" and that he could not give all the details yet, Fortune reported on December 5. A briefing others cannot see is not a check of the findings."
+        "Cloudflare's chief executive, Matthew Prince, wrote that \"we were briefed on something\" and that he could not give all the details yet, Fortune reported on December 5. A briefing others cannot see is not a check of the findings.",
+        "Ollie Whitehouse, chief technical officer of the UK's National Cyber Security Centre, which the NSA briefed, told the Financial Times: \"There has been a discovery, and that discovery is new, and that discovery is valid.\" He said it posed no immediate threat, The Next Web reported on December 6. He gave no technical details, and this tracker did not open the Financial Times report.",
+        "Axios reported on December 6 that Anthropic, OpenAI and, to a lesser extent, Google told the US government their models were advancing faster than expected on mathematics that could help break encryption, that the labs have not broken encryption but believe they plausibly could with enough computing power, and that the administration asked them to pause the work. The Next Web, which relayed the report, says its sources are not named and that it has not verified it.",
+        "The statement does not say whether an attack would need a quantum computer, The Next Web noted."
       ],
       "pushback": [
         { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" }
@@ -59,13 +97,16 @@
         { "label": "ONCD, NSA and CISA: joint statement of December 2", "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" },
         { "label": "TechCrunch: the statement and reactions", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
         { "label": "BleepingComputer: the statement and what it leaves out", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" },
-        { "label": "Fortune: the statement, the restrictions and Cloudflare's remarks", "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/" }
+        { "label": "Fortune: the statement, the restrictions and Cloudflare's remarks", "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/" },
+        { "label": "The Next Web: the statement, the NCSC's comment and other reactions", "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement" },
+        { "label": "The Next Web: Axios's report on the labs' talks with the NSA", "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
         { "date": "2026-12-05", "status": "unverified", "note": "Anthropic and OpenAI publish a joint statement saying their researchers separately found weaknesses in some internet cryptography. They give no technical details." },
         { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the claim rests on the companies' own statement and a government statement with no details; nothing has been published that others can check. No independent confirmation and no specific objection by a named expert were found." },
-        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Added Fortune's report of December 5 (https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/), which describes no outside verification of the findings and does not say which algorithms they involve. The status stays at unverified." }
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Added Fortune's report of December 5 (https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/), which describes no outside verification of the findings and does not say which algorithms they involve. The status stays at unverified." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Recorded two reports from The Next Web of December 6. One (https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement) quotes Ollie Whitehouse of the UK's National Cyber Security Centre telling the Financial Times that the discovery is new and valid. The other (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios) describes an Axios report, based on unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, and that the administration asked them to pause the work. A named official vouching for findings nobody outside can inspect does not meet the bar for a higher status, so the status stays at unverified." }
       ]
     },
     {
@@ -139,13 +180,15 @@
         { "label": "VentureBeat: summary of what is confirmed and what is not", "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it" },
         { "label": "Anthropic: joint statement with OpenAI on cryptography", "url": "https://www.anthropic.com/news/joint-statement-cryptography" },
         { "label": "BleepingComputer: the joint statement names no algorithm", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" },
-        { "label": "BleepingComputer: Chrome to stop trusting P-256 certificate authority keys", "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/" }
+        { "label": "BleepingComputer: Chrome to stop trusting P-256 certificate authority keys", "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/" },
+        { "label": "The Next Web: Axios's report on the labs' talks with the NSA", "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios" }
       ],
       "history": [
         { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." },
         { "date": "2026-12-04", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of a break of 256-bit curves was found. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement urging a faster move to stronger encryption, Fortune reported, without saying what each company disclosed." },
         { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. Recorded Bruce Schneier's post of December 3 (https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html), including his later addition that a source he calls reliable told him P-256 was broken. The source is anonymous and no details are given, so the status stays at unverified. Scientific American and VentureBeat, both on December 3, report no public demonstration and no official confirmation." },
-        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Anthropic and OpenAI said on December 5 that they found weaknesses in some cryptography in use (https://www.anthropic.com/news/joint-statement-cryptography), but named no algorithm, so this does not confirm a break of 256-bit curves. Recorded Google's plan to stop trusting P-256 certificate authority keys in Chrome from March 15, 2027 (https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/); the report does not say the plan follows from a break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." }
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Anthropic and OpenAI said on December 5 that they found weaknesses in some cryptography in use (https://www.anthropic.com/news/joint-statement-cryptography), but named no algorithm, so this does not confirm a break of 256-bit curves. Recorded Google's plan to stop trusting P-256 certificate authority keys in Chrome from March 15, 2027 (https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/); the report does not say the plan follows from a break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Axios reported on December 6, citing unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, according to The Next Web's account (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios). The report names no algorithm and its sources are anonymous, so it does not settle whether 256-bit curves are affected. The status stays at unverified." }
       ]
     },
     {
@@ -177,14 +220,16 @@
         { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" },
         { "label": "VentureBeat: summary of what is confirmed and what is not", "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it" },
         { "label": "BleepingComputer: the rumour and the reaction to Anthropic's disclosure", "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/" },
-        { "label": "BleepingComputer: the joint statement names no algorithm", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" }
+        { "label": "BleepingComputer: the joint statement names no algorithm", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" },
+        { "label": "The Next Web: Axios's report on the labs' talks with the NSA", "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios" }
       ],
       "history": [
         { "date": "2026-11-25", "status": "unverified", "note": "Scott Aaronson writes that AI labs hold one or more bombshells in cryptography, without knowing what they are." },
         { "date": "2026-11-29", "status": "unverified", "note": "Elon Musk replies to a post claiming RSA-2048 is cracked, saying he has heard it from a few people." },
         { "date": "2026-11-30", "status": "unverified", "note": "Anthropic publishes four papers. They are about lattice cryptography, not RSA." },
         { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of an RSA break was found. VentureBeat's summary of December 3 (https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it) calls the claim an unsubstantiated rumour." },
-        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. The joint statement by Anthropic and OpenAI of December 5 (https://www.anthropic.com/news/joint-statement-cryptography) says they found weaknesses in some cryptography in use but names no algorithm and gives no details, so it does not confirm an RSA break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." }
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. The joint statement by Anthropic and OpenAI of December 5 (https://www.anthropic.com/news/joint-statement-cryptography) says they found weaknesses in some cryptography in use but names no algorithm and gives no details, so it does not confirm an RSA break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Axios reported on December 6, citing unnamed sources, that the labs told the US government they have not broken encryption but believe they plausibly could with enough computing power, according to The Next Web's account (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios), which says it has not verified the report. That is an anonymous account and names no algorithm, so it neither confirms nor rules out an RSA break. The status stays at unverified." }
       ]
     },
     {
