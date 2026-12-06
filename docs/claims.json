@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "claims": [
     {
       "id": "openai-matrix-exponent-nine-fourths",
@@ -278,6 +278,40 @@
       ]
     },
     {
+      "id": "openai-local-smoothing-kakeya",
+      "title": "An OpenAI model proved the Kakeya conjecture in every dimension",
+      "claim": "OpenAI's models proved Sogge's local smoothing conjecture in every dimension, which OpenAI says also resolves the Kakeya conjecture and Stein's restriction conjecture in all dimensions.",
+      "who": "OpenAI",
+      "date": "2026-10-26",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "The written proof and a Lean formalisation are public, so the evidence can be inspected. No named mathematician was found confirming that the proof is correct or that the Lean statements match the conjectures as analysts understand them. Still missing: an independent check by experts in harmonic analysis.",
+      "caveats": [
+        "OpenAI says the model produced the proof on October 18 and it was formalised in Lean the next day. It calls the output raw research data.",
+        "OpenAI formed no outside working group for this result. It says an expert it consulted, whom it does not name, recommended releasing the output so researchers could organise their own efforts.",
+        "OpenAI's Lean notes list what is formalised: local smoothing in every dimension from two up with an arbitrarily small loss, a Kakeya maximal bound with a small loss, full Hausdorff dimension of Kakeya sets, and restriction and related estimates \"in their strict ranges\".",
+        "OpenAI's repository history describes the restriction result as covering the interior of the conjectured range, which is narrower than the announcement's wording.",
+        "Before this claim, local smoothing was proved in two dimensions in 2019, and Hong Wang and Joshua Zahl proved the Kakeya conjecture in three dimensions in 2025.",
+        "A Lean check shows the formal statements follow from the axioms. People still have to confirm that those statements are the famous conjectures and not subtly different ones.",
+        "A preprint by Xiangyu Wang presents the proof for harmonic analysts. Its abstract describes an explanation and does not claim an independent check of correctness. This tracker read the abstract only."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "OpenAI: the announcement", "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/" },
+        { "label": "OpenAI: Local smoothing for the Euclidean wave equation (paper, October 25)", "url": "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf" },
+        { "label": "OpenAI: what the Lean formalisation covers", "url": "https://github.com/openai/math/blob/main/lean/docs/079.md" },
+        { "label": "OpenAI: repository history", "url": "https://github.com/openai/math/blob/main/history.md" },
+        { "label": "The Next Web: the claim and what was released", "url": "https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills" },
+        { "label": "Scientific American: the October 26 announcements", "url": "https://www.scientificamerican.com/article/dueling-proofs-from-openai-and-anthropic-astound-scientists/" },
+        { "label": "Xiangyu Wang: an exposition of the proof for harmonic analysts (arXiv)", "url": "https://arxiv.org/abs/2611.30274" }
+      ],
+      "history": [
+        { "date": "2026-10-26", "status": "review", "note": "OpenAI announces the result and releases the model's write-up and a Lean proof." },
+        { "date": "2026-11-23", "status": "review", "note": "Xiangyu Wang posts an expository preprint on the proof." },
+        { "date": "2026-12-06", "status": "review", "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at under review because the paper and Lean code are public but no named independent confirmation was found. No published objection or error was found either." }
+      ]
+    },
+    {
       "id": "openai-eth-refuted",
       "title": "An OpenAI model disproved the Exponential Time Hypothesis",
       "claim": "An internal OpenAI model refuted the Exponential Time Hypothesis, a 1999 conjecture that much of complexity theory builds on.",
@@ -372,13 +406,15 @@
         { "label": "The Next Web: the release", "url": "https://thenextweb.com/news/openai-maths-722-papers-unreleased-model-github" },
         { "label": "Fortune: reactions and the withdrawals", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" },
         { "label": "Retraction Watch: the three withdrawals and the sign error", "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/" },
-        { "label": "TechCrunch: how much was formalised, and mathematicians' criticism", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" }
+        { "label": "TechCrunch: how much was formalised, and mathematicians' criticism", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" },
+        { "label": "OpenAI: repository history of additions, fixes and withdrawals", "url": "https://github.com/openai/math/blob/main/history.md" }
       ],
       "history": [
         { "date": "2026-10-06", "status": "review", "note": "OpenAI publishes the manuscripts." },
         { "date": "2026-10-08", "status": "review", "note": "Fortune reports OpenAI has withdrawn its solutions to at least three problems." },
         { "date": "2026-12-05", "status": "review", "note": "Re-checked. Added Retraction Watch's account of the withdrawals (a sign error, found in OpenAI's own audit, with 14 other manuscripts revised) and criticism from Alex Townsend and Melanie Wood. No later withdrawals or independent verification of the collection were found." },
-        { "date": "2026-12-05", "status": "review", "note": "Re-checked. The repository's README now lists 736 manuscripts in 376 families and says about 42% of top-line results are formalised. Papers dated November 24 have been added, including one on the matrix multiplication exponent, tracked as a separate entry." }
+        { "date": "2026-12-05", "status": "review", "note": "Re-checked. The repository's README now lists 736 manuscripts in 376 families and says about 42% of top-line results are formalised. Papers dated November 24 have been added, including one on the matrix multiplication exponent, tracked as a separate entry." },
+        { "date": "2026-12-06", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) records six new manuscripts on exotic four-spheres added on December 4, with a Lean proof. No independent check of them was found, and they are not yet tracked as a separate entry. The history lists no withdrawals after October 7. The local smoothing and Kakeya claim of October 26 is now tracked as a separate entry." }
       ]
     },
     {
