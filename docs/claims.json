@@ -2,6 +2,40 @@
   "updated": "2026-12-06",
   "claims": [
     {
+      "id": "labs-classical-crypto-weaknesses",
+      "title": "Anthropic and OpenAI found weaknesses in cryptography that secures the internet",
+      "claim": "Researchers at Anthropic and OpenAI, testing unreleased models, separately found mathematical weaknesses in some of the cryptography that protects the internet today.",
+      "who": "Anthropic and OpenAI",
+      "date": "2026-12-05",
+      "topic": "Cryptography",
+      "status": "unverified",
+      "verdict": "The companies' word only. They name no algorithm, publish no method and say they have restricted access to the findings, so nobody outside can check what was found or how serious it is. Three US agencies said on December 2 that disclosures by AI companies affect some cryptography in use, which shows something was reported to the government, but it is not evidence others can inspect. Still missing: the affected algorithms, the mathematics, and a check by named outside cryptographers.",
+      "caveats": [
+        "The statement says the weaknesses \"are in the underlying mathematics and have always existed\", and that the findings \"aren't an immediate threat to the public\".",
+        "It says the findings do not affect NIST's post-quantum standards, and that they are unrelated to Anthropic's lattice papers of November 30.",
+        "The companies say they are not publishing their methods or the exact timing of the discoveries, and that they reported the weaknesses to the US government.",
+        "BleepingComputer reported that the companies did not identify the affected algorithms.",
+        "The Office of the National Cyber Director, the NSA and CISA wrote on December 2 that the advances \"do not present an immediate and widespread threat\" to cryptography in use. Their statement names no company and no algorithm.",
+        "Both companies say they are bringing their own move to post-quantum cryptography forward to the first half of 2027.",
+        "Whether the findings concern RSA, elliptic curves or something else is not stated. The rumours about each are tracked in separate entries."
+      ],
+      "pushback": [
+        { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" }
+      ],
+      "sources": [
+        { "label": "Anthropic: joint statement with OpenAI on cryptography", "url": "https://www.anthropic.com/news/joint-statement-cryptography" },
+        { "label": "OpenAI: the same joint statement", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/" },
+        { "label": "ONCD, NSA and CISA: joint statement of December 2", "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" },
+        { "label": "TechCrunch: the statement and reactions", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
+        { "label": "BleepingComputer: the statement and what it leaves out", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" }
+      ],
+      "history": [
+        { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
+        { "date": "2026-12-05", "status": "unverified", "note": "Anthropic and OpenAI publish a joint statement saying their researchers separately found weaknesses in some internet cryptography. They give no technical details." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the claim rests on the companies' own statement and a government statement with no details; nothing has been published that others can check. No independent confirmation and no specific objection by a named expert were found." }
+      ]
+    },
+    {
       "id": "openai-matrix-exponent-nine-fourths",
       "title": "The matrix multiplication exponent is exactly 9/4",
       "claim": "An OpenAI model proved that the exponent of square matrix multiplication is exactly 9/4 over every field, with a matching lower bound.",
@@ -44,7 +78,7 @@
       "date": "2026-12-02",
       "topic": "Cryptography",
       "status": "unverified",
-      "verdict": "Still an inference, with no public demonstration. The NSA document does not say any algorithm is broken, and the NSA has not confirmed this reading. Bruce Schneier wrote that a source he calls reliable told him P-256 was broken, but he names nobody and says he does not know the details, so nothing has been published that others can check.",
+      "verdict": "Still an inference, with no public demonstration. The NSA document does not say any algorithm is broken, and Anthropic and OpenAI, which said on December 5 that they found weaknesses in some cryptography in use, named no algorithm. Bruce Schneier wrote that a source he calls reliable told him P-256 was broken, but he names nobody and says he does not know the details, so nothing has been published that others can check.",
       "caveats": [
         "The advisory tells readers to flag elliptic curves other than P-384 and P-521, and points to RSA-3072 or P-384 for roots of trust.",
         "Cloudflare's chief executive told engineers to assume anything using RSA or elliptic curves is at risk. That is a precaution, not a claim of a break.",
@@ -55,7 +89,9 @@
         "Bruce Schneier wrote on December 3 that the advisory \"implies a break to elliptic curve systems\", and that it is almost certainly not one that exposes working systems. In a later, undated addition he wrote that he had heard \"from a reliable source that ECC P-256 was broken\", and that he does not know the details.",
         "Schneier notes that cryptographers call an algorithm broken when it is weaker than expected, not only when real systems can be read.",
         "Vadim Lyubashevsky of IBM told Scientific American he is pretty sure something happened to classical encryption, and gave no specifics. The article says \"We don't know exactly what the NSA found.\"",
-        "VentureBeat reported on December 3 that no lab, researcher or agency has shown a working, public break of deployed internet encryption, and that which equations are affected remains classified."
+        "VentureBeat reported on December 3 that no lab, researcher or agency has shown a working, public break of deployed internet encryption, and that which equations are affected remains classified.",
+        "Anthropic and OpenAI said in a joint statement on December 5 that they had found weaknesses in some internet cryptography. BleepingComputer reported that they did not identify the affected algorithms.",
+        "Google said Chrome will stop trusting certificate authority keys that use ECDSA P-256 from March 15, 2027, BleepingComputer reported on December 4. The report says it is unclear whether the decision is related to the undisclosed discovery."
       ],
       "pushback": [],
       "sources": [
@@ -67,12 +103,16 @@
         { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" },
         { "label": "Bruce Schneier: blog post on the NSA guidance, with later additions", "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" },
         { "label": "Scientific American: what is known about the encryption warnings", "url": "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/" },
-        { "label": "VentureBeat: summary of what is confirmed and what is not", "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it" }
+        { "label": "VentureBeat: summary of what is confirmed and what is not", "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it" },
+        { "label": "Anthropic: joint statement with OpenAI on cryptography", "url": "https://www.anthropic.com/news/joint-statement-cryptography" },
+        { "label": "BleepingComputer: the joint statement names no algorithm", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" },
+        { "label": "BleepingComputer: Chrome to stop trusting P-256 certificate authority keys", "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/" }
       ],
       "history": [
         { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." },
         { "date": "2026-12-04", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of a break of 256-bit curves was found. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement urging a faster move to stronger encryption, Fortune reported, without saying what each company disclosed." },
-        { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. Recorded Bruce Schneier's post of December 3 (https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html), including his later addition that a source he calls reliable told him P-256 was broken. The source is anonymous and no details are given, so the status stays at unverified. Scientific American and VentureBeat, both on December 3, report no public demonstration and no official confirmation." }
+        { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. Recorded Bruce Schneier's post of December 3 (https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html), including his later addition that a source he calls reliable told him P-256 was broken. The source is anonymous and no details are given, so the status stays at unverified. Scientific American and VentureBeat, both on December 3, report no public demonstration and no official confirmation." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Anthropic and OpenAI said on December 5 that they found weaknesses in some cryptography in use (https://www.anthropic.com/news/joint-statement-cryptography), but named no algorithm, so this does not confirm a break of 256-bit curves. Recorded Google's plan to stop trusting P-256 certificate authority keys in Chrome from March 15, 2027 (https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/); the report does not say the plan follows from a break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." }
       ]
     },
     {
@@ -89,7 +129,9 @@
         "Scott Aaronson, whose blog comments fed the rumour, says he never confirmed an RSA break and did not know what the labs' results were.",
         "The NSA advisory of early December still allows 2048-bit RSA for legacy systems, according to The Next Web.",
         "Cloudflare wrote that amid rumours about RSA, elliptic curves and lattices, \"nothing indicates a practical threat\".",
-        "VentureBeat reported on December 3 that RSA-2048 has not been broken, that no public exploit exists, and that the NSA advisory leaves RSA off its list for urgent removal."
+        "VentureBeat reported on December 3 that RSA-2048 has not been broken, that no public exploit exists, and that the NSA advisory leaves RSA off its list for urgent removal.",
+        "Germany's Federal Office for Information Security told Reuters its experts were reviewing the unsubstantiated claims, BleepingComputer reported on December 1.",
+        "Anthropic and OpenAI said on December 5 that they had found weaknesses in some internet cryptography, unrelated to the lattice papers. BleepingComputer reported that they did not identify the affected algorithms."
       ],
       "pushback": [
         { "who": "Steven Murdoch, University College London", "said": "the published result is not about RSA.", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
@@ -100,13 +142,16 @@
         { "label": "Scott Aaronson: blog post", "url": "https://scottaaronson.blog/?p=10379" },
         { "label": "Is RSA Broken Yet? A longer explainer", "url": "https://firedash.github.io/is-rsa-broken-yet/" },
         { "label": "Cloudflare: post on the rumours, updated December 3", "url": "https://blog.cloudflare.com/pq-is-still-safe/" },
-        { "label": "VentureBeat: summary of what is confirmed and what is not", "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it" }
+        { "label": "VentureBeat: summary of what is confirmed and what is not", "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it" },
+        { "label": "BleepingComputer: the rumour and the reaction to Anthropic's disclosure", "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/" },
+        { "label": "BleepingComputer: the joint statement names no algorithm", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" }
       ],
       "history": [
         { "date": "2026-11-25", "status": "unverified", "note": "Scott Aaronson writes that AI labs hold one or more bombshells in cryptography, without knowing what they are." },
         { "date": "2026-11-29", "status": "unverified", "note": "Elon Musk replies to a post claiming RSA-2048 is cracked, saying he has heard it from a few people." },
         { "date": "2026-11-30", "status": "unverified", "note": "Anthropic publishes four papers. They are about lattice cryptography, not RSA." },
-        { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of an RSA break was found. VentureBeat's summary of December 3 (https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it) calls the claim an unsubstantiated rumour." }
+        { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of an RSA break was found. VentureBeat's summary of December 3 (https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it) calls the claim an unsubstantiated rumour." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. The joint statement by Anthropic and OpenAI of December 5 (https://www.anthropic.com/news/joint-statement-cryptography) says they found weaknesses in some cryptography in use but names no algorithm and gives no details, so it does not confirm an RSA break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." }
       ]
     },
     {
@@ -123,7 +168,8 @@
         "It needs large quantum computers that do not exist.",
         "The review group expects the attack to be improved, and advises continuing the move to post-quantum cryptography.",
         "Christopher Peikert of the University of Michigan told Fortune that Anthropic found no improved attack against the standards NIST adopted.",
-        "Cloudflare estimates a straightforward implementation would need at least billions of logical qubits. Its post does not say it reviewed the mathematics itself."
+        "Cloudflare estimates a straightforward implementation would need at least billions of logical qubits. Its post does not say it reviewed the mathematics itself.",
+        "Anthropic and OpenAI said on December 5 that they had also found weaknesses in other cryptography in use, and that those findings are unrelated to these lattice papers and do not affect NIST's post-quantum standards."
       ],
       "pushback": [
         { "who": "Ben Recht", "said": "the papers did not justify an embargo.", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
@@ -133,11 +179,13 @@
         { "label": "Cryptography Incident Review Group: statement", "url": "https://cirg.org/statements/1/" },
         { "label": "Fortune: coverage with outside cryptographers", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" },
         { "label": "Fortune: named cryptographers on the result", "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/" },
-        { "label": "Cloudflare: why the standards are still considered safe", "url": "https://blog.cloudflare.com/pq-is-still-safe/" }
+        { "label": "Cloudflare: why the standards are still considered safe", "url": "https://blog.cloudflare.com/pq-is-still-safe/" },
+        { "label": "Anthropic: joint statement with OpenAI on cryptography", "url": "https://www.anthropic.com/news/joint-statement-cryptography" }
       ],
       "history": [
         { "date": "2026-11-30", "status": "substantiated", "note": "Papers published. The independent review group's statement the same day confirms the result and its limits." },
-        { "date": "2026-12-04", "status": "substantiated", "note": "Re-checked. Cryptographers quoted by Fortune on December 2, including Christopher Peikert and Vadim Lyubashevsky, describe the result as real and far from a practical attack. No retraction or error was found." }
+        { "date": "2026-12-04", "status": "substantiated", "note": "Re-checked. Cryptographers quoted by Fortune on December 2, including Christopher Peikert and Vadim Lyubashevsky, describe the result as real and far from a practical attack. No retraction or error was found." },
+        { "date": "2026-12-06", "status": "substantiated", "note": "Re-checked. No retraction or error was found. Recorded the joint statement of December 5 (https://www.anthropic.com/news/joint-statement-cryptography), which says the labs' undisclosed findings are separate from these papers." }
       ]
     },
     {
