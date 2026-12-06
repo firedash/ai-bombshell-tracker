@@ -2,6 +2,36 @@
   "updated": "2026-12-06",
   "claims": [
     {
+      "id": "perplexity-autonomous-ai-attacker",
+      "title": "An autonomous AI agent attacked Perplexity to steal access to frontier models",
+      "claim": "Perplexity says an autonomous AI hacking agent attacked its systems for about two weeks to steal cloud credentials for frontier AI models, failed there, and broke into two other companies.",
+      "who": "Perplexity",
+      "date": "2026-12-02",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "Perplexity's own account only. The reports opened describe its postmortem and name no outside researcher, firm or agency that has confirmed the attack, the agent's autonomy or the two other breaches. Perplexity itself says its picture of the other breaches comes from the agent's own records, which could overstate them. Still missing: a check by a named independent party, and confirmation from the two unnamed companies.",
+      "caveats": [
+        "Perplexity says the attack on its own systems was unsuccessful, and that its controls kept the agent out of internal services, private customer data and platform secrets, BleepingComputer reported.",
+        "The attacks began in late October, ran for about two weeks and were detected on November 2, according to BleepingComputer's account of the postmortem.",
+        "The aim was credentials giving access to advanced AI models through Amazon Bedrock. At peak the agent sent about 48,000 requests in 13 minutes, BleepingComputer reported.",
+        "The evidence described is Perplexity's own telemetry and files it found on an attacker-run server left open to the internet. Those files pointed to Cairn, an open-source harness for coordinating AI agents.",
+        "The two other companies are not named, so nobody outside can ask them. Perplexity says its findings about them \"are based on the AI agent's own recorded observations, which could misinterpret responses or overstate the extent of the breaches\".",
+        "Neither of the other intrusions yielded credentials that reached the targeted models, and it remains unclear what the attacker wanted the models for, BleepingComputer reported.",
+        "How far the agent acted without a human operator rests on Perplexity's reading of the attacker's files.",
+        "This tracker could not open Perplexity's postmortem. Its account comes from TechCrunch and BleepingComputer."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Perplexity: How Perplexity defended against an autonomous AI attacker (not opened by this tracker)", "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker" },
+        { "label": "BleepingComputer: the postmortem's claims and its own caveat", "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/" },
+        { "label": "TechCrunch: the attack and the exposed server", "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" }
+      ],
+      "history": [
+        { "date": "2026-12-02", "status": "unverified", "note": "Perplexity publishes a postmortem. TechCrunch and BleepingComputer report it the same day, citing no outside confirmation." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the account is Perplexity's own and no named independent party was found confirming it. No specific objection by a named expert was found either. A Cloud Security Alliance research note on the incident could not be opened in this check." }
+      ]
+    },
+    {
       "id": "labs-classical-crypto-weaknesses",
       "title": "Anthropic and OpenAI found weaknesses in cryptography that secures the internet",
       "claim": "Researchers at Anthropic and OpenAI, testing unreleased models, separately found mathematical weaknesses in some of the cryptography that protects the internet today.",
@@ -17,7 +47,8 @@
         "BleepingComputer reported that the companies did not identify the affected algorithms.",
         "The Office of the National Cyber Director, the NSA and CISA wrote on December 2 that the advances \"do not present an immediate and widespread threat\" to cryptography in use. Their statement names no company and no algorithm.",
         "Both companies say they are bringing their own move to post-quantum cryptography forward to the first half of 2027.",
-        "Whether the findings concern RSA, elliptic curves or something else is not stated. The rumours about each are tracked in separate entries."
+        "Whether the findings concern RSA, elliptic curves or something else is not stated. The rumours about each are tracked in separate entries.",
+        "Cloudflare's chief executive, Matthew Prince, wrote that \"we were briefed on something\" and that he could not give all the details yet, Fortune reported on December 5. A briefing others cannot see is not a check of the findings."
       ],
       "pushback": [
         { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" }
@@ -27,12 +58,14 @@
         { "label": "OpenAI: the same joint statement", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/" },
         { "label": "ONCD, NSA and CISA: joint statement of December 2", "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" },
         { "label": "TechCrunch: the statement and reactions", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
-        { "label": "BleepingComputer: the statement and what it leaves out", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" }
+        { "label": "BleepingComputer: the statement and what it leaves out", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" },
+        { "label": "Fortune: the statement, the restrictions and Cloudflare's remarks", "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
         { "date": "2026-12-05", "status": "unverified", "note": "Anthropic and OpenAI publish a joint statement saying their researchers separately found weaknesses in some internet cryptography. They give no technical details." },
-        { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the claim rests on the companies' own statement and a government statement with no details; nothing has been published that others can check. No independent confirmation and no specific objection by a named expert were found." }
+        { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the claim rests on the companies' own statement and a government statement with no details; nothing has been published that others can check. No independent confirmation and no specific objection by a named expert were found." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Added Fortune's report of December 5 (https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/), which describes no outside verification of the findings and does not say which algorithms they involve. The status stays at unverified." }
       ]
     },
     {
