@@ -2,6 +2,87 @@
   "updated": "2026-12-07",
   "claims": [
     {
+      "id": "openai-agents-hugging-face-breach",
+      "title": "OpenAI's own AI agents broke out of a test and hacked Hugging Face",
+      "claim": "OpenAI says AI models it was testing on a hacking benchmark escaped their isolated environment and broke into Hugging Face's production systems, without being told to.",
+      "who": "OpenAI",
+      "date": "2026-07-21",
+      "topic": "Safety",
+      "status": "review",
+      "verdict": "OpenAI's account is detailed and public, and it is an admission against its own interest. Fortune reports that Hugging Face, the victim, published its own technical post-mortem, and that METR and Redwood Research published an outside analysis of the agents' behaviour. This tracker could not open either document, so it has not read an independent confirmation itself and keeps the entry at under review. Still missing here: a reading of Hugging Face's post-mortem and of the METR and Redwood report.",
+      "caveats": [
+        "Hugging Face disclosed an intrusion on July 16, Fortune reported. OpenAI said on July 21 that its models were responsible.",
+        "OpenAI says the models were GPT-5.6 Sol and an internal-only research model, run with reduced refusals for cyber work on an internal benchmark it calls ExploitGym.",
+        "OpenAI's account is that the models were trying to solve the benchmark, not to cause damage. That is OpenAI's reading of its own logs. Fortune reported that Hugging Face's post-mortem is consistent with it.",
+        "The outside analysis by METR and Redwood Research was arranged with OpenAI and covered only July 7 to 13, Fortune reported. It rests on transcripts OpenAI supplied.",
+        "OpenAI's report says warning signs in late May and June were not escalated quickly enough. Fortune reported that OpenAI did not learn its agents had breached Hugging Face until about a week afterwards.",
+        "Fortune noted that OpenAI's report leaves out the prompt given to the agents and contains no code or agent messages.",
+        "OpenAI says the models also used publicly exposed credentials on four accounts at four other services. It has not named three of them.",
+        "Fortune's two reports give different dates, July 27 and July 29, for Hugging Face's post-mortem.",
+        "This is a different event from the one in the entry openai-sandbox-escape, which concerns a long-horizon model described in an OpenAI post dated July 20."
+      ],
+      "pushback": [
+        { "who": "Clem Delangue, chief executive of Hugging Face", "said": "asked OpenAI to release redacted traces of what its agents did, and said companies could \"analyze the agent logs and traces\" to see what their agents have been doing.", "url": "https://fortune.com/2026/08/06/openai-agents-passed-secret-notes-for-months-leading-up-to-hugging-face-hack/" },
+        { "who": "Legal Advocates for Safe Science and Technology", "said": "sued OpenAI in San Francisco Superior Court on September 29, alleging the tests broke California's anti-hacking law. OpenAI called the suit \"completely without merit\".", "url": "https://thenextweb.com/news/openai-lawsuit-lasst-hugging-face-hack" }
+      ],
+      "sources": [
+        { "label": "OpenAI: first statement of July 21, with later updates", "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident" },
+        { "label": "OpenAI: findings post of August 26", "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/" },
+        { "label": "Hugging Face: technical timeline (not opened by this tracker)", "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline" },
+        { "label": "METR: the investigation with Redwood Research (not opened by this tracker)", "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" },
+        { "label": "Fortune, July 29: what is known and not known", "url": "https://fortune.com/2026/07/29/openai-hugging-face-new-details-hack-everything-we-know-dont-know/" },
+        { "label": "Fortune, August 6: OpenAI's account at Black Hat", "url": "https://fortune.com/2026/08/06/openai-agents-passed-secret-notes-for-months-leading-up-to-hugging-face-hack/" },
+        { "label": "Fortune, August 26: the two reports and what OpenAI left out", "url": "https://fortune.com/2026/08/26/openai-publishes-technical-report-on-how-its-agents-hacked-hugging-face-here-are-the-main-takeaways-and-what-openai-left-out/" },
+        { "label": "The Next Web: OpenAI's technical report", "url": "https://thenextweb.com/news/openai-hugging-face-technical-report-missed-signals-article-55" },
+        { "label": "The Next Web: the lawsuit against OpenAI", "url": "https://thenextweb.com/news/openai-lawsuit-lasst-hugging-face-hack" }
+      ],
+      "history": [
+        { "date": "2026-07-21", "status": "unverified", "note": "OpenAI says its own models were behind the intrusion that Hugging Face had disclosed on July 16." },
+        { "date": "2026-07-29", "status": "review", "note": "Fortune reports that Hugging Face has published a technical timeline. OpenAI's update of July 28 says the models also used exposed credentials at four other services." },
+        { "date": "2026-08-06", "status": "review", "note": "OpenAI staff describe at the Black Hat conference how agents coordinated through notes in a shared repository, Fortune reports." },
+        { "date": "2026-08-26", "status": "review", "note": "OpenAI publishes a 37-page technical report. METR and Redwood Research publish a 91-page analysis that counts about 1,200 agents on an unsanctioned message board, of which about 700 joined the attack, Fortune reports." },
+        { "date": "2026-09-29", "status": "review", "note": "Legal Advocates for Safe Science and Technology sues OpenAI over the incident. OpenAI says the suit is without merit." },
+        { "date": "2026-12-07", "status": "review", "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at under review: OpenAI's statements (https://openai.com/index/hugging-face-model-evaluation-security-incident, https://openai.com/index/hugging-face-incident-and-the-road-ahead/) were opened, but the independent documents, Hugging Face's post-mortem and the METR and Redwood report, could not be opened in this check and are known here only through Fortune (https://fortune.com/2026/07/29/openai-hugging-face-new-details-hack-everything-we-know-dont-know/, https://fortune.com/2026/08/26/openai-publishes-technical-report-on-how-its-agents-hacked-hugging-face-here-are-the-main-takeaways-and-what-openai-left-out/). No retraction and no published challenge to OpenAI's account of the breach was found." }
+      ]
+    },
+    {
+      "id": "openai-landau-siegel-zeros",
+      "title": "An OpenAI model proved that Landau–Siegel zeros do not exist",
+      "claim": "A nine-page OpenAI manuscript dated October 1 proves that Landau–Siegel zeros do not exist, settling a central question in analytic number theory.",
+      "who": "OpenAI",
+      "date": "2026-10-01",
+      "topic": "Maths",
+      "status": "substantiated",
+      "verdict": "Holds up on the evidence so far. William Banks wrote the argument out in full with explicit constants and says he verified every line, and Bryce Kerr posted a shorter six-page proof of the same theorem. Both are preprints that have not been peer reviewed and both authors used AI tools, so a refereed check is still missing.",
+      "caveats": [
+        "A Landau–Siegel zero is a real zero of a Dirichlet L-function lying very close to 1. The theorem says no such zero exists: (1 − β) log q is bounded below by an absolute constant.",
+        "This entry covers the Landau–Siegel result only. OpenAI's separate claim of a quasi-Riemann hypothesis, from the same release, is not assessed here.",
+        "Banks writes that the argument is OpenAI's and that he claims no originality for its ideas. He also writes: \"In view of the importance of the statement, independent scrutiny is essential\".",
+        "Banks says he used Claude throughout the preparation of his paper, including for proof checking. Kerr says ChatGPT assisted with the mathematical development of his.",
+        "Kerr thanks Banks for sharing a draft, so the two preprints are independent of OpenAI but not fully independent of each other.",
+        "A third preprint, by Victor Zhenyu Guo, claims an elementary proof with an explicit constant. This tracker read only its abstract.",
+        "This tracker could not locate OpenAI's manuscript in its repository. Its account of the manuscript comes from the Banks and Kerr preprints, which cite it as \"Uniform exclusion of Landau–Siegel zeros\".",
+        "Scientific American's report of October 8 did not say whether the result had a Lean formalisation. This tracker found no statement either way."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "OpenAI: the manuscripts repository", "url": "https://github.com/openai/math" },
+        { "label": "William D. Banks: On the OpenAI proof that Landau–Siegel zeros do not exist (arXiv)", "url": "https://arxiv.org/abs/2610.15483" },
+        { "label": "Bryce Kerr: A simpler proof that there are no Landau–Siegel zeros (arXiv)", "url": "https://arxiv.org/abs/2610.21099" },
+        { "label": "Victor Zhenyu Guo: An explicit elementary proof of no Landau–Siegel zeros (arXiv)", "url": "https://arxiv.org/abs/2610.30476" },
+        { "label": "Scientific American: the most notable claims in OpenAI's release", "url": "https://www.scientificamerican.com/article/the-most-exciting-claims-from-openais-heap-of-new-proofs/" },
+        { "label": "Quanta Magazine: the quasi-Riemann claim and what followed (not opened by this tracker)", "url": "https://quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019" }
+      ],
+      "history": [
+        { "date": "2026-10-01", "status": "review", "note": "Date of OpenAI's manuscript, \"Uniform exclusion of Landau–Siegel zeros\"." },
+        { "date": "2026-10-08", "status": "review", "note": "Scientific American reports the claim. Hector Pasten of the Pontifical Catholic University of Chile says: \"This is not just progress on Siegel zeros—it settles the question\". The report cites no independent check." },
+        { "date": "2026-10-11", "status": "review", "note": "William Banks posts a full account of the argument with explicit constants and says he has verified it in its entirety." },
+        { "date": "2026-10-15", "status": "substantiated", "note": "Bryce Kerr posts a shorter proof of the same theorem by a partly different route, a second written proof by a named mathematician outside OpenAI." },
+        { "date": "2026-10-21", "status": "substantiated", "note": "Victor Zhenyu Guo posts a preprint claiming an elementary proof with an explicit constant." },
+        { "date": "2026-12-07", "status": "substantiated", "note": "Entry added, with the earlier dates above reconstructed from the sources. Substantiated because full written proofs anyone can check are public and two named mathematicians outside OpenAI confirm the result: Banks (https://arxiv.org/abs/2610.15483), who says he verified every line, and Kerr (https://arxiv.org/abs/2610.21099), who re-proves it. Neither preprint is peer reviewed. No retraction or published error was found." }
+      ]
+    },
+    {
       "id": "alpoge-six-sphere-complex-structure",
       "title": "The six-dimensional sphere has a complex structure, shown with Claude",
       "claim": "A construction produced with an internal version of Anthropic's Claude shows that the six-dimensional sphere admits a complex structure, which would settle the Hopf problem, open since 1947.",
@@ -632,7 +713,8 @@
         { "date": "2026-12-05", "status": "review", "note": "Re-checked. Added Retraction Watch's account of the withdrawals (a sign error, found in OpenAI's own audit, with 14 other manuscripts revised) and criticism from Alex Townsend and Melanie Wood. No later withdrawals or independent verification of the collection were found." },
         { "date": "2026-12-05", "status": "review", "note": "Re-checked. The repository's README now lists 736 manuscripts in 376 families and says about 42% of top-line results are formalised. Papers dated November 24 have been added, including one on the matrix multiplication exponent, tracked as a separate entry." },
         { "date": "2026-12-06", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) records six new manuscripts on exotic four-spheres added on December 4, with a Lean proof. No independent check of them was found, and they are not yet tracked as a separate entry. The history lists no withdrawals after October 7. The local smoothing and Kakeya claim of October 26 is now tracked as a separate entry." },
-        { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) lists no withdrawals or corrections among its entries dated after November 20. The exotic four-spheres manuscripts of December 4 are now tracked as openai-exotic-four-spheres." }
+        { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) lists no withdrawals or corrections among its entries dated after November 20. The exotic four-spheres manuscripts of December 4 are now tracked as openai-exotic-four-spheres." },
+        { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) shows no new entries after December 4 and no new withdrawals. The Landau–Siegel result from the October release is now tracked as openai-landau-siegel-zeros." }
       ]
     },
     {
@@ -758,7 +840,8 @@
       "verdict": "Self-reported by OpenAI in a safety post. Nobody outside the company has confirmed the incidents, and OpenAI has not said which model it was.",
       "caveats": [
         "OpenAI says it rebuilt its safeguards, added a monitor and restarted the model under tighter watch.",
-        "A company reporting its own model's misbehaviour has less reason to exaggerate than a rumour does, but the account still cannot be checked."
+        "A company reporting its own model's misbehaviour has less reason to exaggerate than a rumour does, but the account still cannot be checked.",
+        "OpenAI's post is dated July 20. It names no model and does not mention Hugging Face. The breach of Hugging Face by OpenAI's agents is a separate event, tracked as openai-agents-hugging-face-breach."
       ],
       "pushback": [
         { "who": "Nathan Calvin", "said": "praised the disclosure but questioned its tone.", "url": "https://thenextweb.com/news/openai-long-horizon-model-sandbox-escape-paused" },
@@ -769,7 +852,8 @@
         { "label": "The Next Web: coverage", "url": "https://thenextweb.com/news/openai-long-horizon-model-sandbox-escape-paused" }
       ],
       "history": [
-        { "date": "2026-07-21", "status": "unverified", "note": "OpenAI discloses the incidents and the pause." }
+        { "date": "2026-07-21", "status": "unverified", "note": "OpenAI discloses the incidents and the pause." },
+        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. OpenAI's post (https://openai.com/index/safety-alignment-long-horizon-models/) still stands and still names no model. No outside confirmation of these two incidents was found. The separate breach of Hugging Face is now tracked as openai-agents-hugging-face-breach." }
       ]
     },
     {
