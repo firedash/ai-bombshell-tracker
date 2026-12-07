@@ -2,6 +2,43 @@
   "updated": "2026-12-07",
   "claims": [
     {
+      "id": "alpoge-six-sphere-complex-structure",
+      "title": "The six-dimensional sphere has a complex structure, shown with Claude",
+      "claim": "A construction produced with an internal version of Anthropic's Claude shows that the six-dimensional sphere admits a complex structure, which would settle the Hopf problem, open since 1947.",
+      "who": "Levent Alpöge, a mathematician at Anthropic",
+      "date": "2026-08-23",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "The write-up is public, and so is a Lean formalisation that Scientific American attributes to Boris Alexeev, a researcher at OpenAI. That is a check from outside Anthropic, but the same report said the result remained unverified, and the strongest expert comment it quotes is that the construction is plausible. Still missing: a named expert's statement that the proof is correct, or an independent audit showing that the Lean statement is the Hopf problem and that the code builds cleanly.",
+      "caveats": [
+        "The Hopf problem asks whether the six-dimensional sphere can carry a complex structure. Scientific American reported that Heinz Hopf showed high-dimensional spheres generally lack one and could not settle the six-dimensional case.",
+        "Alpöge posted a document of more than 100 pages on August 23. Scientific American reported that the full document was \"nigh-indecipherable\".",
+        "The Lean repository's README states the theorem as \"The six-sphere admits a complex manifold structure compatible with its standard topology\", and says the statement was adapted from the Formal Conjectures project.",
+        "The README does not name its author, list the axioms used or describe any outside review. The attribution to Alexeev comes from Scientific American.",
+        "A Lean check shows the formal statement follows from the axioms. People still have to confirm that the statement is the famous problem and not a subtly different one.",
+        "Robert Bryant of Duke University told Scientific American: \"There seems to be an emerging consensus that the construction is plausible.\" Plausible is short of confirmed.",
+        "Philip Engel of the University of Illinois Chicago posted an explanation of the construction on August 27 and told Scientific American: \"There is a new geometric object in the world that we now know about and can explore.\" This tracker could not open his write-up.",
+        "How much of the work was the model's is not documented. Scientific American describes the model only as an internal version of Claude.",
+        "This tracker could not open Alpöge's post on X or his document. Its account of them comes from Scientific American, whose article first appeared in Spektrum der Wissenschaft."
+      ],
+      "pushback": [
+        { "who": "Ilka Agricola, University of Marburg", "said": "\"You don't know how many prompts were needed to arrive at the result, how much human fine-tuning was required, and so on.\"", "url": "https://www.scientificamerican.com/article/ai-solves-79-year-old-math-mystery-of-six-dimensional-spheres/" }
+      ],
+      "sources": [
+        { "label": "Levent Alpöge: the announcement on X (not opened by this tracker)", "url": "https://x.com/__alpoge__/status/2091639597193368014" },
+        { "label": "Levent Alpöge: the document (PDF, not opened by this tracker)", "url": "https://alpo.ge/s6.pdf" },
+        { "label": "Lean formalisation of the Hopf problem (GitHub)", "url": "https://github.com/plby/HopfProblem" },
+        { "label": "Philip Engel: explanation of the construction (PDF, not opened by this tracker)", "url": "https://philip-engel.github.io/S6.pdf" },
+        { "label": "Scientific American: the claim, the Lean formalisation and mathematicians' reactions", "url": "https://www.scientificamerican.com/article/ai-solves-79-year-old-math-mystery-of-six-dimensional-spheres/" }
+      ],
+      "history": [
+        { "date": "2026-08-23", "status": "review", "note": "Alpöge posts a document of more than 100 pages with a purported proof that the six-dimensional sphere has a complex structure." },
+        { "date": "2026-08-27", "status": "review", "note": "Philip Engel posts an explanation of the construction. Around the same time Boris Alexeev of OpenAI formalises the proof in Lean, Scientific American later reports." },
+        { "date": "2026-09-24", "status": "review", "note": "Scientific American reports that the result remains unverified and quotes Robert Bryant saying a consensus is emerging that the construction is plausible." },
+        { "date": "2026-12-07", "status": "review", "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at under review: the document and a Lean formalisation (https://github.com/plby/HopfProblem) are public, but the report opened (https://www.scientificamerican.com/article/ai-solves-79-year-old-math-mystery-of-six-dimensional-spheres/) calls the result unverified, and this tracker could not confirm who built the Lean code, which axioms it uses or whether its statement has been audited. No later named confirmation and no published error were found. The document, Engel's write-up and other coverage could not be opened in this check." }
+      ]
+    },
+    {
       "id": "openai-exotic-four-spheres",
       "title": "An OpenAI model disproved the smooth Poincaré conjecture in four dimensions",
       "claim": "OpenAI says the smooth four-dimensional Poincaré conjecture is false: six manuscripts in its repository of model-produced mathematics construct exotic four-spheres, with a Lean proof.",
@@ -54,7 +91,8 @@
         "Classified material was not put at risk in that breach, according to the unnamed sources. The CIA declined to comment, The Next Web reported.",
         "CrowdStrike said a China-linked group it calls Vapor Panda used Artex against more than 200 organisations in 14 countries from October 17, BleepingComputer reported on November 2. The victims named there include US telecom and pharmaceutical firms and no US government agency.",
         "CISA said on November 30 that it had responded to \"numerous incidents\" involving such AI attack frameworks, including at federal civilian agencies, and named Artex as one example, BleepingComputer reported. CISA named no victims and no attacker.",
-        "An FBI notice of December 5 says hackers have used largely automated AI tools against government and critical infrastructure since at least October, and calls Artex one example. The notice names no victims and gives no count of incidents, The Next Web reported. This tracker could not open the notice itself."
+        "An FBI notice of December 5 says hackers have used largely automated AI tools against government and critical infrastructure since at least October, and calls Artex one example. The notice names no victims and gives no count of incidents, The Next Web reported. This tracker could not open the notice itself.",
+        "BleepingComputer's report on the same notice says it lists 102 internet addresses tied to AI-powered attack activity. The report attributes no attack to China and mentions no breach of the CIA or FBI."
       ],
       "pushback": [
         { "who": "Brett Leatherman, FBI Cyber Branch", "said": "said the FBI has not directly attributed an attack on critical infrastructure to Artex, while activity on federal networks looks similar to what industry is tracking, as reported by The Next Web from a Nextgov/FCW interview.", "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" },
@@ -64,6 +102,7 @@
         { "label": "Microsoft: What defenders need to know about ARTEX (November 25)", "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" },
         { "label": "The Next Web: the New York Times report and the responses", "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" },
         { "label": "The Next Web: the FBI notice of December 5", "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure" },
+        { "label": "BleepingComputer: the FBI notice of December 5", "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/" },
         { "label": "The Next Web: Microsoft's report on groups using Artex", "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers" },
         { "label": "The Next Web: the November 24 report on the CIA, ODNI and NGA breach", "url": "https://thenextweb.com/news/cia-odni-nga-breach-artex-jay-clayton-acting-cyber-director" },
         { "label": "BleepingComputer: the reported breach of a CIA intelligence analysis system", "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/" },
@@ -76,7 +115,8 @@
         { "date": "2026-12-04", "status": "unverified", "note": "The New York Times reports that US officials believe China-linked hackers are most likely behind several breaches of government networks, including systems used by the CIA and FBI, and that Artex was used." },
         { "date": "2026-12-05", "status": "unverified", "note": "The FBI issues a public notice on largely automated AI-driven attacks, naming Artex as one example and no victims." },
         { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the attribution and the tool's role in these breaches rest on unnamed officials, with no formal attribution and no evidence others can inspect. The New York Times article, the FBI notice and several other reports could not be opened in this check." },
-        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No formal attribution and no technical evidence tying Artex to the agency breaches was found. Recorded earlier reports this entry had missed: the November 24 account of the CIA, ODNI and NGA breach (https://thenextweb.com/news/cia-odni-nga-breach-artex-jay-clayton-acting-cyber-director, https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/), CISA's warning of November 30 (https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/) and CrowdStrike's report on a China-linked group using Artex (https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs). These support that Artex is in use by China-linked groups and that federal agencies have been hit by such tools. The link between the two in the CIA and FBI breaches still rests on unnamed sources, so the status stays at unverified." }
+        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No formal attribution and no technical evidence tying Artex to the agency breaches was found. Recorded earlier reports this entry had missed: the November 24 account of the CIA, ODNI and NGA breach (https://thenextweb.com/news/cia-odni-nga-breach-artex-jay-clayton-acting-cyber-director, https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/), CISA's warning of November 30 (https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/) and CrowdStrike's report on a China-linked group using Artex (https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs). These support that Artex is in use by China-linked groups and that federal agencies have been hit by such tools. The link between the two in the CIA and FBI breaches still rests on unnamed sources, so the status stays at unverified." },
+        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No on-record attribution of the agency breaches was found. Recorded BleepingComputer's report of December 6 on the FBI notice (https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/), which names no victims and attributes nothing to China. The notice itself could still not be opened. The status stays at unverified." }
       ]
     },
     {
@@ -130,7 +170,8 @@
         "Ollie Whitehouse, chief technical officer of the UK's National Cyber Security Centre, which the NSA briefed, told the Financial Times: \"There has been a discovery, and that discovery is new, and that discovery is valid.\" He said it posed no immediate threat, The Next Web reported on December 6. He gave no technical details, and this tracker did not open the Financial Times report.",
         "Axios reported on December 6 that Anthropic, OpenAI and, to a lesser extent, Google told the US government their models were advancing faster than expected on mathematics that could help break encryption, that the labs have not broken encryption but believe they plausibly could with enough computing power, and that the administration asked them to pause the work. The Next Web, which relayed the report, says its sources are not named and that it has not verified it.",
         "The statement does not say whether an attack would need a quantum computer, The Next Web noted.",
-        "OpenAI's chief research officer, Mark Chen, told staff on November 12 to stop using its models on mathematics that could break encryption, and warned a breakthrough could \"melt the internet\", The Information reported, according to The Next Web on December 1. That is a report of an internal instruction, not evidence of what was found."
+        "OpenAI's chief research officer, Mark Chen, told staff on November 12 to stop using its models on mathematics that could break encryption, and warned a breakthrough could \"melt the internet\", The Information reported, according to The Next Web on December 1. That is a report of an internal instruction, not evidence of what was found.",
+        "Reuters reported on December 6, citing two unnamed people, that the NSA is weighing rules that could require security clearances for sensitive cryptography work at AI companies, and that Google, OpenAI and Anthropic have paused such research at the agency's request, according to The Next Web on December 7. The Next Web says it has not verified the report, and its account names no algorithm and describes no finding."
       ],
       "pushback": [
         { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" }
@@ -144,7 +185,8 @@
         { "label": "Fortune: the statement, the restrictions and Cloudflare's remarks", "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/" },
         { "label": "The Next Web: the statement, the NCSC's comment and other reactions", "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement" },
         { "label": "The Next Web: Axios's report on the labs' talks with the NSA", "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios" },
-        { "label": "The Next Web: OpenAI's reported instruction to staff on cryptography", "url": "https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet" }
+        { "label": "The Next Web: OpenAI's reported instruction to staff on cryptography", "url": "https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet" },
+        { "label": "The Next Web: Reuters's report on NSA plans for AI cryptography research", "url": "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
@@ -152,7 +194,8 @@
         { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the claim rests on the companies' own statement and a government statement with no details; nothing has been published that others can check. No independent confirmation and no specific objection by a named expert were found." },
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Added Fortune's report of December 5 (https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/), which describes no outside verification of the findings and does not say which algorithms they involve. The status stays at unverified." },
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Recorded two reports from The Next Web of December 6. One (https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement) quotes Ollie Whitehouse of the UK's National Cyber Security Centre telling the Financial Times that the discovery is new and valid. The other (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios) describes an Axios report, based on unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, and that the administration asked them to pause the work. A named official vouching for findings nobody outside can inspect does not meet the bar for a higher status, so the status stays at unverified." },
-        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded The Next Web's account of December 1 (https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet) of a reported OpenAI instruction to staff, dated November 12, to keep its models off encryption-breaking mathematics. The status stays at unverified." }
+        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded The Next Web's account of December 1 (https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet) of a reported OpenAI instruction to staff, dated November 12, to keep its models off encryption-breaking mathematics. The status stays at unverified." },
+        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. Recorded The Next Web's account of December 7 (https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters) of a Reuters report, based on unnamed sources, that the NSA is weighing security clearances for AI cryptography research and that three labs have paused such work at its request. The report concerns how the research is handled, not what was found. No algorithm, method or outside check has been published, so the status stays at unverified." }
       ]
     },
     {
@@ -394,7 +437,8 @@
       ],
       "history": [
         { "date": "2026-11-20", "status": "review", "note": "Paper and Lean formalisation posted on GitHub." },
-        { "date": "2026-12-04", "status": "review", "note": "Re-checked. The repository's README still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt." }
+        { "date": "2026-12-04", "status": "review", "note": "Re-checked. The repository's README still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt." },
+        { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. No independent confirmation and no published objection were found." }
       ]
     },
     {
@@ -545,7 +589,8 @@
         { "date": "2026-10-26", "status": "unverified", "note": "OpenAI announces the result. The physics group holds back the AI-produced material, so nothing can be checked." },
         { "date": "2026-11-10", "status": "review", "note": "The group led by David Gross posts the Lean code and an assessment saying that in its opinion the submission proves existence. It does not claim to fully understand the proof." },
         { "date": "2026-11-25", "status": "review", "note": "The group's repository is updated. It lists a second OpenAI submission and a submission from Alpöge and Sussman marked as work in progress." },
-        { "date": "2026-12-05", "status": "review", "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at under review because the only assessment comes from a group appointed through OpenAI. No confirmation from outside that group and no published error were found." }
+        { "date": "2026-12-05", "status": "review", "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at under review because the only assessment comes from a group appointed through OpenAI. No confirmation from outside that group and no published error were found." },
+        { "date": "2026-12-07", "status": "review", "note": "Re-checked. The group's repository (https://github.com/yang-mills-group/YM) still shows November 25 as its last update, when it added a summary covering OpenAI's submission of November 4. It reports no confirmation from outside the group and no error." }
       ]
     },
     {
