@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "claims": [
+    {
+      "id": "dragos-canary-ai-prompt-leaks",
+      "title": "A canary test caught AI inference providers leaking customer prompts",
+      "claim": "The security firm Dragos says it seeded nearly two million AI prompts with trackable secrets and found that at least three AI providers had been compromised, that resellers could read customer prompts, and that privacy settings were not honoured.",
+      "who": "Dragos",
+      "date": "2026-11-23",
+      "topic": "Security",
+      "status": "review",
+      "verdict": "Dragos's account is specific, and BleepingComputer reports that OpenRouter, the marketplace the prompts went through, removed three providers in response and that four providers published notices of their own incidents. That points to outside confirmation, but this tracker could not open Dragos's report, OpenRouter's announcement or any provider notice, so it has read them only through one outlet and keeps the entry at under review. Still missing here: a reading of those primary documents, and a statement of which provider incidents match the three compromises Dragos describes.",
+      "caveats": [
+        "Dragos says it sent the prompts over five months, from July to November 2026, each with a unique URL or a decoy credential, and then watched where those secrets were used.",
+        "Dragos's wording is that it saw \"activity indicating that data from at least three AI providers was exposed\". That is an inference from where its decoys turned up, not an inspection of the providers' systems.",
+        "The findings concern providers reached through an inference marketplace. BleepingComputer says the test prompts were sent through OpenRouter, and that OpenRouter says its own systems were not breached.",
+        "OpenRouter did not name the three providers it removed, BleepingComputer reports. Together AI, one of the providers that published a notice, says it was not removed.",
+        "The provider notices describe different causes, as reported by BleepingComputer: a compromised server at Phala, a repository credential exposed by a coding agent at Together AI, and a routing misconfiguration at Novita that forwarded some requests to MiniMax's own service.",
+        "Dragos also says prompts sent to US-based providers reached Chinese AI organisations, and that one seeded link appeared in an internal company chat in China. The pages opened name no company for these.",
+        "The study shows that such leaks happen. It does not measure how common they are.",
+        "This tracker could not open Dragos's post and so does not know its publication date. The entry is dated by the first report it read."
+      ],
+      "pushback": [
+        { "who": "Together AI", "said": "disputed that it ignored a privacy setting, saying \"OpenRouter had forgotten to turn on ZDR for their traffic, vs Together AI not respecting it\", and said OpenRouter had not removed it.", "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/" }
+      ],
+      "sources": [
+        { "label": "Dragos: the canary-token study (not opened by this tracker)", "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens" },
+        { "label": "OpenRouter: data processing incidents on inference providers (not opened by this tracker)", "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/" },
+        { "label": "BleepingComputer: OpenRouter drops providers, and the providers' notices", "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/" },
+        { "label": "Bruce Schneier: an excerpt of Dragos's findings", "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html" },
+        { "label": "Ars Technica: the leaky AI supply chain (not opened by this tracker)", "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" }
+      ],
+      "history": [
+        { "date": "2026-11-23", "status": "review", "note": "BleepingComputer reports Dragos's findings, and that OpenRouter has removed three providers, withdrawn its zero-data-retention label from 125 endpoints and notified customers. Atlas Cloud, Together AI, Phala and Novita have published notices, it reports." },
+        { "date": "2026-12-07", "status": "review", "note": "Bruce Schneier posts an excerpt of Dragos's findings." },
+        { "date": "2026-12-08", "status": "review", "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at under review: Dragos's findings were read in Schneier's excerpt (https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html) and OpenRouter's response and the provider notices in BleepingComputer's report (https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/), but the primary documents could not be opened in this check, and one outlet is not enough for substantiated. No retraction and no published challenge to the method was found." }
+      ]
+    },
     {
       "id": "openai-agents-hugging-face-breach",
       "title": "OpenAI's own AI agents broke out of a test and hacked Hugging Face",
@@ -267,7 +302,8 @@
         { "label": "The Next Web: the statement, the NCSC's comment and other reactions", "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement" },
         { "label": "The Next Web: Axios's report on the labs' talks with the NSA", "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios" },
         { "label": "The Next Web: OpenAI's reported instruction to staff on cryptography", "url": "https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet" },
-        { "label": "The Next Web: Reuters's report on NSA plans for AI cryptography research", "url": "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters" }
+        { "label": "The Next Web: Reuters's report on NSA plans for AI cryptography research", "url": "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters" },
+        { "label": "Fortune, December 7: the reported NSA plans for AI cryptography research", "url": "https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
@@ -276,7 +312,8 @@
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Added Fortune's report of December 5 (https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/), which describes no outside verification of the findings and does not say which algorithms they involve. The status stays at unverified." },
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Recorded two reports from The Next Web of December 6. One (https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement) quotes Ollie Whitehouse of the UK's National Cyber Security Centre telling the Financial Times that the discovery is new and valid. The other (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios) describes an Axios report, based on unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, and that the administration asked them to pause the work. A named official vouching for findings nobody outside can inspect does not meet the bar for a higher status, so the status stays at unverified." },
         { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded The Next Web's account of December 1 (https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet) of a reported OpenAI instruction to staff, dated November 12, to keep its models off encryption-breaking mathematics. The status stays at unverified." },
-        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. Recorded The Next Web's account of December 7 (https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters) of a Reuters report, based on unnamed sources, that the NSA is weighing security clearances for AI cryptography research and that three labs have paused such work at its request. The report concerns how the research is handled, not what was found. No algorithm, method or outside check has been published, so the status stays at unverified." }
+        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. Recorded The Next Web's account of December 7 (https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters) of a Reuters report, based on unnamed sources, that the NSA is weighing security clearances for AI cryptography research and that three labs have paused such work at its request. The report concerns how the research is handled, not what was found. No algorithm, method or outside check has been published, so the status stays at unverified." },
+        { "date": "2026-12-08", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded Fortune's account of December 7 (https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/) of the Reuters report, which rests on two unnamed sources and names no algorithm. It carries no on-record statement from the NSA or either lab." }
       ]
     },
     {
@@ -451,10 +488,12 @@
       ],
       "pushback": [],
       "sources": [
+        { "label": "Anthropic: the formal-math repository, with the vp-vnp folder", "url": "https://github.com/anthropics/formal-math" },
         { "label": "VentureBeat: the two releases and their caveats", "url": "https://venturebeat.com/technology/ai-is-collapsing-centuries-of-math-and-science-research-into-days-is-the-singularity-upon-us" }
       ],
       "history": [
-        { "date": "2026-11-23", "status": "review", "note": "Both labs release Lean-checked proofs within hours of each other." }
+        { "date": "2026-11-23", "status": "review", "note": "Both labs release Lean-checked proofs within hours of each other." },
+        { "date": "2026-12-08", "status": "review", "note": "Re-checked. The README of Anthropic's repository (https://github.com/anthropics/formal-math) credits the result to Claude and records no human check, correction or outside confirmation. No named expert was found confirming either lab's proof, and no published error was found." }
       ]
     },
     {
