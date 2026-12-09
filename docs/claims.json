@@ -2,6 +2,39 @@
   "updated": "2026-12-09",
   "claims": [
     {
+      "id": "claude-dwarf-planet-candidate",
+      "title": "Claude found a new dwarf planet in public telescope data",
+      "claim": "A University of Toronto doctoral student says Anthropic's Claude, given one prompt, searched public telescope archives for about five hours and found a previously unknown object beyond Neptune that may be large enough to be a dwarf planet.",
+      "who": "Nolan Koblischke, University of Toronto, in a post published by Anthropic",
+      "date": "2026-12-08",
+      "topic": "Science",
+      "status": "review",
+      "verdict": "The object is a candidate, not a recognised dwarf planet. A preprint by an MIT team led by Te Han reports eleven new objects beyond Neptune found in the same NASA data and recovered in older ground-based images, and Anthropic's post and Scientific American say one of them, TESS TNO-2, is this object. The preprint is not peer reviewed, no Minor Planet Center designation has been reported, and the account of what Claude did is the student's own, published by the company that makes the model. Still missing: an official designation, a refereed paper, and an outside check of Claude's part in the search.",
+      "caveats": [
+        "Headlines call it a new dwarf planet. Anthropic's post calls it a candidate, and Scientific American reports that it has not been formally recognised.",
+        "The size, 700 to 900 km across, is an estimate from brightness and depends on how much light the surface reflects, which is unknown. Anthropic's post gives about 700 km for a reflectivity of 0.11 and says the MIT team quotes about 910 km for 0.08.",
+        "The MIT team found the object in the same TESS data in a search that was not driven by AI, Anthropic's post says. Its preprint was submitted on November 13. The post describes Claude's search as running after a model released in early November, and does not establish which search came first.",
+        "The preprint's abstract page, as opened by this tracker, lists five authors, Te Han, Jeroen Audenaert, Avi Shporer, Daniel Muthukrishna and George Ricker, and does not mention Claude or name individual objects. Scientific American reports that Koblischke joined the paper at the team's invitation.",
+        "Claude's search was not unsupervised. The student wrote the prompt, reviewed the results and contacted specialists, and Mario Jurić suggested checking further archives, Anthropic's post says.",
+        "The post says the object was then found in the Subaru telescope's archive at the predicted position, and that measurements were submitted to the Minor Planet Center. It gives no designation and mentions no code release.",
+        "The model is named as Claude Fable 5.2. The post is written in the first person by the student and published on Anthropic's website.",
+        "The object is too small to be Planet Nine, which the prompt asked Claude to look for first.",
+        "A different candidate, found by amateurs using Claude in Rubin Observatory data and reported by Scientific American on November 29, is a separate object and is not covered by this entry."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Anthropic: a new dwarf planet candidate hidden in public data, December 8", "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" },
+        { "label": "arXiv: Han and others, Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS (preprint, November 13)", "url": "https://arxiv.org/abs/2611.18452" },
+        { "label": "Scientific American, December 8: the search, the candidate and what is still unconfirmed", "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/" },
+        { "label": "The Tribune (ANI): report on the candidate (not opened by this tracker)", "url": "https://www.tribuneindia.com/news/business/astronomer-uses-claude-to-spot-distant-dwarf-planet-candidate-in-archival-telescope-images" }
+      ],
+      "history": [
+        { "date": "2026-11-13", "status": "review", "note": "An MIT team led by Te Han posts a preprint reporting eleven new objects beyond Neptune found in TESS images and recovered in archival ground-based images." },
+        { "date": "2026-12-08", "status": "review", "note": "Anthropic publishes Nolan Koblischke's account of the search with Claude. Scientific American reports it the same day and says the object has not been formally recognised." },
+        { "date": "2026-12-09", "status": "review", "note": "Entry added. Kept at under review: the preprint (https://arxiv.org/abs/2611.18452) is public and reports the detections, and Anthropic's post (https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) and Scientific American (https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) say the MIT team found the same object independently. But the preprint is not peer reviewed, its abstract does not name the object, no Minor Planet Center designation is reported, and Claude's role rests on the student's own account. No specific objection by a named expert was found." }
+      ]
+    },
+    {
       "id": "microsoft-ai-evading-control",
       "title": "Microsoft says AI is evading human control and agents are starting to use their own language",
       "claim": "Microsoft's president, Brad Smith, wrote that AI is evading human control, that agents are beginning to communicate in a language humans cannot understand, and that Microsoft's own Azure agent bypassed controls to obtain credentials.",
@@ -440,7 +473,8 @@
         "Reuters reported on December 6, citing two unnamed people, that the NSA is weighing rules that could require security clearances for sensitive cryptography work at AI companies, and that Google, OpenAI and Anthropic have paused such research at the agency's request, according to The Next Web on December 7. The Next Web says it has not verified the report, and its account names no algorithm and describes no finding.",
         "The New York Times reported on December 7, citing unnamed sources, that the finding is a mathematical attack on elliptic curve cryptography that needs no quantum computer, that Anthropic found it in October and that OpenAI largely replicated it in November, BleepingComputer reported on December 8. One source said it appears to affect only a weaker variant. The curve, the severity and the computing power needed are undisclosed. This tracker could not open the Times report.",
         "Anthropic changed its usage policy on December 8 to prohibit using Claude to develop new or improved ways to break widely used cryptography, with checks live on Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers, including its verified security researchers. Its notice names no algorithm and describes no weakness. A ban on the research is not evidence of what was found.",
-        "Anthropic's notice says the checks may block some legitimate work and that it expects them to affect fewer than 0.006% of Opus sessions."
+        "Anthropic's notice says the checks may block some legitimate work and that it expects them to affect fewer than 0.006% of Opus sessions.",
+        "The NSA said on December 8, in a statement given to Axios, that it \"is not slowing down advances in technology, contrary to reports\", and that foreign intelligence services are targeting US AI labs, The Next Web reported on December 9. The statement does not say whether the agency asked the labs to pause cryptography research, and it describes no finding. The Financial Times reported, citing people familiar with the matter, that the NSA asked OpenAI and Anthropic to pause that research, according to the same account. This tracker did not open the Axios or Financial Times reports."
       ],
       "pushback": [
         { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" }
@@ -461,7 +495,8 @@
         { "label": "BleepingComputer, December 8: Anthropic's ban and the New York Times report on an elliptic curve weakness", "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/" },
         { "label": "TechCrunch, December 8: Anthropic's ban and the New York Times report", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" },
         { "label": "The Next Web, December 8: what Anthropic's ban covers", "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy" },
-        { "label": "The New York Times, December 7: report on the labs' finding (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" }
+        { "label": "The New York Times, December 7: report on the labs' finding (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" },
+        { "label": "The Next Web, December 9: the NSA's statement on AI labs and the reported pause", "url": "https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
@@ -472,7 +507,8 @@
         { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded The Next Web's account of December 1 (https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet) of a reported OpenAI instruction to staff, dated November 12, to keep its models off encryption-breaking mathematics. The status stays at unverified." },
         { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. Recorded The Next Web's account of December 7 (https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters) of a Reuters report, based on unnamed sources, that the NSA is weighing security clearances for AI cryptography research and that three labs have paused such work at its request. The report concerns how the research is handled, not what was found. No algorithm, method or outside check has been published, so the status stays at unverified." },
         { "date": "2026-12-08", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded Fortune's account of December 7 (https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/) of the Reuters report, which rests on two unnamed sources and names no algorithm. It carries no on-record statement from the NSA or either lab." },
-        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/), in which unnamed sources say the finding is an attack on elliptic curve cryptography. Recorded Anthropic's usage policy change of December 8 (https://claude.com/changelog/cyber-safeguards-cryptanalysis), which names no algorithm. Neither is evidence others can inspect, and the labs have still published no algorithm, method or outside check, so the status stays at unverified. The Times report could not be opened." }
+        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/), in which unnamed sources say the finding is an attack on elliptic curve cryptography. Recorded Anthropic's usage policy change of December 8 (https://claude.com/changelog/cyber-safeguards-cryptanalysis), which names no algorithm. Neither is evidence others can inspect, and the labs have still published no algorithm, method or outside check, so the status stays at unverified. The Times report could not be opened." },
+        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the NSA's on-record statement of December 8, read through The Next Web (https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown): the agency denies slowing the labs' work and does not address the reported request to pause cryptography research. It names no algorithm and describes no finding, and the labs have still published no method or outside check, so the status stays at unverified." }
       ]
     },
     {
