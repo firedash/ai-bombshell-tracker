@@ -304,7 +304,7 @@
       "date": "2026-12-04",
       "topic": "Maths",
       "status": "review",
-      "verdict": "The six papers and a Lean proof are public, so the evidence can be inspected. No named independent mathematician was found confirming the constructions, and OpenAI's own notes say the Lean proof uses a different argument from the papers, so the machine check does not vouch for the papers. Still missing: an independent build of the Lean proof, a check that its statement is the conjecture as topologists understand it, and expert review of the papers.",
+      "verdict": "The six papers and a Lean proof are public, so the evidence can be inspected. An outside tracker has built the Lean theorem from source, The Next Web reported, but that is a machine check with no person reviewing it, and OpenAI's own notes say the Lean proof uses a different argument from the papers. No named mathematician has confirmed the constructions. Still missing: a named expert's check that the formal statement is the conjecture as topologists understand it, and expert review of the papers.",
       "caveats": [
         "An exotic four-sphere is a smooth four-dimensional space that is the same as the standard sphere when stretching is allowed, but not when the map must also be smooth. The conjecture says none exists.",
         "OpenAI's repository history records the six manuscripts as added on December 4. It says they cover two approaches to building exotic four-spheres, through Khovanov homology and through nonabelian monopoles, plus results on smooth knotting, the Yamabe invariant and connected sums.",
@@ -312,7 +312,12 @@
         "The Lean notes give one formal statement, that the conjecture is false. They do not say which of the papers' other results are formalised.",
         "A Lean check shows the formal statement follows from the axioms. People still have to confirm that the statement is the famous conjecture and not a subtly different one.",
         "Scientific American wrote on September 29 that no such four-dimensional object had been found and that it had not been proved that none exist. Ciprian Manolescu of Stanford called the problem possibly the most significant in topology. That article predates the claim.",
-        "Nature and The Decoder reported the claim. This tracker could not open either report, so their accounts of mathematicians' reactions are left out here.",
+        "The Next Web reported on December 7 that a tracker called \"Is It Solved?\" built the theorem from source and reported no unfinished steps. It said a machine performed the check and no person has reviewed it. The report gives no link to the tracker.",
+        "Google DeepMind's Formal Conjectures benchmark moved the problem to solved, The Next Web reported. The contributor who proposed the change compared the statements with OpenAI's preprints but did not build OpenAI's Lean library.",
+        "The Lean proof covers only the existence of an exotic four-sphere. The claims of infinitely many examples and of the exact Yamabe invariant are not covered, according to The Next Web.",
+        "Paul Wedrich of the University of Hamburg told Nature \"We've just started to look at the details\", as quoted by The Next Web. Ciprian Manolescu of Stanford told Nature he saw new ideas in the proof and that it builds partly on his own work, by the same account. Neither says the proof is correct.",
+        "OpenAI describes the manuscripts as raw research data and not polished papers, and says some results that are not formalised could have issues, The Next Web reported.",
+        "Nature and The Decoder reported the claim. This tracker could not open either report and has read Nature's account only through The Next Web.",
         "The manuscripts sit in the same repository as OpenAI's larger release, tracked as openai-722-manuscripts."
       ],
       "pushback": [],
@@ -322,12 +327,14 @@
         { "label": "OpenAI: repository history", "url": "https://github.com/openai/math/blob/main/history.md" },
         { "label": "Nature: OpenAI claims another maths breakthrough (not opened by this tracker)", "url": "https://www.nature.com/articles/d41586-026-03994-0" },
         { "label": "The Decoder: the claimed proof (not opened by this tracker)", "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/" },
+        { "label": "The Next Web: outside machine checks, the benchmark change and Nature's quotes", "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof" },
         { "label": "Scientific American, September: background on the open problem", "url": "https://www.scientificamerican.com/article/strange-things-happen-in-four-dimensions/" }
       ],
       "history": [
         { "date": "2026-12-04", "status": "review", "note": "OpenAI adds six manuscripts on exotic four-spheres to its public repository, with a Lean proof that the smooth four-dimensional Poincaré conjecture is false." },
         { "date": "2026-12-07", "status": "review", "note": "Entry added. Kept at under review because the papers and Lean code are public but no named independent confirmation was found. No published objection or error was found either. The Nature and Decoder reports could not be opened in this check." },
-        { "date": "2026-12-09", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 4 entry as its latest and records no withdrawal or correction of these manuscripts. No named independent confirmation and no published objection were found." }
+        { "date": "2026-12-09", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 4 entry as its latest and records no withdrawal or correction of these manuscripts. No named independent confirmation and no published objection were found." },
+        { "date": "2026-12-09", "status": "review", "note": "Re-checked. Recorded The Next Web's report of December 7 (https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof): an outside tracker built the Lean theorem from source with no unfinished steps, and Google DeepMind's Formal Conjectures benchmark marked the problem solved without building the library. Both are machine or statement checks with no named person vouching for the result, and the Lean proof covers only the existence of one exotic sphere, not the papers' other claims. Wedrich told Nature mathematicians had just started on the details. That falls short of a named independent confirmation, so the status stays at under review. No published objection was found." }
       ]
     },
     {
