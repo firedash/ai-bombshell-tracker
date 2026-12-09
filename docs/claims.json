@@ -2,6 +2,39 @@
   "updated": "2026-12-09",
   "claims": [
     {
+      "id": "alpoge-abc-number-theory-claims",
+      "title": "Claude helped prove the abc conjecture and dozens of other number theory results",
+      "claim": "Levent Alpöge, a mathematician at Anthropic, says he and an unnamed collaborator, with heavy use of an internal Claude model, have proved dozens of results that settle famous open problems in number theory, including the abc conjecture.",
+      "who": "Levent Alpöge, a mathematician at Anthropic",
+      "date": "2026-12-07",
+      "topic": "Maths",
+      "status": "unverified",
+      "verdict": "Alpöge's word only so far. He has posted Lean files that state the results he claims, but no proofs, Scientific American reported on December 8, so there is nothing others can check. Andrew Sutherland of MIT, who independently compiled Alpöge's Riemann hypothesis proof, says he expects the claims to be verified but that until proofs appear they should all be regarded as unverified. Still missing: the proofs, and a check by named outside mathematicians.",
+      "caveats": [
+        "What is public is a set of formal statements, not proofs. Scientific American reported that the post links to a folder of Lean files giving the precise version of each problem claimed, and that none of the proofs has been released.",
+        "Mathematicians are still working out exactly what the Lean statements say, with AI help, Scientific American reported. Whether each one matches the conjecture as number theorists understand it has not been established.",
+        "Alpöge says he obtained the proofs days after his Riemann hypothesis announcement of November 20, working with an \"anonymous-for-now\" collaborator, according to Scientific American. The model is not named beyond his internal access to Claude.",
+        "The abc conjecture already has a claimed proof, by Shinichi Mochizuki in 2012, which has been heavily disputed since. This claim is separate from that one.",
+        "Hector Pasten of the Pontifical Catholic University of Chile told Scientific American \"The post says very little\", and guessed that the results rest on a new mathematical object. He offered that as a guess, not a finding.",
+        "Alpöge's earlier claims are tracked separately, as riemann-hypothesis-proof, jacobian-conjecture-counterexample and alpoge-six-sphere-complex-structure. Those being confirmed says nothing about whether these are correct.",
+        "This tracker could not open Alpöge's post, the Lean files or the page where mathematicians are parsing the statements. Its account comes from Scientific American."
+      ],
+      "pushback": [
+        { "who": "Andrew Sutherland, MIT", "said": "told Scientific American: \"Until we have proofs, these should all be regarded as unverified claims\", and \"I expect they will be verified, but we should hold him to the same standard\".", "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/" }
+      ],
+      "sources": [
+        { "label": "Levent Alpöge on X: the announcement (not opened by this tracker)", "url": "https://x.com/__alpoge__/status/2130080183470411888" },
+        { "label": "University of Waterloo page where mathematicians parse the Lean statements (not opened by this tracker)", "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/" },
+        { "label": "Scientific American, December 8: the claims, what was released and what experts say", "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/" },
+        { "label": "Hürriyet Daily News: report on the claims (not opened by this tracker)", "url": "https://www.hurriyetdailynews.com/turkish-mathematician-claims-ai-breakthrough-on-decades-old-problem-230336" }
+      ],
+      "history": [
+        { "date": "2026-12-07", "status": "unverified", "note": "Alpöge announces the results in a post on X, with Lean files that state them and no proofs, according to Scientific American." },
+        { "date": "2026-12-08", "status": "unverified", "note": "Scientific American reports the claims. Andrew Sutherland says they should be regarded as unverified until proofs appear." },
+        { "date": "2026-12-09", "status": "unverified", "note": "Entry added. Kept at unverified because only statements have been published and no proofs, so there is nothing others can inspect, and no named independent party has confirmed any of the results (https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/). No retraction and no published error was found. Alpöge's post, the Lean files and other coverage could not be opened in this check." }
+      ]
+    },
+    {
       "id": "claude-dwarf-planet-candidate",
       "title": "Claude found a new dwarf planet in public telescope data",
       "claim": "A University of Toronto doctoral student says Anthropic's Claude, given one prompt, searched public telescope archives for about five hours and found a previously unknown object beyond Neptune that may be large enough to be a dwarf planet.",
