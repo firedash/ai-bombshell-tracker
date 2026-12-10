@@ -2,6 +2,74 @@
   "updated": "2026-12-10",
   "claims": [
     {
+      "id": "aisi-astra-zero-energy-range",
+      "title": "OpenAI's GPT-6.2 Astra beat the UK's hardest hacking test in about five hours",
+      "claim": "The UK's AI Security Institute says OpenAI's GPT-6.2 Astra broke into Zero Energy, its hardest simulated company network so far, in every one of 12 attempts, with no human help and no planted weak path.",
+      "who": "UK AI Security Institute (AISI)",
+      "date": "2026-12-01",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The institute's own test results only so far. The Next Web reported on December 2 that GPT-6.2 Astra solved the network in all 12 runs and GPT-6 Astra in all 11 runs that finished, and that a router mistake the institute had missed made the test easier than designed. No named outside party was found repeating the tests, and this tracker could not open the institute's post or technical report to see what others can check. Still missing: an independent repeat, and public run records.",
+      "caveats": [
+        "A router misconfiguration, missed in the institute's own review, let the models reach internal systems from the start, though without login details, The Next Web reported. The headline result is for that easier starting point.",
+        "The fastest GPT-6.2 Astra run took 5 hours 18 minutes. The median run took 15.4 hours, and GPT-6 Astra's median was 42.6 hours, according to The Next Web.",
+        "The models' cyber safeguards were switched off, and the GPT-6.2 Astra tested on November 10 to 13 was a pre-release version. The Next Web says the results do not reflect public use.",
+        "The network has no cloud systems, no real users and no security team watching it, The Next Web reported. Success there is not the same as breaking into a defended company.",
+        "The UK's National Cyber Security Centre reviewed the network's design, and the security firm SpecterOps helped build it, according to The Next Web. Neither is reported to have repeated the model runs.",
+        "The NCSC's Peter Haigh wrote that the latest models could possibly, or perhaps likely, break into some UK company networks on their own. That is an inference from the test, as reported by The Next Web, not something the test showed.",
+        "OpenAI itself rated GPT-6.2 Astra \"Critical\" for cyber capability at launch, and the institute says its results support that rating, The Next Web reported. A vendor's rating is not an independent check of these runs.",
+        "The Next Web's report quotes no independent expert. A later institute test that used this network is tracked as aisi-kimi-open-weight-cyber-parity.",
+        "This tracker could not open the institute's post, its technical report, the NCSC's post, The Guardian's report or The Register's report. Its account comes from The Next Web."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "AI Security Institute: GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date (not opened by this tracker)", "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date" },
+        { "label": "The Next Web, December 2: the results, the misconfiguration and the NCSC's response", "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc" },
+        { "label": "The Guardian, December 1: report on the institute's findings (not opened by this tracker)", "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours" },
+        { "label": "The Register, December 1: report on the institute's findings (not opened by this tracker)", "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838" }
+      ],
+      "history": [
+        { "date": "2026-12-01", "status": "unverified", "note": "The AI Security Institute announces the results, according to The Next Web." },
+        { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the results are the institute's own, read only through The Next Web (https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc), and no named independent party was found repeating them. The Next Web links a technical report, but this tracker could not open it or the institute's post, so it could not confirm what has been published for others to check; if run records are public, under review would fit. No named expert's objection to the results was found." }
+      ]
+    },
+    {
+      "id": "crowdstrike-apereo-llm-campaign",
+      "title": "An attacker used an AI agent to break into three companies through their login servers",
+      "claim": "CrowdStrike says one attacker, guiding an AI agent, broke into the Apereo CAS single sign-on servers of three companies between October 4 and 9 and stole login secrets, including about 9,000 two-factor seeds.",
+      "who": "CrowdStrike",
+      "date": "2026-12-07",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "CrowdStrike's own account, and the AI part is an inference. The reports opened say the firm judged that an AI agent was used from the attacker's behaviour, such as commands sent less than a second apart and fast recovery after failures, and that it could not confirm which model was involved. The Apereo Foundation confirmed the software flaw and its September patch, which supports the break-in route but not the use of AI. Still missing: a named independent party confirming the intrusions or the AI use, and anything from the three unnamed victims.",
+      "caveats": [
+        "The signs of AI use are behavioural: commands at sub-second intervals, quick changes of approach after failures, and several attack paths tried in quick succession, BleepingComputer reported. Scripted tooling can also be fast, and no attacker-side evidence of a model is described in the reports opened.",
+        "CrowdStrike calls it a \"human guided agentic attack\", The Hacker News reported. Pauses of 8 to 21 minutes between bursts and use of the clear command point to a person at a terminal, so this is not a claim of a fully autonomous attack.",
+        "The firm could not confirm which model was used. The Hacker News reports that it only suspects candidates, judging by the complexity of the commands and the absence of refusals.",
+        "The way in was not directly observed. CrowdStrike says it was likely an injection flaw in Apereo CAS that has no CVE number, according to both reports.",
+        "Apereo released the fix, CAS 7.3.8.3, on September 8, about a month before the intrusions, BleepingComputer reported. The victims were running unpatched servers.",
+        "CrowdStrike did not determine whether the stolen secrets were used, and some attempts to widen access failed, BleepingComputer reported.",
+        "The three victims are described only as a US logistics company, a multinational insurer and a US insurer. None is named and none is reported to have commented.",
+        "CrowdStrike has not tied the activity to a known group, The Hacker News reported.",
+        "CrowdStrike sells security products and services. Neither report opened quotes an independent expert.",
+        "This tracker could not open CrowdStrike's post, Apereo's bulletin, or the reports by The Register and CyberScoop."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "CrowdStrike: LLM-assisted campaign against Apereo CAS demonstrates iterative AI capabilities (not opened by this tracker)", "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/" },
+        { "label": "BleepingComputer, December 8: the three intrusions, the signs of AI use and the patch", "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/" },
+        { "label": "The Hacker News, December 7, later updated: CrowdStrike's wording, the unconfirmed model and Apereo's response", "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html" },
+        { "label": "The Register, December 7: report on CrowdStrike's findings (not opened by this tracker)", "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159" },
+        { "label": "CyberScoop: report on CrowdStrike's findings (not opened by this tracker)", "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/" }
+      ],
+      "history": [
+        { "date": "2026-09-08", "status": "unverified", "note": "Apereo releases CAS 7.3.8.3, fixing the flaw later suspected as the way in, BleepingComputer reported." },
+        { "date": "2026-10-04", "status": "unverified", "note": "The first of three intrusions that CrowdStrike dates to October 4 to 9, according to BleepingComputer." },
+        { "date": "2026-12-07", "status": "unverified", "note": "CrowdStrike's findings are reported by The Hacker News, followed by BleepingComputer on December 8." },
+        { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the account is CrowdStrike's own, the use of an AI agent is inferred from behaviour, and the reports opened (https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/, https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html) name no independent party confirming the intrusions or the AI use. The Hacker News reports that Apereo's executive director, Patrick Masson, confirmed the September patch; that confirms the flaw, not the campaign. CrowdStrike's post could not be opened, so this tracker could not see what indicators it publishes. No named expert's objection was found." }
+      ]
+    },
+    {
       "id": "aisi-kimi-open-weight-cyber-parity",
       "title": "An openly downloadable Chinese AI model hacks about as well as Claude Mythos 5",
       "claim": "The UK's AI Security Institute says Moonshot AI's open-weight Kimi K3.1 Pro attacks simulated computer networks about as well as Anthropic's Claude Mythos 5, making it the first openly available model at that level.",
@@ -17,7 +85,8 @@
         "Parity is with Mythos 5, not with the newest closed models. Neither model solved the hardest network, which the institute said OpenAI's GPT-6.2 Astra and GPT-6 Astra solved in every completed run that month, The Next Web reported.",
         "The institute's summary line, as quoted by The Next Web, is: \"Our results indicate that the capabilities at the frontier in June 2026 are now openly available\". That is an inference from simulated networks to real-world capability.",
         "Kimi was tested as released through its API, with no jailbreak or modification, and refused none of the hacking tasks, according to The Next Web's account. The institute also said Kimi might do better with expert help.",
-        "This tracker could not open the institute's post or The Guardian's report. Its account comes from The Next Web."
+        "This tracker could not open the institute's post or The Guardian's report. Its account comes from The Next Web.",
+        "The hardest network, which neither model solved, is the institute's Zero Energy range. Its earlier results there are tracked as aisi-astra-zero-energy-range."
       ],
       "pushback": [],
       "sources": [
@@ -558,7 +627,8 @@
         { "label": "TechCrunch, December 8: Anthropic's ban and the New York Times report", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" },
         { "label": "The Next Web, December 8: what Anthropic's ban covers", "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy" },
         { "label": "The New York Times, December 7: report on the labs' finding (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" },
-        { "label": "The Next Web, December 9: the NSA's statement on AI labs and the reported pause", "url": "https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown" }
+        { "label": "The Next Web, December 9: the NSA's statement on AI labs and the reported pause", "url": "https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown" },
+        { "label": "Scientific American, December 9: how elliptic curve cryptography works, and what is still unknown about the finding", "url": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
@@ -570,7 +640,8 @@
         { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. Recorded The Next Web's account of December 7 (https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters) of a Reuters report, based on unnamed sources, that the NSA is weighing security clearances for AI cryptography research and that three labs have paused such work at its request. The report concerns how the research is handled, not what was found. No algorithm, method or outside check has been published, so the status stays at unverified." },
         { "date": "2026-12-08", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded Fortune's account of December 7 (https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/) of the Reuters report, which rests on two unnamed sources and names no algorithm. It carries no on-record statement from the NSA or either lab." },
         { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/), in which unnamed sources say the finding is an attack on elliptic curve cryptography. Recorded Anthropic's usage policy change of December 8 (https://claude.com/changelog/cyber-safeguards-cryptanalysis), which names no algorithm. Neither is evidence others can inspect, and the labs have still published no algorithm, method or outside check, so the status stays at unverified. The Times report could not be opened." },
-        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the NSA's on-record statement of December 8, read through The Next Web (https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown): the agency denies slowing the labs' work and does not address the reported request to pause cryptography research. It names no algorithm and describes no finding, and the labs have still published no method or outside check, so the status stays at unverified." }
+        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the NSA's on-record statement of December 8, read through The Next Web (https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown): the agency denies slowing the labs' work and does not address the reported request to pause cryptography research. It names no algorithm and describes no finding, and the labs have still published no method or outside check, so the status stays at unverified." },
+        { "date": "2026-12-10", "status": "unverified", "note": "Re-checked. Scientific American's explainer of December 9 (https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/) reports no published attack, names no affected algorithm and quotes no outside expert on the finding; it says the scope is unknown. No method, paper or outside check was found, so the status stays at unverified." }
       ]
     },
     {
