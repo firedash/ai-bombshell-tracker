@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "claims": [
+    {
+      "id": "aisi-kimi-open-weight-cyber-parity",
+      "title": "An openly downloadable Chinese AI model hacks about as well as Claude Mythos 5",
+      "claim": "The UK's AI Security Institute says Moonshot AI's open-weight Kimi K3.1 Pro attacks simulated computer networks about as well as Anthropic's Claude Mythos 5, making it the first openly available model at that level.",
+      "who": "UK AI Security Institute (AISI)",
+      "date": "2026-12-08",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The institute's own test results only so far. The Next Web reported on December 9 that Kimi K3.1 Pro and Claude Mythos 5 scored about the same on two new simulated networks and that neither solved a third, harder one. No named outside party was found confirming the results, and this tracker could not open the institute's post to see whether the test networks or run records are public. Still missing: an independent repeat of the tests, and a response from Moonshot AI or Anthropic.",
+      "caveats": [
+        "The numbers are small. On the first network Kimi finished in 3 of 10 attempts and Mythos 5 in 2. On the second Kimi finished once in 10 attempts and Mythos 5 got as far as step 21 of 23, The Next Web reported.",
+        "With 10 to 12 attempts per network, the institute says it cannot rule out modest differences between the two models, according to The Next Web.",
+        "The test networks had no active defenders and no penalty for setting off alarms, and two of them contain a planted attack path, the institute says, as reported by The Next Web.",
+        "Parity is with Mythos 5, not with the newest closed models. Neither model solved the hardest network, which the institute said OpenAI's GPT-6.2 Astra and GPT-6 Astra solved in every completed run that month, The Next Web reported.",
+        "The institute's summary line, as quoted by The Next Web, is: \"Our results indicate that the capabilities at the frontier in June 2026 are now openly available\". That is an inference from simulated networks to real-world capability.",
+        "Kimi was tested as released through its API, with no jailbreak or modification, and refused none of the hacking tasks, according to The Next Web's account. The institute also said Kimi might do better with expert help.",
+        "This tracker could not open the institute's post or The Guardian's report. Its account comes from The Next Web."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "AI Security Institute: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (not opened by this tracker)", "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" },
+        { "label": "The Next Web, December 9: the institute's results, numbers and stated limits", "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges" },
+        { "label": "The Guardian, December 9: report on the institute's findings (not opened by this tracker)", "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute" }
+      ],
+      "history": [
+        { "date": "2026-12-08", "status": "unverified", "note": "The AI Security Institute publishes its results, according to The Next Web." },
+        { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the results are the institute's own, read only through The Next Web (https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges), and no named independent party was found confirming them. The institute's post could not be opened, so this tracker could not confirm that anything others can check has been published; if it has, under review would fit. No named expert's objection to the results was found." }
+      ]
+    },
     {
       "id": "alpoge-abc-number-theory-claims",
       "title": "Claude helped prove the abc conjecture and dozens of other number theory results",
