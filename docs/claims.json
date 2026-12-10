@@ -2,6 +2,69 @@
   "updated": "2026-12-10",
   "claims": [
     {
+      "id": "state-unemployment-ai-attacks",
+      "title": "AI attacks hit the unemployment systems of at least 17 US states",
+      "claim": "An unnamed official in an affected US state told the Associated Press that attacks on state unemployment systems, which began on December 4, used artificial intelligence; The Washington Post reported that at least 17 states were hit and seven took their systems offline.",
+      "who": "An unnamed US state official, as reported by the Associated Press",
+      "date": "2026-12-09",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The outages are real, but the AI part rests on one unnamed official. Texas and Maryland have confirmed cyber incidents on the record, and neither statement, as reported, mentions AI. The two reports opened give no technical evidence that AI was used, and no state or federal agency is reported saying so by name. Still missing: an on-record attribution, and evidence others can inspect that AI tools carried out the attacks.",
+      "caveats": [
+        "The official was not authorised to speak publicly and described spikes in claims filed in dead people's names and unusual changes to claimants' email and bank details, The Next Web reported. Those are signs of fraud. The reports do not say how they show that AI was used.",
+        "The figure of at least 17 states comes from a slide described by The Washington Post, according to The Next Web. The Associated Press found sites down in at least nine states on December 9 and said it could not tie every outage to the attacks.",
+        "Kansas's Department of Labor called its problem a \"technical incident\", The Next Web reported, citing CBS News. Some outages may not be attacks at all.",
+        "The Texas Workforce Commission told BleepingComputer it is responding to a \"cyber incident\". It did not say whether that is linked to the account takeovers residents reported, and it did not mention AI.",
+        "Maryland's Department of Labor attributed its outage to a \"cybersecurity incident\", BleepingComputer reported. Governor Wes Moore's statement, as quoted, does not mention AI.",
+        "The US Labor Department has opened a criminal investigation, according to The Washington Post as relayed by both reports. No attacker has been named.",
+        "Haywood Talcove, chief executive of LexisNexis Risk Solutions Government, told the Associated Press that agencies should block AI agents for now, The Next Web reported. That is advice, not a finding about who or what carried out these attacks.",
+        "The Next Web says it has not independently verified the reports.",
+        "This tracker could not open the Associated Press, Washington Post or CBS News reports. Its account comes from The Next Web and BleepingComputer."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Associated Press, December 9: the unnamed official's account (not opened by this tracker)", "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e" },
+        { "label": "The Washington Post, December 9: at least 17 states hit and a federal criminal investigation (not opened by this tracker)", "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/" },
+        { "label": "BleepingComputer, December 10: Texas and Maryland confirm cyber incidents", "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/" },
+        { "label": "The Next Web, December 10: summary of the reports and the state statements", "url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline" },
+        { "label": "CBS News: outages at state unemployment websites (not opened by this tracker)", "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/" }
+      ],
+      "history": [
+        { "date": "2026-12-09", "status": "unverified", "note": "An unnamed state official tells the Associated Press the attacks used AI, and The Washington Post reports that at least 17 states were hit, according to The Next Web and BleepingComputer." },
+        { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the claim that AI was used rests on one anonymous official, and the reports opened (https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline, https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/) give no technical evidence and no on-record attribution. Texas and Maryland confirm cyber incidents but, as reported, do not mention AI. No named expert's specific objection was found." }
+      ]
+    },
+    {
+      "id": "doordash-ai-tools-breach",
+      "title": "Attackers used automated AI tools to breach DoorDash",
+      "claim": "DoorDash says attackers used automated AI tools to exploit a vulnerability in its systems and take users' contact details.",
+      "who": "DoorDash",
+      "date": "2026-12-03",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "DoorDash's word only. BleepingComputer reported on December 3 that the company's incident FAQ says attackers used automated AI tools to exploit a vulnerability, but the reports opened say DoorDash has not described the tools or the vulnerability. No outside researcher, firm or agency is named confirming the breach or the use of AI, and this tracker could not open DoorDash's own notice. Still missing: technical details others can check, and a confirmation by a named independent party.",
+      "caveats": [
+        "Attackers probed DoorDash's systems between October 22 and November 25, and the company found the activity in November, BleepingComputer reported. DoorDash has not said when the attackers first got in or how long they stayed.",
+        "The data taken was mostly names, email addresses, phone numbers and delivery addresses. DoorDash says passwords, payment card details and full bank account details were not exposed, according to both reports.",
+        "DoorDash has not said how many users were affected, and has not identified the attackers, BleepingComputer reported.",
+        "The only statement on AI that BleepingComputer quotes from a spokesperson is general: \"AI is changing how attacks happen and how companies defend against them.\"",
+        "DoorDash says it hired an independent cybersecurity firm and contacted law enforcement. The firm is not named, and neither has commented in the reports opened.",
+        "Neither report quotes an independent expert. The Next Web's report rests on DoorDash's notice and on other outlets' reports of it.",
+        "This tracker could not open DoorDash's incident FAQ or The Record's report."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "DoorDash: security incident FAQ (not opened by this tracker)", "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident" },
+        { "label": "BleepingComputer, December 3: the disclosure, the dates and the data involved", "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/" },
+        { "label": "The Next Web, December 4: report on DoorDash's notice", "url": "https://thenextweb.com/news/doordash-ai-attack-user-data-breach" },
+        { "label": "The Record: report on the breach (not opened by this tracker)", "url": "https://therecord.media/doordash-data-breach-used-ai-tools" }
+      ],
+      "history": [
+        { "date": "2026-12-03", "status": "unverified", "note": "DoorDash discloses the breach. BleepingComputer reports that its incident FAQ says attackers used automated AI tools." },
+        { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the account is DoorDash's own and the reports opened (https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/, https://thenextweb.com/news/doordash-ai-attack-user-data-breach) give no technical details and name no independent party confirming the use of AI. No named expert's specific objection was found." }
+      ]
+    },
+    {
       "id": "aisi-astra-zero-energy-range",
       "title": "OpenAI's GPT-6.2 Astra beat the UK's hardest hacking test in about five hours",
       "claim": "The UK's AI Security Institute says OpenAI's GPT-6.2 Astra broke into Zero Energy, its hardest simulated company network so far, in every one of 12 attempts, with no human help and no planted weak path.",
