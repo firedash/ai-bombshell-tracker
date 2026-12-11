@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "claims": [
     {
       "id": "openai-agent-medicare-portal",
@@ -1214,7 +1214,8 @@
         { "date": "2026-12-05", "status": "review", "note": "Re-checked. The repository's README now lists 736 manuscripts in 376 families and says about 42% of top-line results are formalised. Papers dated November 24 have been added, including one on the matrix multiplication exponent, tracked as a separate entry." },
         { "date": "2026-12-06", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) records six new manuscripts on exotic four-spheres added on December 4, with a Lean proof. No independent check of them was found, and they are not yet tracked as a separate entry. The history lists no withdrawals after October 7. The local smoothing and Kakeya claim of October 26 is now tracked as a separate entry." },
         { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) lists no withdrawals or corrections among its entries dated after November 20. The exotic four-spheres manuscripts of December 4 are now tracked as openai-exotic-four-spheres." },
-        { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) shows no new entries after December 4 and no new withdrawals. The Landau–Siegel result from the October release is now tracked as openai-landau-siegel-zeros." }
+        { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) shows no new entries after December 4 and no new withdrawals. The Landau–Siegel result from the October release is now tracked as openai-landau-siegel-zeros." },
+        { "date": "2026-12-11", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) still shows December 4 as its latest entry, with no new withdrawals or corrections. No independent confirmation was found." }
       ]
     },
     {
