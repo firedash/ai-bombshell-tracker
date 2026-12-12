@@ -9,9 +9,11 @@
       "date": "2026-12-03",
       "topic": "Cryptography",
       "status": "unverified",
-      "verdict": "MiniMax's word only. The Next Web reported on December 11 that the company's launch post does not name the schemes it says M4 broke, and the report describes no paper, attack code or outside check. MiniMax's safety head has said the schemes are not the ones that secure the internet today. Still missing: the names of the schemes, the attacks themselves, and confirmation by named outside cryptographers.",
+      "verdict": "Still MiniMax's word for M4 itself. MiniMax's public research repository holds eight cryptanalysis papers with attack code, dated November 20 and credited to an unnamed internal model, but its README does not name M4 and no page this tracker could open ties those papers to the M4 statement. The Next Web reported on December 11 that the launch post does not name the schemes M4 broke. Still missing: a statement that can be checked linking M4 to named attacks, and confirmation by named outside cryptographers.",
       "caveats": [
         "The launch post does not name the schemes, The Next Web reported, and The Next Web says it has not independently verified the results.",
+        "MiniMax's research repository on GitHub lists cryptanalysis results released on November 20, each with a paper and code: attacks on COLM, TII McEliece challenges, reduced-round ARADI, SBC-VOLE, HAWK, Blender, LOCKER and ROLLO, and Waterfall. The README says they were primarily discovered by an internal model. It does not name M4, it predates the M4 launch, and it reports no outside verification.",
+        "Some of the listed results are partial by the repository's own description: the ARADI attacks cover up to 12 rounds, and the ROLLO result is against a 2019 parameter set. This tracker read the README only, not the papers or code.",
         "Atum Li, MiniMax's head of AI safety, said the algorithms are not the advanced ones that secure the internet today, according to The Next Web's account of a South China Morning Post report. The same report says their developers had earlier submitted them to the US National Institute of Standards and Technology as candidate standards.",
         "MiniMax said on December 11 that only vetted research institutes, companies and developers will test the strongest version of the model, which keeps the cryptography abilities removed from the public M4, The Next Web reported, citing Bloomberg. The Next Web notes those testers would be the first outsiders able to check the results.",
         "The same launch post says M4 found many unknown, high-severity flaws in open-source code and chained flaws to escape its test sandbox and attack MiniMax's own systems, as relayed by The Next Web. Those are also the company's own statements, with no outside check reported.",
@@ -24,6 +26,10 @@
         {
           "label": "MiniMax: M4 launch post (not opened by this tracker)",
           "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "label": "MiniMax research repository on GitHub: cryptanalysis papers and code released November 20 (README read)",
+          "url": "https://github.com/MiniMax-AI/Research"
         },
         {
           "label": "The Next Web, December 11: the restricted model, the launch post's claims and Li's remarks",
@@ -57,6 +63,11 @@
           "date": "2026-12-12",
           "status": "unverified",
           "note": "Entry added, with the earlier dates above reconstructed from the source. Kept at unverified because the claim is MiniMax's own and the report opened (https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model) says the schemes are not named and describes nothing published that others can check. No named independent confirmation and no named expert's specific objection was found."
+        },
+        {
+          "date": "2026-12-12",
+          "status": "unverified",
+          "note": "Re-check. MiniMax's research repository (https://github.com/MiniMax-AI/Research) lists eight cryptanalysis papers with code, released November 20 and credited to an internal model. Status kept at unverified: the README does not name M4, the release predates the M4 launch, and no opened source links these papers to the M4 statement or reports a named outside check. If MiniMax or a reputable report ties them to M4, the entry would move to under review."
         }
       ]
     },
