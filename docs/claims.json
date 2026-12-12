@@ -2,6 +2,62 @@
   "updated": "2026-12-12",
   "claims": [
     {
+      "id": "canada-gov-ai-enabled-breach",
+      "title": "Hackers using AI tools broke into Canadian government networks",
+      "claim": "The Government of Canada's Office of the Chief Information Officer said unauthorised activity found inside federal networks over several weeks appears to be the work of malicious actors using AI-enabled tools.",
+      "who": "Office of the Chief Information Officer of the Government of Canada",
+      "date": "2026-11-30",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The breach is confirmed on the record, but the AI part is the government's own hedged statement. It says the activity \"appears to be\" the result of attackers using AI-enabled tools, and the two reports opened describe no forensic evidence, name no tool and name no attacker. Still missing: published technical evidence that AI tools carried out the intrusions, and confirmation by a named outside party.",
+      "caveats": [
+        "The statement reads: \"Over the course of the past several weeks, the Government of Canada has detected unauthorized activity within its networks that appears to be the result of malicious cyber threat actors using AI-enabled tools,\" as quoted by The Next Web.",
+        "The office said of such tools that they \"can link, automate and repeat multiple stages of an attack across many targets\", TechCrunch reported. That describes the tools in general. It is not evidence about these intrusions.",
+        "TechCrunch's report says the statement does not identify which AI tools were used. It names Artex and Cairn as examples governments have warned about, and does not say either was used in Canada.",
+        "Foreign Affairs Minister Anita Anand said a breach found on November 25 affected a government system used to issue export permits, and she attributed it to no one, TechCrunch reported.",
+        "About 125,000 documents were taken and about 4,600 individuals and organisations were affected in the export permit breach, The Next Web reported in an update of December 2. The system was taken offline and later restored.",
+        "The government said several departments were hit. The reports opened name only the export permit system, and say a military recruitment site was among several websites temporarily shut down.",
+        "The attackers have not been identified, both reports say.",
+        "This tracker could not open the government's statement, the minister's statement, or the Associated Press and CTV News reports. Its account comes from TechCrunch and The Next Web."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Government of Canada: statement from the Office of the Chief Information Officer on cyber threat activity (not opened by this tracker)",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+        },
+        {
+          "label": "Government of Canada: statement by the Minister of Foreign Affairs on the breach (not opened by this tracker)",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"
+        },
+        {
+          "label": "TechCrunch, December 1: the government's statement and the export permit breach",
+          "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+        },
+        {
+          "label": "The Next Web, December 1, updated December 2: the statement, the documents taken and the sites shut down",
+          "url": "https://thenextweb.com/news/canada-ai-enabled-cyberattack-government-networks"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-25",
+          "status": "unverified",
+          "note": "Global Affairs Canada finds a breach of its online export permit system, according to TechCrunch and The Next Web."
+        },
+        {
+          "date": "2026-11-30",
+          "status": "unverified",
+          "note": "The Office of the Chief Information Officer says unauthorised activity in government networks appears to come from attackers using AI-enabled tools, and that some public services may be taken offline for patching."
+        },
+        {
+          "date": "2026-12-12",
+          "status": "unverified",
+          "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at unverified because the statement that AI tools were used is the government's own, worded as \"appears to be\", and the reports opened (https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/, https://thenextweb.com/news/canada-ai-enabled-cyberattack-government-networks) describe no technical evidence, no named tool and no attribution. No named independent confirmation and no named expert's specific objection was found."
+        }
+      ]
+    },
+    {
       "id": "minimax-m4-broke-crypto-schemes",
       "title": "MiniMax's M4 model broke several modern cryptographic schemes",
       "claim": "MiniMax, a Shanghai AI lab, says that in testing its M4 model broke several peer-reviewed modern cryptographic schemes that had no published attacks.",
@@ -217,7 +273,8 @@
         "The US Labor Department has opened a criminal investigation, according to The Washington Post as relayed by both reports. No attacker has been named.",
         "Haywood Talcove, chief executive of LexisNexis Risk Solutions Government, told the Associated Press that agencies should block AI agents for now, The Next Web reported. That is advice, not a finding about who or what carried out these attacks.",
         "The Next Web says it has not independently verified the reports.",
-        "This tracker could not open the Associated Press, Washington Post or CBS News reports. Its account comes from The Next Web and BleepingComputer."
+        "This tracker could not open the Associated Press, Washington Post or CBS News reports. Its account comes from The Next Web and BleepingComputer.",
+        "An analysis by Ahmed M. Hamza of the University of Colorado Boulder, republished by Fortune on December 12, repeats the 17-state figure from the Associated Press and adds no evidence about these attacks. He writes: \"It's difficult to know with certainty whether AI agents or tools were used in any given attack.\""
       ],
       "pushback": [],
       "sources": [
@@ -225,11 +282,20 @@
         { "label": "The Washington Post, December 9: at least 17 states hit and a federal criminal investigation (not opened by this tracker)", "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/" },
         { "label": "BleepingComputer, December 10: Texas and Maryland confirm cyber incidents", "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/" },
         { "label": "The Next Web, December 10: summary of the reports and the state statements", "url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline" },
-        { "label": "CBS News: outages at state unemployment websites (not opened by this tracker)", "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/" }
+        { "label": "CBS News: outages at state unemployment websites (not opened by this tracker)", "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/" },
+        {
+          "label": "Fortune, December 12: analysis by Ahmed M. Hamza, republished from The Conversation",
+          "url": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/"
+        }
       ],
       "history": [
         { "date": "2026-12-09", "status": "unverified", "note": "An unnamed state official tells the Associated Press the attacks used AI, and The Washington Post reports that at least 17 states were hit, according to The Next Web and BleepingComputer." },
-        { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the claim that AI was used rests on one anonymous official, and the reports opened (https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline, https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/) give no technical evidence and no on-record attribution. Texas and Maryland confirm cyber incidents but, as reported, do not mention AI. No named expert's specific objection was found." }
+        { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the claim that AI was used rests on one anonymous official, and the reports opened (https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline, https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/) give no technical evidence and no on-record attribution. Texas and Maryland confirm cyber incidents but, as reported, do not mention AI. No named expert's specific objection was found." },
+        {
+          "date": "2026-12-12",
+          "status": "unverified",
+          "note": "Re-checked. Recorded an analysis republished by Fortune on December 12 (https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/). It quotes no official, names no state and gives no technical evidence on the unemployment attacks, and its author says it is hard to know for certain whether AI was used in any given attack. No on-record attribution was found, so the status stays at unverified."
+        }
       ]
     },
     {
