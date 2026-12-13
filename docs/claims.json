@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "claims": [
+    {
+      "id": "openai-abc-schanuel-extended-rh",
+      "title": "An OpenAI model proved the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis",
+      "claim": "OpenAI says an internal model produced proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis for every number field, among twelve number theory papers it published on December 12.",
+      "who": "OpenAI",
+      "date": "2026-12-12",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "The twelve papers are public, so the evidence can be inspected. Scientific American reported on December 12 that outside mathematicians have already verified some of the proofs and found bugs in others, but it names no verifier and does not say which proofs have bugs. Still missing: a named independent party confirming each headline result, a clear account of which results are checked in Lean, and fixes for the bugs.",
+      "caveats": [
+        "OpenAI's release notes list twelve manuscripts in three families: eight on transcendence, including Schanuel's conjecture, the Mumford–Tate conjecture for abelian varieties and the conjectures of Leopoldt and Gross–Kuz'min; three on Diophantine problems, including the abc conjecture and Vojta's conjecture; and one on the extended Riemann hypothesis for Dedekind zeta functions.",
+        "Scientific American reported that some of the proofs came in Lean and some as human-readable papers. The release notes and the three paper pages this tracker opened do not say which results are formally checked.",
+        "\"Verified\" is reported without names. Scientific American says external mathematicians verified some proofs, \"including a significant expansion upon the Riemann hypothesis\", and Hector Pasten of the Pontifical Catholic University of Chile told it the Schanuel proof \"has also been verified\". Neither statement says who checked or how.",
+        "Mathematicians have found bugs in some of the other proofs, \"although they may be easily fixable\", Scientific American reported. It does not say which proofs, or who found the bugs.",
+        "The abc and extended Riemann hypothesis papers overlap claims Levent Alpöge of Anthropic announced on December 7 without proofs, tracked as alpoge-abc-number-theory-claims. OpenAI's release notes acknowledge his announcement. One company's papers do not confirm the other's claims.",
+        "The extended Riemann hypothesis paper states that for every number field the non-trivial zeros of the Dedekind zeta function lie on the critical line. That is a wider statement than the Riemann hypothesis proof certified in November, tracked as riemann-hypothesis-proof.",
+        "The papers build on a framework OpenAI calls \"arithmetic tensor geometry\", which grows out of its November 24 tensor papers. Those are tracked as openai-matrix-exponent-nine-fourths and vp-vnp-separation and are themselves still under review.",
+        "The abc conjecture also has an older claimed proof, by Shinichi Mochizuki in 2012, which has been heavily disputed. This claim is separate from that one.",
+        "OpenAI and Anthropic did not respond to Scientific American's request for comment. Its report is marked as breaking news that will be updated.",
+        "This tracker opened the release notes and the repository pages for three of the papers, not the PDFs. It could not open a second news report, hosted by Yahoo Tech."
+      ],
+      "pushback": [
+        { "who": "Nestor Guillen, New York University", "said": "told Scientific American the companies are behaving like \"people running away with stolen electronics in the middle of a riot\", and that \"the PR value of these things is not going to be there in six months\".", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
+        { "who": "David Loeffler, mathematician", "said": "told Scientific American of OpenAI's work: \"It really doesn't seem to use any of the methods of contemporary number theory at all.\"", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
+        { "who": "Michael Harris, Columbia University", "said": "told Scientific American: \"Time will undoubtedly tell whether or not this is the kind of theory anyone will want to study.\"", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" }
+      ],
+      "sources": [
+        { "label": "OpenAI: release notes for the December 12 papers", "url": "https://github.com/openai/math/blob/main/history.md" },
+        { "label": "OpenAI: The abc conjecture (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/The-abc-conjecture-December-11-2026" },
+        { "label": "OpenAI: Schanuel's conjecture (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026" },
+        { "label": "OpenAI: The extended Riemann hypothesis for Dedekind zeta functions (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026" },
+        { "label": "Scientific American, December 12: the release, what has been verified and what experts say", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
+        { "label": "Yahoo Tech: report on the release (not opened by this tracker)", "url": "https://tech.yahoo.com/ai/articles/openai-just-released-bunch-math-201703441.html" }
+      ],
+      "history": [
+        { "date": "2026-12-12", "status": "review", "note": "OpenAI adds twelve number theory manuscripts to its public repository, including claimed proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis. Scientific American reports that outside mathematicians have verified some and found bugs in others." },
+        { "date": "2026-12-13", "status": "review", "note": "Entry added. Set to under review: the papers are public (https://github.com/openai/math/blob/main/history.md), but the only report of verification (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) names no verifier and no method, and says unnamed mathematicians found bugs in some of the proofs. That is short of a named independent confirmation, and the reported bugs are not a named expert's specific objection. No withdrawal was found." }
+      ]
+    },
     {
       "id": "canada-gov-ai-enabled-breach",
       "title": "Hackers using AI tools broke into Canadian government networks",
@@ -445,7 +484,8 @@
         "The abc conjecture already has a claimed proof, by Shinichi Mochizuki in 2012, which has been heavily disputed since. This claim is separate from that one.",
         "Hector Pasten of the Pontifical Catholic University of Chile told Scientific American \"The post says very little\", and guessed that the results rest on a new mathematical object. He offered that as a guess, not a finding.",
         "Alpöge's earlier claims are tracked separately, as riemann-hypothesis-proof, jacobian-conjecture-counterexample and alpoge-six-sphere-complex-structure. Those being confirmed says nothing about whether these are correct.",
-        "This tracker could not open Alpöge's post, the Lean files or the page where mathematicians are parsing the statements. Its account comes from Scientific American."
+        "This tracker could not open Alpöge's post, the Lean files or the page where mathematicians are parsing the statements. Its account comes from Scientific American.",
+        "OpenAI published its own papers on December 12 claiming several of the same results, including the abc conjecture, tracked as openai-abc-schanuel-extended-rh. Those are OpenAI's proofs by a different method. They do not confirm Alpöge's claims, and Scientific American's report of that day still describes him as having shared no proof."
       ],
       "pushback": [
         { "who": "Andrew Sutherland, MIT", "said": "told Scientific American: \"Until we have proofs, these should all be regarded as unverified claims\", and \"I expect they will be verified, but we should hold him to the same standard\".", "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/" }
@@ -454,12 +494,14 @@
         { "label": "Levent Alpöge on X: the announcement (not opened by this tracker)", "url": "https://x.com/__alpoge__/status/2130080183470411888" },
         { "label": "University of Waterloo page where mathematicians parse the Lean statements (not opened by this tracker)", "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/" },
         { "label": "Scientific American, December 8: the claims, what was released and what experts say", "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/" },
-        { "label": "Hürriyet Daily News: report on the claims (not opened by this tracker)", "url": "https://www.hurriyetdailynews.com/turkish-mathematician-claims-ai-breakthrough-on-decades-old-problem-230336" }
+        { "label": "Hürriyet Daily News: report on the claims (not opened by this tracker)", "url": "https://www.hurriyetdailynews.com/turkish-mathematician-claims-ai-breakthrough-on-decades-old-problem-230336" },
+        { "label": "Scientific American, December 12: OpenAI publishes overlapping proofs", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" }
       ],
       "history": [
         { "date": "2026-12-07", "status": "unverified", "note": "Alpöge announces the results in a post on X, with Lean files that state them and no proofs, according to Scientific American." },
         { "date": "2026-12-08", "status": "unverified", "note": "Scientific American reports the claims. Andrew Sutherland says they should be regarded as unverified until proofs appear." },
-        { "date": "2026-12-09", "status": "unverified", "note": "Entry added. Kept at unverified because only statements have been published and no proofs, so there is nothing others can inspect, and no named independent party has confirmed any of the results (https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/). No retraction and no published error was found. Alpöge's post, the Lean files and other coverage could not be opened in this check." }
+        { "date": "2026-12-09", "status": "unverified", "note": "Entry added. Kept at unverified because only statements have been published and no proofs, so there is nothing others can inspect, and no named independent party has confirmed any of the results (https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/). No retraction and no published error was found. Alpöge's post, the Lean files and other coverage could not be opened in this check." },
+        { "date": "2026-12-13", "status": "unverified", "note": "Re-checked. Recorded that OpenAI published papers on December 12 claiming several of the same results (https://github.com/openai/math/blob/main/history.md). Scientific American's report of that day (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) says Alpöge shared only Lean statements and no proof, and that Anthropic did not respond to a request for comment. Nothing of his that others can check was found, and no retraction, so the status stays at unverified." }
       ]
     },
     {
@@ -1197,7 +1239,8 @@
         "A critique by J. L. Nielsen says the proof is empty because a geometry predicate in the Lean code is defined as always true. Two independent audits confirm the predicate is there and say this does not by itself invalidate a proof the Lean kernel accepts. Neither audit read the mathematics, and one says plainly that it is not a certification of the proof.",
         "Luke Sernau of Anthropic cut the code from about 17 million lines to about 76,000, Scientific American reported. The repository says the shorter version has passed machine checks only and that no mathematician has read the proof through. It comes from Anthropic, so it is not an independent check.",
         "Alpöge's note credits a new proof of a theorem of Pierre Deligne as the key step. Paul Nelson of Aarhus University told Scientific American that it does not seem to be used in the Lean code, and Will Sawin of Princeton said \"I don't really see the connection\".",
-        "Sawin told Scientific American it is very hard to know how much credit belongs to Alpöge and how much to the model, because the conversations with the model are not public."
+        "Sawin told Scientific American it is very hard to know how much credit belongs to Alpöge and how much to the model, because the conversations with the model are not public.",
+        "OpenAI published a separate paper on December 12 claiming the extended Riemann hypothesis for every number field, tracked as openai-abc-schanuel-extended-rh. It is a different proof of a wider statement and has no bearing on whether this one is correct."
       ],
       "pushback": [
         { "who": "Brian Conrad, Stanford", "said": "releasing a proof its author does not fully understand is \"completely outrageous\".", "url": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean" },
@@ -1223,7 +1266,8 @@
         { "date": "2026-11-21", "status": "substantiated", "note": "The Lean organisation and the Mathlib Initiative jointly certify the statement and the proof as correct." },
         { "date": "2026-11-24", "status": "substantiated", "note": "The Clay Institute is reported to list the problem as active, not solved." },
         { "date": "2026-12-04", "status": "substantiated", "note": "Recorded J. L. Nielsen's objection that a geometry predicate in the Lean code is always true. Audits by Eryk Schiller (preprint of November 27) and Zijian Zeng (November 23) confirm the predicate exists but find the theorem still has the type of Mathlib's Riemann hypothesis and uses only the three standard axioms. The certification has not been withdrawn, so the status stays. Nielsen's own paper could not be opened in this check." },
-        { "date": "2026-12-09", "status": "substantiated", "note": "Re-checked. Scientific American reported on December 8 (https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/) that mathematicians have sketched the proof's broad outline, that Paul Nelson has turned its ingredients into exercises, and that Luke Sernau of Anthropic released a 76,000-line version (https://github.com/lsernau/grh-lean). No error was reported and the certification has not been withdrawn, so the status stays. Still missing: a paper and peer review." }
+        { "date": "2026-12-09", "status": "substantiated", "note": "Re-checked. Scientific American reported on December 8 (https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/) that mathematicians have sketched the proof's broad outline, that Paul Nelson has turned its ingredients into exercises, and that Luke Sernau of Anthropic released a 76,000-line version (https://github.com/lsernau/grh-lean). No error was reported and the certification has not been withdrawn, so the status stays. Still missing: a paper and peer review." },
+        { "date": "2026-12-13", "status": "substantiated", "note": "Re-checked. Recorded OpenAI's separate December 12 paper claiming the extended Riemann hypothesis (https://github.com/openai/math/blob/main/history.md), reported by Scientific American (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/). That report records no error in Alpöge's proof and no withdrawal of the certification, so the status stays." }
       ]
     },
     {
