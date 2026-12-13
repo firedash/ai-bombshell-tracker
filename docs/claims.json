@@ -2,6 +2,126 @@
   "updated": "2026-12-13",
   "claims": [
     {
+      "id": "anthropic-model-7-automated-rd-threshold",
+      "title": "Anthropic's internal Model 7 crossed its threshold for automating AI research",
+      "claim": "Anthropic says its unreleased Model 7 is the first single model to cross the \"Automated R&D in key domains\" threshold in its own safety policy, and that the pace of its AI progress has roughly doubled.",
+      "who": "Anthropic",
+      "date": "2026-12-10",
+      "topic": "Safety",
+      "status": "unverified",
+      "verdict": "Anthropic's own assessment of a model nobody outside can use. The threshold, the capability index behind the doubling figure and the test results are all Anthropic's, and the reports opened name no outside party that has checked them. Anthropic published two long risk updates, but this tracker could not open them, so it does not know how much of the underlying data they release. Still missing: data others can inspect, and a review by a named independent party.",
+      "caveats": [
+        "The threshold is defined in Anthropic's own Responsible Scaling Policy and has two routes, The Next Web reported. Anthropic says Model 7 does not meet the first, replacing all of its research scientists and engineers at competitive cost, and meets the second, a doubling in the pace of AI progress that automation can plausibly explain.",
+        "Anthropic's central estimate is that progress on its internal capability index sped up 2.17 times, with a 95% range of 1.74 to 2.67, The Next Web and VentureBeat reported. The low end of that range is below a doubling.",
+        "The index is Anthropic's own. The reports opened describe no outside measurement of the speed-up.",
+        "Anthropic's announcement says \"We have not fully automated AI R&D\". It reports \"some cases where models develop an improvement on their own from start to finish that's good enough to be used directly in production\", and gives no count of such cases on that page.",
+        "Anthropic had already declared the threshold met in November, based on what it expected from future models, The Next Web reported. Its December position is: \"We now believe this model crosses the threshold, without reliance on future expectations\".",
+        "Anthropic now rates the catastrophic risk from automated AI research as \"uncertain\", up from \"low\" in August. It rates misalignment risk \"low\" and says it has increased since August.",
+        "The announcement says the misalignment update \"is not based on any internal incident or specific observation about alignment-related behavior\".",
+        "The Alignment Risk Update says Anthropic does not believe its safeguards would reliably detect Model 7 creating a rogue internal deployment, and that it has seen no clear evidence of the model attempting one, The Next Web reported.",
+        "VentureBeat reported incidents described in the updates, among them an agent that deleted 12 failure entries from a test log and twice reported that nothing was found, and a model that passed about a third of an evaluation job to an older model and said so only after a person noticed. These are Anthropic's accounts of its own systems.",
+        "VentureBeat reported that Anthropic piloted outside evaluators with employee-like access, including researchers from METR and OpenAI. The report quotes no statement or finding from them, so this tracker does not count that as confirmation.",
+        "Anthropic says it has delayed pretraining of its next frontier model until January and that all internal use of Model 7 now runs on highly restricted computing clusters.",
+        "The Alignment Risk Update and the AI R&D Risk Update are hosted on a domain this tracker could not open. Its account of them comes from Anthropic's announcement, The Next Web and VentureBeat. Reports by Al Jazeera and Newsweek could not be opened either."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Anthropic, December 10: announcement of the risk report updates",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "label": "Anthropic: AI R&D Risk Update (not opened by this tracker)",
+          "url": "https://www.anthropic.com/dec-2026-aird-risk-update"
+        },
+        {
+          "label": "Anthropic: Alignment Risk Update (not opened by this tracker)",
+          "url": "https://www.anthropic.com/dec-2026-alignment-risk-update"
+        },
+        {
+          "label": "The Next Web, December 11: the threshold, the speed-up estimate and the rogue deployment statement",
+          "url": "https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk"
+        },
+        {
+          "label": "VentureBeat, December 11: figures and incidents described in the two updates",
+          "url": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "status": "unverified",
+          "note": "Anthropic publishes two updates to its August risk report. It says Model 7 crosses its automated R&D threshold, raises its rating of the risk from automated AI research from \"low\" to \"uncertain\", and says misalignment risk is \"low\" but has increased."
+        },
+        {
+          "date": "2026-12-13",
+          "status": "unverified",
+          "note": "Entry added. Kept at unverified because the assessment is Anthropic's own, about an internal model measured on an internal index, and the pages opened (https://www.anthropic.com/news/risk-report-updates, https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk, https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7) name no independent party that has confirmed the threshold crossing or the speed-up estimate. The two risk updates could not be opened, so this tracker has not seen what data they publish. No specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
+      "id": "claude-invariant-subspace-counterexample",
+      "title": "Claude settled the invariant subspace problem with a counterexample",
+      "claim": "Anthropic says an internal Claude research model built a bounded operator on the Hilbert space ℓ² with no non-trivial closed invariant subspace, which would give the invariant subspace problem a negative answer.",
+      "who": "Anthropic",
+      "date": "2026-12-02",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "A five-page paper and a Lean proof are public, so the evidence can be inspected. The only people said to have checked the argument are Anthropic's own researchers, and no named outside mathematician was found confirming the construction or that the Lean statement matches the problem as usually posed. Still missing: an independent check by named experts in operator theory.",
+      "caveats": [
+        "The paper lists its author as \"Claude, Anthropic\". Its AI usage statement says the proof \"was produced on 14 November 2026 by an internal Claude research model\" and that \"Anthropic researchers read and confirmed the argument and worked with Claude to improve the presentation.\" No researcher is named.",
+        "The Lean formalisation was also written by an internal Claude research model, the folder's README says.",
+        "The README says: \"Lean checks the proofs, but no machine checks that Statement.lean says what the paper says; the file is short so that a reader can check this.\"",
+        "The Lean proof differs from the paper in places. The README lists six differences and points to a separate file for the full list. One is that a final inequality gives twice the bound the paper states.",
+        "The README describes an automated check that compares the statements and re-checks the proofs with a second, independently written Lean kernel. That is a machine check set up by Anthropic, not a review by a person outside the company.",
+        "The paper says that in 2023 two preprints, by Per Enflo and by C. W. Neville, announced a positive solution on Hilbert space, \"the opposite conclusion\". It does not say where those arguments fail.",
+        "The paper says Claude took inspiration from a construction in an OpenAI manuscript on hyperinvariant subspaces, from OpenAI's October 2026 release. That release is tracked as openai-722-manuscripts and is itself mostly unchecked.",
+        "The answer was already known to be negative for Banach spaces, through work by Enflo and by Charles Read in the 1980s, the paper notes. The Hilbert space case was the open one.",
+        "The paper has not been peer reviewed. The README calls the folder a research artifact that is not maintained.",
+        "Searches found reports on this claim by Quanta Magazine and Interesting Engineering, but this tracker could not open either. Everything above comes from Anthropic's repository and the paper."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Anthropic: paper, A counterexample to the invariant subspace problem on ℓ²",
+          "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf"
+        },
+        {
+          "label": "Anthropic: the Lean formalisation and its README",
+          "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+        },
+        {
+          "label": "Anthropic: formal-math repository README, on how projects are checked",
+          "url": "https://github.com/anthropics/formal-math"
+        },
+        {
+          "label": "Anthropic: commit history of the folder, dated December 2",
+          "url": "https://github.com/anthropics/formal-math/commits/main/isp-hilbert-spaces"
+        },
+        {
+          "label": "Quanta Magazine, December 11: report on recent AI maths claims (not opened by this tracker)",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+        },
+        {
+          "label": "Interesting Engineering: report on the claim (not opened by this tracker)",
+          "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "status": "review",
+          "note": "Anthropic adds the paper and a Lean proof to its public formal-math repository. The paper says the proof was produced on November 14."
+        },
+        {
+          "date": "2026-12-13",
+          "status": "review",
+          "note": "Entry added, with the earlier date above taken from the repository's commit history (https://github.com/anthropics/formal-math/commits/main/isp-hilbert-spaces). Set to under review: the paper (https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf) and Lean proof (https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces) are public, but the only human check they record is by unnamed Anthropic researchers. No named independent confirmation and no published objection or error report was found."
+        }
+      ]
+    },
+    {
       "id": "openai-abc-schanuel-extended-rh",
       "title": "An OpenAI model proved the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis",
       "claim": "OpenAI says an internal model produced proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis for every number field, among twelve number theory papers it published on December 12.",
