@@ -15,6 +15,7 @@
         "Scientific American reported that some of the proofs came in Lean and some as human-readable papers. The release notes and the three paper pages this tracker opened do not say which results are formally checked.",
         "\"Verified\" is reported without names. Scientific American says external mathematicians verified some proofs, \"including a significant expansion upon the Riemann hypothesis\", and Hector Pasten of the Pontifical Catholic University of Chile told it the Schanuel proof \"has also been verified\". Neither statement says who checked or how.",
         "Mathematicians have found bugs in some of the other proofs, \"although they may be easily fixable\", Scientific American reported. It does not say which proofs, or who found the bugs.",
+        "OpenAI's repository README says about 42% of top-line results across the whole repository are formalised, and that \"some of the unformalized results could have issues\". It does not break that figure down for the December 12 papers. The abc paper's page lists a PDF and LaTeX source and does not mention Lean.",
         "The abc and extended Riemann hypothesis papers overlap claims Levent Alpöge of Anthropic announced on December 7 without proofs, tracked as alpoge-abc-number-theory-claims. OpenAI's release notes acknowledge his announcement. One company's papers do not confirm the other's claims.",
         "The extended Riemann hypothesis paper states that for every number field the non-trivial zeros of the Dedekind zeta function lie on the critical line. That is a wider statement than the Riemann hypothesis proof certified in November, tracked as riemann-hypothesis-proof.",
         "The papers build on a framework OpenAI calls \"arithmetic tensor geometry\", which grows out of its November 24 tensor papers. Those are tracked as openai-matrix-exponent-nine-fourths and vp-vnp-separation and are themselves still under review.",
@@ -29,6 +30,7 @@
       ],
       "sources": [
         { "label": "OpenAI: release notes for the December 12 papers", "url": "https://github.com/openai/math/blob/main/history.md" },
+        { "label": "OpenAI: repository README, on how much is formalised", "url": "https://github.com/openai/math" },
         { "label": "OpenAI: The abc conjecture (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/The-abc-conjecture-December-11-2026" },
         { "label": "OpenAI: Schanuel's conjecture (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026" },
         { "label": "OpenAI: The extended Riemann hypothesis for Dedekind zeta functions (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026" },
@@ -37,7 +39,8 @@
       ],
       "history": [
         { "date": "2026-12-12", "status": "review", "note": "OpenAI adds twelve number theory manuscripts to its public repository, including claimed proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis. Scientific American reports that outside mathematicians have verified some and found bugs in others." },
-        { "date": "2026-12-13", "status": "review", "note": "Entry added. Set to under review: the papers are public (https://github.com/openai/math/blob/main/history.md), but the only report of verification (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) names no verifier and no method, and says unnamed mathematicians found bugs in some of the proofs. That is short of a named independent confirmation, and the reported bugs are not a named expert's specific objection. No withdrawal was found." }
+        { "date": "2026-12-13", "status": "review", "note": "Entry added. Set to under review: the papers are public (https://github.com/openai/math/blob/main/history.md), but the only report of verification (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) names no verifier and no method, and says unnamed mathematicians found bugs in some of the proofs. That is short of a named independent confirmation, and the reported bugs are not a named expert's specific objection. No withdrawal was found." },
+        { "date": "2026-12-13", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 12 entry as its latest and records no correction or withdrawal. The README (https://github.com/openai/math) says about 42% of top-line results in the repository are formalised and that some unformalised results could have issues; the abc paper's page does not mention Lean. Scientific American's report is unchanged and still names no verifier. Status kept at under review: no named independent confirmation and no named expert's specific error report was found." }
       ]
     },
     {
