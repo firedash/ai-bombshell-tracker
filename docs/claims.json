@@ -2,6 +2,71 @@
   "updated": "2026-12-14",
   "claims": [
     {
+      "id": "anthropic-google-ai-uefi-pxe-flaw",
+      "title": "AI models at Google and Anthropic each found an 18-year-old flaw in server boot firmware",
+      "claim": "Anthropic says an unreleased internal Claude research model found a critical flaw in the network-boot code of EDK II, the open-source base of much server firmware, and Google says its Gemini-based review pipeline found the same flaw separately.",
+      "who": "Anthropic and Google",
+      "date": "2026-11-30",
+      "topic": "Security",
+      "status": "review",
+      "verdict": "The flaw is real: the firmware project published an advisory for CVE-2026-97631, rated it 9.5 out of 10, credited one researcher from each company as a finder and merged a fix. That AI models did the finding is each company's own account; the advisory and the fix do not mention AI, and the Anthropic model is unreleased. Still missing: a named outside party confirming what the models did and how much people steered them.",
+      "caveats": [
+        "The project's advisory credits Alex Matrosov of Anthropic and Dan Holmes-Mitra of Google as finders. It says nothing about how either found the flaw.",
+        "Anthropic says the model was not told where to look, and that it also wrote the fix, tests and detection rules. Anthropic's own team reproduced the flaw and checked the fix before sending it on. No one outside can rerun the search, because the model is not released.",
+        "Google's account was read only through The Hacker News, because Google's own post could not be opened. That report says Google found the flaw in May and that its test booted an unsigned system with Secure Boot still on, in a lab.",
+        "The two accounts differ on timing. Anthropic dates its find to early September and says Google found the flaw at about the same time. The Hacker News reports Google's date as May.",
+        "A third party found it too. The Hacker News reported, citing Google's engineer, that an unnamed chip vendor found the flaw between May and September. Nothing opened says whether it used AI.",
+        "The attack is narrow. Anthropic says the attacker must reach a machine over the network while it boots over the network, and that machines booting only from local disk are unaffected. Running code, as opposed to hanging the boot, needs tailoring to the target's firmware build.",
+        "Vendors disagree on severity. The Hacker News reported that Red Hat rates the flaw critical and AMD rates it medium.",
+        "The fix was merged on October 15, but Anthropic expects it to take months to reach machines in use. When this tracker opened the advisory, its patched-versions field still said not patched."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Anthropic, November 30: write-up of the firmware flaw and the model's role",
+          "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
+        },
+        {
+          "label": "TianoCore advisory for CVE-2026-97631, with finder credits",
+          "url": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
+        },
+        {
+          "label": "TianoCore: the fix, pull request 13302",
+          "url": "https://github.com/tianocore/edk2/pull/13302"
+        },
+        {
+          "label": "The Hacker News, December 1: report on both companies' accounts and vendor bulletins",
+          "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+        },
+        {
+          "label": "Google: PXECUTE technical analysis (not opened by this tracker)",
+          "url": "https://security.googlecloudcommunity.com/community-blog-42/pxecute-cve-2026-97631-eighteen-years-in-plain-sight-and-the-new-reality-of-firmware-embargoes-8595"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-10-22",
+          "status": "review",
+          "note": "TianoCore publishes its advisory for CVE-2026-97631, crediting one researcher at Anthropic and one at Google as finders. The fix had been merged on October 15. Neither page mentions AI."
+        },
+        {
+          "date": "2026-11-30",
+          "status": "review",
+          "note": "Anthropic publishes its account: an unreleased internal research model found the flaw in early September while analysing EDK II networking code."
+        },
+        {
+          "date": "2026-12-01",
+          "status": "review",
+          "note": "The Hacker News reports both companies' accounts, including Google's statement that a Gemini-based pipeline found the flaw in May."
+        },
+        {
+          "date": "2026-12-14",
+          "status": "review",
+          "note": "Entry added, with the earlier dates above reconstructed from the sources. Set to under review: the flaw and its fix are public and the maintainers credit both companies (https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m, https://github.com/tianocore/edk2/pull/13302), but the role of the AI models rests on the companies' own accounts (https://www.anthropic.com/research/server-firmware-vulnerability, https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html). No named independent party was found confirming that role, and no published objection was found. Google's post and reports by GovInfoSecurity and eSecurity Planet could not be opened."
+        }
+      ]
+    },
+    {
       "id": "microsoft-artex-nemesiis-exploitation",
       "title": "Attackers used the AI hacking tool ARTEX in the mass exploitation of a critical Microsoft web server flaw",
       "claim": "Microsoft says its analysts directly observed ARTEX, an AI agent framework for hacking, in many of the attacks exploiting NemesIIS, a critical flaw in ASP.NET on Windows web servers.",
