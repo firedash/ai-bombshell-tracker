@@ -303,7 +303,7 @@
       "date": "2026-12-02",
       "topic": "Maths",
       "status": "review",
-      "verdict": "A five-page paper and a Lean proof are public, so the evidence can be inspected. The only people said to have checked the argument are Anthropic's own researchers, and no named outside mathematician was found confirming the construction or that the Lean statement matches the problem as usually posed. Still missing: an independent check by named experts in operator theory.",
+      "verdict": "A five-page paper and a Lean proof are public, so the evidence can be inspected. The only people said to have checked the argument are Anthropic's own researchers. Terence Tao of UCLA has called the counterexample \"surprisingly elementary\" but says he is still working through the proof, which is not a confirmation. Still missing: a named outside mathematician stating that the construction is correct and that the Lean statement matches the problem as usually posed.",
       "caveats": [
         "The paper lists its author as \"Claude, Anthropic\". Its AI usage statement says the proof \"was produced on 14 November 2026 by an internal Claude research model\" and that \"Anthropic researchers read and confirmed the argument and worked with Claude to improve the presentation.\" No researcher is named.",
         "The Lean formalisation was also written by an internal Claude research model, the folder's README says.",
@@ -314,7 +314,9 @@
         "The paper says Claude took inspiration from a construction in an OpenAI manuscript on hyperinvariant subspaces, from OpenAI's October 2026 release. That release is tracked as openai-722-manuscripts and is itself mostly unchecked.",
         "The answer was already known to be negative for Banach spaces, through work by Enflo and by Charles Read in the 1980s, the paper notes. The Hilbert space case was the open one.",
         "The paper has not been peer reviewed. The README calls the folder a research artifact that is not maintained.",
-        "Searches found reports on this claim by Quanta Magazine and Interesting Engineering, but this tracker could not open either. Everything above comes from Anthropic's repository and the paper."
+        "Terence Tao of UCLA told Quanta Magazine the counterexample is \"surprisingly elementary\" and that he is \"still digging through the proof\", The Next Web reported on December 14. That is a reader partway through, not a confirmation.",
+        "The Next Web's report records no outside check of the Lean proof and no comment from Enflo or Neville.",
+        "This tracker could not open the Quanta Magazine or Interesting Engineering reports. Tao's remarks were read only through The Next Web; everything else above comes from Anthropic's repository and the paper."
       ],
       "pushback": [],
       "sources": [
@@ -335,6 +337,10 @@
           "url": "https://github.com/anthropics/formal-math/commits/main/isp-hilbert-spaces"
         },
         {
+          "label": "The Next Web, December 14: the claim, and Terence Tao's remarks to Quanta",
+          "url": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample"
+        },
+        {
           "label": "Quanta Magazine, December 11: report on recent AI maths claims (not opened by this tracker)",
           "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
         },
@@ -353,6 +359,11 @@
           "date": "2026-12-13",
           "status": "review",
           "note": "Entry added, with the earlier date above taken from the repository's commit history (https://github.com/anthropics/formal-math/commits/main/isp-hilbert-spaces). Set to under review: the paper (https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf) and Lean proof (https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces) are public, but the only human check they record is by unnamed Anthropic researchers. No named independent confirmation and no published objection or error report was found."
+        },
+        {
+          "date": "2026-12-14",
+          "status": "review",
+          "note": "Re-checked. The Next Web reported on December 14 (https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample) that Terence Tao told Quanta Magazine the counterexample is \"surprisingly elementary\" and that he is still working through the proof. That is the first named outside mathematician found engaging with the paper, but he does not say it is correct. The report records no outside check of the Lean proof and no objection. The status stays at under review until a named independent expert confirms the construction."
         }
       ]
     },
@@ -1348,11 +1359,13 @@
         "Anthropic changed its usage policy on December 8 to prohibit using Claude to develop new or improved ways to break widely used cryptography, with checks live on Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers, including its verified security researchers. Its notice names no algorithm and describes no weakness. A ban on the research is not evidence of what was found.",
         "Anthropic's notice says the checks may block some legitimate work and that it expects them to affect fewer than 0.006% of Opus sessions.",
         "The NSA said on December 8, in a statement given to Axios, that it \"is not slowing down advances in technology, contrary to reports\", and that foreign intelligence services are targeting US AI labs, The Next Web reported on December 9. The statement does not say whether the agency asked the labs to pause cryptography research, and it describes no finding. The Financial Times reported, citing people familiar with the matter, that the NSA asked OpenAI and Anthropic to pause that research, according to the same account. This tracker did not open the Axios or Financial Times reports.",
-        "Dozens of cybersecurity experts signed a letter dated December 11 criticising the labs' limits on cryptography research with their models, Scientific American reported. The letter objects to the restrictions, not to the finding, and the report describes no algorithm, method or outside check. This tracker could not open the letter itself."
+        "Dozens of cybersecurity experts signed a letter dated December 11 criticising the labs' limits on cryptography research with their models, Scientific American reported. The letter objects to the restrictions, not to the finding, and the report describes no algorithm, method or outside check. This tracker could not open the letter itself.",
+        "The Next Web reported on December 14 that more than 280 cryptographers have now signed the letter, among them Martin Hellman, Joan Daemen, Vincent Rijmen, Bruce Schneier and Phil Zimmermann. It also relays an Axios report that the findings have had little independent peer review. This tracker did not open the Axios report."
       ],
       "pushback": [
         { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
-        { "who": "Bruce Schneier, Harvard and University of Toronto", "said": "signed the letter and told Scientific American: \"Do you think if Anthropic blocks it, then the Chinese will stop doing cryptographic research on there with their models?\" His objection is to the restrictions; he does not dispute or confirm the finding.", "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/" }
+        { "who": "Bruce Schneier, Harvard and University of Toronto", "said": "signed the letter and told Scientific American: \"Do you think if Anthropic blocks it, then the Chinese will stop doing cryptographic research on there with their models?\" His objection is to the restrictions; he does not dispute or confirm the finding.", "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/" },
+        { "who": "Nicky Mouha, founder of KeyCryptic", "said": "said: \"The real responsibility here is on OpenAI and Anthropic to make their results public\", as quoted by The Next Web. He calls for publication; he does not dispute or confirm the finding.", "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits" }
       ],
       "sources": [
         { "label": "Anthropic: joint statement with OpenAI on cryptography", "url": "https://www.anthropic.com/news/joint-statement-cryptography" },
@@ -1376,7 +1389,8 @@
         { "label": "Scientific American, December 11: experts' letter against the labs' limits on cryptography research", "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/" },
         { "label": "Scientific American, December 11: questions and answers on encryption, with no new detail on the finding", "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/" },
         { "label": "Open letter of December 11 on AI and cryptography research (not opened by this tracker)", "url": "https://cryptography-letter.ai/" },
-        { "label": "Fortune, December 13: NATO's response and outside experts on what has and has not been shown", "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/" }
+        { "label": "Fortune, December 13: NATO's response and outside experts on what has and has not been shown", "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/" },
+        { "label": "The Next Web, December 14: more than 280 cryptographers sign the letter against the labs' research limits", "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
@@ -1391,7 +1405,8 @@
         { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the NSA's on-record statement of December 8, read through The Next Web (https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown): the agency denies slowing the labs' work and does not address the reported request to pause cryptography research. It names no algorithm and describes no finding, and the labs have still published no method or outside check, so the status stays at unverified." },
         { "date": "2026-12-10", "status": "unverified", "note": "Re-checked. Scientific American's explainer of December 9 (https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/) reports no published attack, names no affected algorithm and quotes no outside expert on the finding; it says the scope is unknown. No method, paper or outside check was found, so the status stays at unverified." },
         { "date": "2026-12-12", "status": "unverified", "note": "Re-checked. Recorded Scientific American's report of December 11 (https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) that dozens of cybersecurity experts, Bruce Schneier among them, signed a letter saying limits on cryptography research with the labs' models can hand attackers an advantage. The letter is about the restrictions and adds no evidence about what was found. A second Scientific American piece of the same day (https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/) describes the finding only as reported, and names no attack or paper. No algorithm, method or outside check has been published, so the status stays at unverified." },
-        { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. Fortune reported on December 13 (https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/) that NATO's secretary general called the labs' announcements an extra impetus to stay ahead, and quoted Eli Ben-Sasson of StarkWare and Phil Kwok of EasyA saying that no working attack on everyday encryption has been shown. The report names no affected algorithm and cites no published method or outside check, so the status stays at unverified." }
+        { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. Fortune reported on December 13 (https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/) that NATO's secretary general called the labs' announcements an extra impetus to stay ahead, and quoted Eli Ben-Sasson of StarkWare and Phil Kwok of EasyA saying that no working attack on everyday encryption has been shown. The report names no affected algorithm and cites no published method or outside check, so the status stays at unverified." },
+        { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. The Next Web reported on December 14 (https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits) that more than 280 cryptographers, including Martin Hellman, Joan Daemen and Vincent Rijmen, have signed the December 11 letter asking the labs to lift their limits on cryptography research, and it quotes Nicky Mouha of KeyCryptic saying the responsibility is on the labs to make their results public. The letter is about access, not about whether the finding is right. The report relays Axios as saying the findings have had little independent peer review. No algorithm, method or outside check has been published, so the status stays at unverified." }
       ]
     },
     {
