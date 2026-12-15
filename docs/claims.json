@@ -360,8 +360,8 @@
       "who": "Anthropic",
       "date": "2026-12-02",
       "topic": "Maths",
-      "status": "review",
-      "verdict": "A five-page paper and a Lean proof are public, so the evidence can be inspected. The only people said to have checked the argument are Anthropic's own researchers. Terence Tao of UCLA has called the counterexample \"surprisingly elementary\" but says he is still working through the proof, which is not a confirmation. Still missing: a named outside mathematician stating that the construction is correct and that the Lean statement matches the problem as usually posed.",
+      "status": "substantiated",
+      "verdict": "The paper and a Lean proof are public, and the result has now been reproduced outside Anthropic. Catalin Badea, an operator theorist at the University of Reading and the Université de Lille, posted a preprint that calls it \"the recent proof\", modifies the construction, and says it proves again every statement it uses, so that it does not rely on Anthropic's paper. Two authors at IIT Roorkee separately posted a Lean-checked generalisation that recovers the ℓ² result. What was confirmed is the mathematics; that a Claude model found it unaided is Anthropic's own account, and none of these papers has been peer reviewed.",
       "caveats": [
         "The paper lists its author as \"Claude, Anthropic\". Its AI usage statement says the proof \"was produced on 14 November 2026 by an internal Claude research model\" and that \"Anthropic researchers read and confirmed the argument and worked with Claude to improve the presentation.\" No researcher is named.",
         "The Lean formalisation was also written by an internal Claude research model, the folder's README says.",
@@ -371,10 +371,15 @@
         "The paper says that in 2023 two preprints, by Per Enflo and by C. W. Neville, announced a positive solution on Hilbert space, \"the opposite conclusion\". It does not say where those arguments fail.",
         "The paper says Claude took inspiration from a construction in an OpenAI manuscript on hyperinvariant subspaces, from OpenAI's October 2026 release. That release is tracked as openai-722-manuscripts and is itself mostly unchecked.",
         "The answer was already known to be negative for Banach spaces, through work by Enflo and by Charles Read in the 1980s, the paper notes. The Hilbert space case was the open one.",
-        "The paper has not been peer reviewed. The README calls the folder a research artifact that is not maintained.",
+        "Anthropic's paper has not been peer reviewed. The README calls the folder a research artifact that is not maintained.",
+        "The confirmation is of the theorem, not of how it was found. That an internal Claude model produced the proof is stated by Anthropic alone.",
+        "Badea's preprint (arXiv:2612.11974, dated December 7) is itself unrefereed. Its AI disclosure says large language models were used \"to understand the counterexample to the invariant subspace problem and to explore and improve modifications of this construction\", and in writing and proofreading. It adds that the author takes full responsibility for all claims and arguments in the paper.",
+        "Badea does not say he audited Anthropic's Lean files. His confirmation is a self-contained paper proof of a stronger statement: quasinilpotent operators with no non-trivial closed invariant subspace on real and complex Hilbert spaces. He cites a separate exposition of the construction that he posted on December 4, which this tracker could not open.",
+        "The second preprint, by Daidipya Mathur and Devansh Gupta of the computer science department at IIT Roorkee (arXiv:2612.12033, revised December 13), is weaker support. The authors say its new ideas and its Lean code were generated with Google's Gemini, that they did not read the Lean proof terms line by line, and that the core of the Lean code adapts Anthropic's formalisation. They say they read and verified the written proof themselves.",
+        "No named expert was found stating that Anthropic's own Lean statement file matches the problem as usually posed. Badea's and Mathur and Gupta's papers state the theorem in ordinary mathematical terms, which is what the confirmation rests on.",
         "Terence Tao of UCLA told Quanta Magazine the counterexample is \"surprisingly elementary\" and that he is \"still digging through the proof\", The Next Web reported on December 14. That is a reader partway through, not a confirmation.",
-        "The Next Web's report records no outside check of the Lean proof and no comment from Enflo or Neville.",
-        "This tracker could not open the Quanta Magazine or Interesting Engineering reports. Tao's remarks were read only through The Next Web; everything else above comes from Anthropic's repository and the paper."
+        "The Next Web's December 14 report records no outside check of Anthropic's Lean proof and no comment from Enflo or Neville. This tracker found no later comment from either.",
+        "This tracker could not open the Quanta Magazine or Interesting Engineering reports, or the Hexagon preprint server where Anthropic's paper and Badea's exposition are posted. Tao's remarks were read only through The Next Web. The rest comes from Anthropic's repository and paper and from the two arXiv preprints, which it opened."
       ],
       "pushback": [],
       "sources": [
@@ -393,6 +398,18 @@
         {
           "label": "Anthropic: commit history of the folder, dated December 2",
           "url": "https://github.com/anthropics/formal-math/commits/main/isp-hilbert-spaces"
+        },
+        {
+          "label": "Catalin Badea, arXiv, December 7: Quasinilpotent and quasidiagonal operators without invariant subspaces on real and complex Hilbert spaces",
+          "url": "https://arxiv.org/abs/2612.11974"
+        },
+        {
+          "label": "Daidipya Mathur and Devansh Gupta, arXiv, revised December 13: Quasinilpotent counterexamples to the invariant subspace problem on reflexive Lp spaces",
+          "url": "https://arxiv.org/abs/2612.12033"
+        },
+        {
+          "label": "Mathur and Gupta: their Lean formalisation",
+          "url": "https://github.com/DaidipyaMathur/ISP-LP"
         },
         {
           "label": "The Next Web, December 14: the claim, and Terence Tao's remarks to Quanta",
@@ -422,6 +439,11 @@
           "date": "2026-12-14",
           "status": "review",
           "note": "Re-checked. The Next Web reported on December 14 (https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample) that Terence Tao told Quanta Magazine the counterexample is \"surprisingly elementary\" and that he is still working through the proof. That is the first named outside mathematician found engaging with the paper, but he does not say it is correct. The report records no outside check of the Lean proof and no objection. The status stays at under review until a named independent expert confirms the construction."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "substantiated",
+          "note": "Status changed from under review to substantiated. Two outside preprints, found and read in this check, reproduce the result. Catalin Badea of the University of Reading and the Université de Lille (https://arxiv.org/abs/2612.11974) describes Anthropic's paper as \"the recent proof of the existence of an operator without non-trivial closed invariant subspaces on a complex Hilbert space\", builds on a modification of its construction, and writes that his paper \"does not rely on\" it because every statement used is \"proved again\". Daidipya Mathur and Devansh Gupta of IIT Roorkee (https://arxiv.org/abs/2612.12033) extend the construction to Lp spaces, recover the ℓ² case, and publish their own Lean proof (https://github.com/DaidipyaMathur/ISP-LP). With Anthropic's public paper and Lean proof (https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces), that is inspectable evidence plus independent confirmation by a named specialist. Limits: both preprints are unrefereed and used AI tools, the second leans on Anthropic's Lean code, and nothing confirms Anthropic's account of how the proof was found. No published objection or error report was found."
         }
       ]
     },
@@ -466,7 +488,8 @@
         { "date": "2026-12-13", "status": "review", "note": "Entry added. Set to under review: the papers are public (https://github.com/openai/math/blob/main/history.md), but the only report of verification (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) names no verifier and no method, and says unnamed mathematicians found bugs in some of the proofs. That is short of a named independent confirmation, and the reported bugs are not a named expert's specific objection. No withdrawal was found." },
         { "date": "2026-12-13", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 12 entry as its latest and records no correction or withdrawal. The README (https://github.com/openai/math) says about 42% of top-line results in the repository are formalised and that some unformalised results could have issues; the abc paper's page does not mention Lean. Scientific American's report is unchanged and still names no verifier. Status kept at under review: no named independent confirmation and no named expert's specific error report was found." },
         { "date": "2026-12-14", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American's report (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) is still dated December 12, still names no verifier and does not say which proofs have bugs. No named independent confirmation and no published specific objection was found, so the status stays at under review." },
-        { "date": "2026-12-15", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American reported on December 14 (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) that Andrew Sutherland of MIT verified Lean proofs of Levent Alpöge's 41 overlapping claims, tracked as alpoge-abc-number-theory-claims. That is a check of Alpöge's proofs, not of OpenAI's manuscripts. No named independent confirmation of OpenAI's proofs and no published specific objection was found, so the status stays at under review." }
+        { "date": "2026-12-15", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American reported on December 14 (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) that Andrew Sutherland of MIT verified Lean proofs of Levent Alpöge's 41 overlapping claims, tracked as alpoge-abc-number-theory-claims. That is a check of Alpöge's proofs, not of OpenAI's manuscripts. No named independent confirmation of OpenAI's proofs and no published specific objection was found, so the status stays at under review." },
+        { "date": "2026-12-15", "status": "review", "note": "Re-checked later the same day. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) now has a December 14 entry adding four further manuscripts, which it says prove Beal's conjecture; it records no correction or withdrawal of the December 12 papers. Search results point to reports that a named outside mathematician has run checks on a Lean proof of the abc result, but every page carrying that account is on a host this tracker could not open, so nothing from them is recorded here. Status stays at under review." }
       ]
     },
     {
