@@ -9,44 +9,32 @@
       "date": "2026-12-14",
       "topic": "Security",
       "status": "unverified",
-      "verdict": "This tracker has read the claim only through The Next Web's account of the Reuters report; Reuters and the three firms' own posts are on hosts it could not open. By that account the evidence is the hackers' own exposed data, which listed victims and the AI tools used, and the Department of Energy and Kentucky each said they had acted on affected systems without saying anything about AI. Still missing: the firms' evidence read first-hand, an affected agency confirming on the record that AI tools were used, and an account of how much the tool did without the two hackers directing it.",
+      "verdict": "This tracker has now read two reports of the claim, by The Next Web and The Hacker News, but still none of the evidence: Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch are on hosts it could not open. By those reports the evidence is the hackers' own exposed data, and the firms differ on how much the AI tool did: Infrawatch counts hundreds of agent tasks, while SOCRadar says the intrusions it saw were worked by hand. Still missing: the firms' evidence read first-hand, and an affected agency confirming on the record that AI tools were used.",
       "caveats": [
         "The Next Web says Reuters reviewed the exposed data, which itemised victims and the AI tools used. The Next Web does not say it saw the data itself.",
         "Named victims in the report include Oak Ridge National Laboratory, the Nevada National Security Site, federal courts and Kentucky's state government. At NASA the data suggests the attackers obtained credentials and mailbox files, The Next Web reported. That is worded as a suggestion, not a confirmed loss.",
         "The Department of Energy said it had secured its systems, and Kentucky said it isolated an affected server. NASA said it does not generally comment on vulnerability reports, the FBI declined to comment, and most of the other named victims did not respond to Reuters, according to The Next Web.",
         "Infrawatch's own tally is 81 government servers compromised in under 13 hours, 31 of them fully. The firms' posts put the possible number of victim organisations above 300. These are the firms' counts, The Next Web reported.",
         "Infrawatch attributes the campaign to Chinese-speaking attackers. The Next Web says that has no official confirmation.",
-        "The report describes two people using an AI tool, not an autonomous AI. Nothing this tracker opened says how the work was split between the hackers and the tool.",
+        "The reports describe people using an AI tool, not an autonomous AI, and the firms' accounts of the split differ. Infrawatch said \"The agent carried out at least 928 individual tasks across 13 hours, more than one task a minute\", and that off-the-shelf exploit tooling was customised by a large language model inside the framework, as quoted by The Hacker News. SOCRadar said ARTEX agents ran 43 tasks against identifiable organisations while \"the intrusions themselves were worked by hand\", The Hacker News reported.",
+        "SOCRadar described two things, according to The Hacker News. For one set of intrusions it only suspected an agentic framework, from working-directory markers, and said \"The server held no framework name, configuration or API key that would identify the tool\". Separately it reported a Singapore-hosted server running ARTEX with a DeepSeek model.",
+        "The Hacker News does not attribute any statement about AI to Hudson Rock. It quotes Hudson Rock describing \"an operator\" turning a web-server flaw into maintained access.",
         "Huzeyfe Onal, chief executive of SOCRadar, told Reuters that \"AI is enabling attackers to operate up to 100 times faster than before\", as quoted by The Next Web. The report opened gives no measurement behind that figure.",
         "ARTEX is an open-source framework that runs existing hacking tools through AI agents. The flaw, which Microsoft named NemesIIS, was patched on December 8. Microsoft's own statement that ARTEX was used against it is tracked as microsoft-artex-nemesiis-exploitation.",
         "Earlier reports that China-linked hackers used the same tool against the CIA and FBI are tracked as artex-china-cia-fbi-breaches. Nothing opened for this entry links the two."
       ],
       "pushback": [],
       "sources": [
-        {
-          "label": "Reuters, December 14: US space, energy, patent agencies hit by new AI hacking wave, data shows (not opened by this tracker)",
-          "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
-        },
-        {
-          "label": "SOCRadar: analysis of the NemesIIS campaign (not opened by this tracker)",
-          "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
-        },
-        {
-          "label": "The Next Web, December 14: account of the Reuters report and the responses",
-          "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis"
-        }
+        { "label": "Reuters, December 14: US space, energy, patent agencies hit by new AI hacking wave, data shows (not opened by this tracker)", "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/" },
+        { "label": "SOCRadar: analysis of the NemesIIS campaign (not opened by this tracker)", "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/" },
+        { "label": "Infrawatch: ARTEX used against US government servers (not opened by this tracker)", "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis" },
+        { "label": "The Next Web, December 14: account of the Reuters report and the responses", "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis" },
+        { "label": "The Hacker News, December 15: account of the SOCRadar, Hudson Rock and Infrawatch reports", "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html" }
       ],
       "history": [
-        {
-          "date": "2026-12-14",
-          "status": "unverified",
-          "note": "Reuters reports that data two hackers left exposed online shows AI-assisted intrusions at NASA, the Department of Energy, the Patent Office and nearly 80 other government bodies. The Next Web reports it the same day."
-        },
-        {
-          "date": "2026-12-15",
-          "status": "unverified",
-          "note": "Entry added. Kept at unverified because this tracker has read the claim only through one report (https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis). Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch are on hosts it could not open, so it has seen none of the evidence, and no affected agency is reported as confirming that AI tools were used. If the firms' published evidence can be read and stands up, the entry would move to under review or further. No specific objection by a named expert was found."
-        }
+        { "date": "2026-12-14", "status": "unverified", "note": "Reuters reports that data two hackers left exposed online shows AI-assisted intrusions at NASA, the Department of Energy, the Patent Office and nearly 80 other government bodies. The Next Web reports it the same day." },
+        { "date": "2026-12-15", "status": "unverified", "note": "Entry added. Kept at unverified because this tracker has read the claim only through one report (https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis). Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch are on hosts it could not open, so it has seen none of the evidence, and no affected agency is reported as confirming that AI tools were used. If the firms' published evidence can be read and stands up, the entry would move to under review or further. No specific objection by a named expert was found." },
+        { "date": "2026-12-15", "status": "unverified", "note": "Re-checked. The Hacker News (https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) gives a second account of the three firms' reports. It quotes Infrawatch saying an ARTEX agent ran at least 928 tasks in 13 hours against US government servers, and SOCRadar saying that the intrusions it examined \"were worked by hand\" and that one server held nothing that would identify the tool. So the firms have published reports, and they do not agree on how much the AI did. Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch were tried again and are still on hosts this tracker could not open. Because it has read none of the evidence itself, and no agency is reported as confirming AI use, the status stays at unverified, the more cautious choice. No specific objection by a named expert was found." }
       ]
     },
     {
@@ -134,55 +122,25 @@
         "The flaw itself, CVE-2026-142748, was fixed by Microsoft on December 8. The claim here is about who and what exploited it, not about how it was found.",
         "For a second IIS flaw, CVE-2026-105519, Microsoft says only that it is highly likely such frameworks will be used. That is an assessment, not an observation.",
         "Other claims about ARTEX are tracked as artex-china-cia-fbi-breaches and state-unemployment-ai-attacks. Nothing opened for this entry links the NemesIIS attacks to those incidents.",
-        "Reuters reported on December 14 that data two hackers left exposed online shows ARTEX used against NemesIIS at US government bodies including NASA, according to The Next Web. That report is tracked as nemesiis-ai-hacks-us-agencies. This tracker has read it only through The Next Web."
+        "Reuters reported on December 14 that data two hackers left exposed online shows ARTEX used against NemesIIS at US government bodies including NASA, according to The Next Web. That report is tracked as nemesiis-ai-hacks-us-agencies. This tracker has read it only through The Next Web.",
+        "The Hacker News reported on December 15 that Sophos said \"Several campaigns carry artifacts of the ARTEX agentic offensive framework\", and that Infrawatch and SOCRadar each reported ARTEX in use against the flaw. SOCRadar also said one set of intrusions it studied held nothing that would identify the tool. This tracker has read these statements only through The Hacker News."
       ],
       "pushback": [],
       "sources": [
-        {
-          "label": "Microsoft Threat Intelligence, December 11: Critical ASP.NET and IIS vulnerabilities: exploitation, mitigation and Microsoft guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
-        },
-        {
-          "label": "The Hacker News, December 12: report on Microsoft's findings and on Sophos, eSentire, Bitdefender and Huntress",
-          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-        },
-        {
-          "label": "Sophos: NemesIIS exploitation targets ASP.NET machine keys (not opened by this tracker)",
-          "url": "https://www.sophos.com/en-gb/blog/nemesiis-exploitation-targets-asp-net-machine-keys"
-        },
-        {
-          "label": "Bitdefender: NemesIIS: AI agents joined the edge exploitation playbook in four hours (not opened by this tracker)",
-          "url": "https://www.bitdefender.com/en-au/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours"
-        },
-        {
-          "label": "Huntress: Exploitation of NemesIIS (CVE-2026-142748) targets IIS servers running ASP.NET (not opened by this tracker)",
-          "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
-        },
-        {
-          "label": "Dark Reading: NemesIIS exploitation surges as attackers hunt for ASP.NET keys (not opened by this tracker)",
-          "url": "https://darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
-        },
-        {
-          "label": "The Next Web, December 14: the Reuters report on hackers' exposed data",
-          "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis"
-        }
+        { "label": "Microsoft Threat Intelligence, December 11: Critical ASP.NET and IIS vulnerabilities: exploitation, mitigation and Microsoft guidance", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/" },
+        { "label": "The Hacker News, December 12: report on Microsoft's findings and on Sophos, eSentire, Bitdefender and Huntress", "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html" },
+        { "label": "Sophos: NemesIIS exploitation targets ASP.NET machine keys (not opened by this tracker)", "url": "https://www.sophos.com/en-gb/blog/nemesiis-exploitation-targets-asp-net-machine-keys" },
+        { "label": "Bitdefender: NemesIIS: AI agents joined the edge exploitation playbook in four hours (not opened by this tracker)", "url": "https://www.bitdefender.com/en-au/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours" },
+        { "label": "Huntress: Exploitation of NemesIIS (CVE-2026-142748) targets IIS servers running ASP.NET (not opened by this tracker)", "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet" },
+        { "label": "Dark Reading: NemesIIS exploitation surges as attackers hunt for ASP.NET keys (not opened by this tracker)", "url": "https://darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys" },
+        { "label": "The Next Web, December 14: the Reuters report on hackers' exposed data", "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis" },
+        { "label": "The Hacker News, December 15: worm report with further vendor statements on ARTEX", "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html" }
       ],
       "history": [
-        {
-          "date": "2026-12-11",
-          "status": "review",
-          "note": "Microsoft publishes its analysis of attacks on NemesIIS and says its analysts directly observed the use of ARTEX in many of them. The Hacker News reports the next day that Sophos, eSentire and Bitdefender also found ARTEX traces."
-        },
-        {
-          "date": "2026-12-14",
-          "status": "review",
-          "note": "Entry added. Set to under review because Microsoft published evidence others can compare against (https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/), while the confirmations by Sophos, eSentire and Bitdefender were read only through The Hacker News (https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html); those firms' own reports are on hosts this tracker could not open. Substantiated needs a confirmation this tracker has read itself. No specific objection by a named expert was found."
-        },
-        {
-          "date": "2026-12-15",
-          "status": "review",
-          "note": "Re-checked. Recorded The Next Web's account (https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis) of a Reuters report of December 14: data that two hackers left exposed, found by the firms SOCRadar, Hudson Rock and Infrawatch and reviewed by Reuters, is said to show ARTEX used against NemesIIS at dozens of US government bodies. That would be outside support for Microsoft's statement, but this tracker could not open Reuters or any of the three firms' posts, and the reports by Sophos, Bitdefender and Huntress are still on blocked hosts. Substantiated needs a confirmation this tracker has read itself, so the status stays at under review. No specific objection by a named expert was found."
-        }
+        { "date": "2026-12-11", "status": "review", "note": "Microsoft publishes its analysis of attacks on NemesIIS and says its analysts directly observed the use of ARTEX in many of them. The Hacker News reports the next day that Sophos, eSentire and Bitdefender also found ARTEX traces." },
+        { "date": "2026-12-14", "status": "review", "note": "Entry added. Set to under review because Microsoft published evidence others can compare against (https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/), while the confirmations by Sophos, eSentire and Bitdefender were read only through The Hacker News (https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html); those firms' own reports are on hosts this tracker could not open. Substantiated needs a confirmation this tracker has read itself. No specific objection by a named expert was found." },
+        { "date": "2026-12-15", "status": "review", "note": "Re-checked. Recorded The Next Web's account (https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis) of a Reuters report of December 14: data that two hackers left exposed, found by the firms SOCRadar, Hudson Rock and Infrawatch and reviewed by Reuters, is said to show ARTEX used against NemesIIS at dozens of US government bodies. That would be outside support for Microsoft's statement, but this tracker could not open Reuters or any of the three firms' posts, and the reports by Sophos, Bitdefender and Huntress are still on blocked hosts. Substantiated needs a confirmation this tracker has read itself, so the status stays at under review. No specific objection by a named expert was found." },
+        { "date": "2026-12-15", "status": "review", "note": "Re-checked. A second Hacker News report (https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) quotes Sophos saying several campaigns carry ARTEX artifacts, and Infrawatch and SOCRadar reporting ARTEX against the same flaw. The same report covers a self-spreading worm found by ESET, which is not described as AI-driven. The reports by Sophos, Infrawatch, SOCRadar, Hudson Rock, Trellix and Unit 42 were tried and are all on hosts this tracker could not open. Substantiated needs a confirmation this tracker has read itself, so the status stays at under review. No specific objection by a named expert was found." }
       ]
     },
     {
@@ -1756,13 +1714,15 @@
       "sources": [
         { "label": "Buckmaster and Alpöge: paper and Lean files", "url": "https://github.com/tristanbuckmaster/navier-stokes/" },
         { "label": "Terence Tao: blog post on the week's results", "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/" },
-        { "label": "The Next Web: what is public and what is missing", "url": "https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge" }
+        { "label": "The Next Web: what is public and what is missing", "url": "https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge" },
+        { "label": "Newton, Gibbon and Sreenivasan: expository preprint on the recent constructions (arXiv, December 5)", "url": "https://arxiv.org/abs/2612.09131" }
       ],
       "history": [
         { "date": "2026-11-20", "status": "review", "note": "Paper and Lean formalisation posted on GitHub." },
         { "date": "2026-12-04", "status": "review", "note": "Re-checked. The repository's README still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt." },
         { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. No independent confirmation and no published objection were found." },
-        { "date": "2026-12-09", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. No independent confirmation and no published objection were found." }
+        { "date": "2026-12-09", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. No independent confirmation and no published objection were found." },
+        { "date": "2026-12-15", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. A preprint by Paul Newton, John Gibbon and Katepalli Sreenivasan (https://arxiv.org/abs/2612.09131), submitted December 5, discusses this construction and OpenAI's in terms of classical vortex dynamics. Its abstract describes the result as a claim and neither confirms it nor reports an error. No independent confirmation and no published objection were found." }
       ]
     },
     {
@@ -2017,12 +1977,14 @@
         { "label": "The Next Web: the published proof", "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize" },
         { "label": "Bastounis, Circelli and Hansen: Navier-Stokes lost in translation (arXiv preprint)", "url": "https://arxiv.org/abs/2610.08144" },
         { "label": "Scientific American: the method differs from the programme OpenAI first cited", "url": "https://www.scientificamerican.com/article/openais-blockbuster-navier-stokes-proof-isnt-what-we-thought-it-was/" },
-        { "label": "TechCrunch: the discrepancies between the written proof and the Lean code", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" }
+        { "label": "TechCrunch: the discrepancies between the written proof and the Lean code", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" },
+        { "label": "Newton, Gibbon and Sreenivasan: expository preprint on the recent constructions (arXiv, December 5)", "url": "https://arxiv.org/abs/2612.09131" }
       ],
       "history": [
         { "date": "2026-09-08", "status": "unverified", "note": "OpenAI announces the result on a press call. The proof is not yet public." },
         { "date": "2026-09-09", "status": "review", "note": "OpenAI publishes a write-up, a paper and a Lean formalisation." },
-        { "date": "2026-12-05", "status": "disputed", "note": "Status changed from under review to disputed. A preprint of October 6 by Bastounis, Circelli and Hansen says the Lean proof does not correspond to the written proof, and TechCrunch reported on October 8 that it documents at least two discrepancies. Scientific American reported on October 13 that experts say the proof does not follow the programme OpenAI first cited. This tracker had not recorded these. No reply from OpenAI to the preprint and no named independent confirmation were found in the sources opened." }
+        { "date": "2026-12-05", "status": "disputed", "note": "Status changed from under review to disputed. A preprint of October 6 by Bastounis, Circelli and Hansen says the Lean proof does not correspond to the written proof, and TechCrunch reported on October 8 that it documents at least two discrepancies. Scientific American reported on October 13 that experts say the proof does not follow the programme OpenAI first cited. This tracker had not recorded these. No reply from OpenAI to the preprint and no named independent confirmation were found in the sources opened." },
+        { "date": "2026-12-15", "status": "disputed", "note": "Re-checked. A preprint by Paul Newton, John Gibbon and Katepalli Sreenivasan (https://arxiv.org/abs/2612.09131), submitted December 5, gives a fluid-mechanical reading of OpenAI's construction, in which velocity and forcing are designed together. Its abstract neither confirms the proof nor reports an error, and it does not touch the credit dispute. Nothing found resolves the objections already recorded, so the status stays at disputed." }
       ]
     },
     {
