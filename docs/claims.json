@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "claims": [
+    {
+      "id": "nemesiis-ai-hacks-us-agencies",
+      "title": "AI-assisted hackers broke into NASA, the US Energy Department and dozens of other government bodies",
+      "claim": "Reuters reported that data two hackers left exposed online shows they used the AI attack framework ARTEX to hit NASA, the US Department of Energy, the Patent Office and nearly 80 other federal, state and local bodies through a flaw in Microsoft's web server software.",
+      "who": "Reuters, from data found by the security firms SOCRadar, Hudson Rock and Infrawatch",
+      "date": "2026-12-14",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "This tracker has read the claim only through The Next Web's account of the Reuters report; Reuters and the three firms' own posts are on hosts it could not open. By that account the evidence is the hackers' own exposed data, which listed victims and the AI tools used, and the Department of Energy and Kentucky each said they had acted on affected systems without saying anything about AI. Still missing: the firms' evidence read first-hand, an affected agency confirming on the record that AI tools were used, and an account of how much the tool did without the two hackers directing it.",
+      "caveats": [
+        "The Next Web says Reuters reviewed the exposed data, which itemised victims and the AI tools used. The Next Web does not say it saw the data itself.",
+        "Named victims in the report include Oak Ridge National Laboratory, the Nevada National Security Site, federal courts and Kentucky's state government. At NASA the data suggests the attackers obtained credentials and mailbox files, The Next Web reported. That is worded as a suggestion, not a confirmed loss.",
+        "The Department of Energy said it had secured its systems, and Kentucky said it isolated an affected server. NASA said it does not generally comment on vulnerability reports, the FBI declined to comment, and most of the other named victims did not respond to Reuters, according to The Next Web.",
+        "Infrawatch's own tally is 81 government servers compromised in under 13 hours, 31 of them fully. The firms' posts put the possible number of victim organisations above 300. These are the firms' counts, The Next Web reported.",
+        "Infrawatch attributes the campaign to Chinese-speaking attackers. The Next Web says that has no official confirmation.",
+        "The report describes two people using an AI tool, not an autonomous AI. Nothing this tracker opened says how the work was split between the hackers and the tool.",
+        "Huzeyfe Onal, chief executive of SOCRadar, told Reuters that \"AI is enabling attackers to operate up to 100 times faster than before\", as quoted by The Next Web. The report opened gives no measurement behind that figure.",
+        "ARTEX is an open-source framework that runs existing hacking tools through AI agents. The flaw, which Microsoft named NemesIIS, was patched on December 8. Microsoft's own statement that ARTEX was used against it is tracked as microsoft-artex-nemesiis-exploitation.",
+        "Earlier reports that China-linked hackers used the same tool against the CIA and FBI are tracked as artex-china-cia-fbi-breaches. Nothing opened for this entry links the two."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Reuters, December 14: US space, energy, patent agencies hit by new AI hacking wave, data shows (not opened by this tracker)",
+          "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+        },
+        {
+          "label": "SOCRadar: analysis of the NemesIIS campaign (not opened by this tracker)",
+          "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
+        },
+        {
+          "label": "The Next Web, December 14: account of the Reuters report and the responses",
+          "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-14",
+          "status": "unverified",
+          "note": "Reuters reports that data two hackers left exposed online shows AI-assisted intrusions at NASA, the Department of Energy, the Patent Office and nearly 80 other government bodies. The Next Web reports it the same day."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "unverified",
+          "note": "Entry added. Kept at unverified because this tracker has read the claim only through one report (https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis). Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch are on hosts it could not open, so it has seen none of the evidence, and no affected agency is reported as confirming that AI tools were used. If the firms' published evidence can be read and stands up, the entry would move to under review or further. No specific objection by a named expert was found."
+        }
+      ]
+    },
     {
       "id": "anthropic-google-ai-uefi-pxe-flaw",
       "title": "AI models at Google and Anthropic each found an 18-year-old flaw in server boot firmware",
@@ -85,7 +133,8 @@
         "ARTEX is not new and adds no new attack techniques, The Hacker News reported. It runs ordinary penetration-testing tools through AI agents, was published on GitHub in July and removed in October, and copies remain available.",
         "The flaw itself, CVE-2026-142748, was fixed by Microsoft on December 8. The claim here is about who and what exploited it, not about how it was found.",
         "For a second IIS flaw, CVE-2026-105519, Microsoft says only that it is highly likely such frameworks will be used. That is an assessment, not an observation.",
-        "Other claims about ARTEX are tracked as artex-china-cia-fbi-breaches and state-unemployment-ai-attacks. Nothing opened for this entry links the NemesIIS attacks to those incidents."
+        "Other claims about ARTEX are tracked as artex-china-cia-fbi-breaches and state-unemployment-ai-attacks. Nothing opened for this entry links the NemesIIS attacks to those incidents.",
+        "Reuters reported on December 14 that data two hackers left exposed online shows ARTEX used against NemesIIS at US government bodies including NASA, according to The Next Web. That report is tracked as nemesiis-ai-hacks-us-agencies. This tracker has read it only through The Next Web."
       ],
       "pushback": [],
       "sources": [
@@ -112,6 +161,10 @@
         {
           "label": "Dark Reading: NemesIIS exploitation surges as attackers hunt for ASP.NET keys (not opened by this tracker)",
           "url": "https://darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+        },
+        {
+          "label": "The Next Web, December 14: the Reuters report on hackers' exposed data",
+          "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis"
         }
       ],
       "history": [
@@ -124,6 +177,11 @@
           "date": "2026-12-14",
           "status": "review",
           "note": "Entry added. Set to under review because Microsoft published evidence others can compare against (https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/), while the confirmations by Sophos, eSentire and Bitdefender were read only through The Hacker News (https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html); those firms' own reports are on hosts this tracker could not open. Substantiated needs a confirmation this tracker has read itself. No specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "review",
+          "note": "Re-checked. Recorded The Next Web's account (https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis) of a Reuters report of December 14: data that two hackers left exposed, found by the firms SOCRadar, Hudson Rock and Infrawatch and reviewed by Reuters, is said to show ARTEX used against NemesIIS at dozens of US government bodies. That would be outside support for Microsoft's statement, but this tracker could not open Reuters or any of the three firms' posts, and the reports by Sophos, Bitdefender and Huntress are still on blocked hosts. Substantiated needs a confirmation this tracker has read itself, so the status stays at under review. No specific objection by a named expert was found."
         }
       ]
     },
@@ -407,7 +465,8 @@
         { "date": "2026-12-12", "status": "review", "note": "OpenAI adds twelve number theory manuscripts to its public repository, including claimed proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis. Scientific American reports that outside mathematicians have verified some and found bugs in others." },
         { "date": "2026-12-13", "status": "review", "note": "Entry added. Set to under review: the papers are public (https://github.com/openai/math/blob/main/history.md), but the only report of verification (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) names no verifier and no method, and says unnamed mathematicians found bugs in some of the proofs. That is short of a named independent confirmation, and the reported bugs are not a named expert's specific objection. No withdrawal was found." },
         { "date": "2026-12-13", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 12 entry as its latest and records no correction or withdrawal. The README (https://github.com/openai/math) says about 42% of top-line results in the repository are formalised and that some unformalised results could have issues; the abc paper's page does not mention Lean. Scientific American's report is unchanged and still names no verifier. Status kept at under review: no named independent confirmation and no named expert's specific error report was found." },
-        { "date": "2026-12-14", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American's report (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) is still dated December 12, still names no verifier and does not say which proofs have bugs. No named independent confirmation and no published specific objection was found, so the status stays at under review." }
+        { "date": "2026-12-14", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American's report (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) is still dated December 12, still names no verifier and does not say which proofs have bugs. No named independent confirmation and no published specific objection was found, so the status stays at under review." },
+        { "date": "2026-12-15", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American reported on December 14 (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) that Andrew Sutherland of MIT verified Lean proofs of Levent Alpöge's 41 overlapping claims, tracked as alpoge-abc-number-theory-claims. That is a check of Alpöge's proofs, not of OpenAI's manuscripts. No named independent confirmation of OpenAI's proofs and no published specific objection was found, so the status stays at under review." }
       ]
     },
     {
@@ -845,33 +904,41 @@
       "who": "Levent Alpöge, a mathematician at Anthropic",
       "date": "2026-12-07",
       "topic": "Maths",
-      "status": "unverified",
-      "verdict": "Alpöge's word only so far. He has posted Lean files that state the results he claims, but no proofs, Scientific American reported on December 8, so there is nothing others can check. Andrew Sutherland of MIT, who independently compiled Alpöge's Riemann hypothesis proof, says he expects the claims to be verified but that until proofs appear they should all be regarded as unverified. Still missing: the proofs, and a check by named outside mathematicians.",
+      "status": "review",
+      "verdict": "Proofs now exist for others to check. Scientific American reported on December 14 that Andrew Sutherland of MIT received Lean proofs of all 41 claims from Alpöge, says \"I have now verified all 41\", and posted the proofs and his verification details on his own website. This tracker could not open that page, and the report does not say whether each Lean statement matches the problem as number theorists pose it, so the entry moves to under review and no further. Still missing: Sutherland's record read first-hand or a second named check, and a named expert confirming that the formal statements are the famous problems.",
       "caveats": [
-        "What is public is a set of formal statements, not proofs. Scientific American reported that the post links to a folder of Lean files giving the precise version of each problem claimed, and that none of the proofs has been released.",
+        "Until December 14 only formal statements were public. Scientific American reported on December 8 that the post linked to a folder of Lean files giving the precise version of each problem claimed, with no proofs. On December 14 it reported that Sutherland had posted Alpöge's Lean proofs on his personal website.",
         "Mathematicians are still working out exactly what the Lean statements say, with AI help, Scientific American reported. Whether each one matches the conjecture as number theorists understand it has not been established.",
         "Alpöge says he obtained the proofs days after his Riemann hypothesis announcement of November 20, working with an \"anonymous-for-now\" collaborator, according to Scientific American. The model is not named beyond his internal access to Claude.",
         "The abc conjecture already has a claimed proof, by Shinichi Mochizuki in 2012, which has been heavily disputed since. This claim is separate from that one.",
         "Hector Pasten of the Pontifical Catholic University of Chile told Scientific American \"The post says very little\", and guessed that the results rest on a new mathematical object. He offered that as a guess, not a finding.",
         "Alpöge's earlier claims are tracked separately, as riemann-hypothesis-proof, jacobian-conjecture-counterexample and alpoge-six-sphere-complex-structure. Those being confirmed says nothing about whether these are correct.",
-        "This tracker could not open Alpöge's post, the Lean files or the page where mathematicians are parsing the statements. Its account comes from Scientific American.",
-        "OpenAI published its own papers on December 12 claiming several of the same results, including the abc conjecture, tracked as openai-abc-schanuel-extended-rh. Those are OpenAI's proofs by a different method. They do not confirm Alpöge's claims, and Scientific American's report of that day still describes him as having shared no proof."
+        "This tracker could not open Alpöge's post, the Lean files, the page where mathematicians are parsing the statements or Sutherland's verification page. Its account comes from Scientific American.",
+        "OpenAI published its own papers on December 12 claiming several of the same results, including the abc conjecture, tracked as openai-abc-schanuel-extended-rh. Those are OpenAI's proofs by a different method. They do not confirm Alpöge's claims, and Scientific American's report of that day still describes him as having shared no proof.",
+        "A Lean check shows that a formal statement follows from the axioms. It does not show that the statement is the famous problem. Scientific American reported on December 8 that mathematicians were still working out what the statements say. Its December 14 report, as read by this tracker, does not say that work is finished and does not list the results by name.",
+        "Alpöge sent the proofs to Sutherland privately on December 12, hours after OpenAI announced overlapping results, Scientific American reported. Sutherland told the magazine: \"The key point of posting these verifications is that others can independently confirm them.\" No second named check was found.",
+        "Scientific American marks its December 14 report as breaking news that will be updated. As read by this tracker, it quotes no response from Anthropic and does not say what Claude contributed."
       ],
       "pushback": [
-        { "who": "Andrew Sutherland, MIT", "said": "told Scientific American: \"Until we have proofs, these should all be regarded as unverified claims\", and \"I expect they will be verified, but we should hold him to the same standard\".", "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/" }
+        { "who": "Andrew Sutherland, MIT", "said": "told Scientific American: \"Until we have proofs, these should all be regarded as unverified claims\", and \"I expect they will be verified, but we should hold him to the same standard\".", "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/" },
+        { "who": "Lauren Williams, Harvard University", "said": "told Scientific American, of the rivalry between Anthropic and OpenAI over these results: \"This feels like two teenage boys trying to one-up each other\", and \"they don't care what the collateral damage is\". That is criticism of conduct, not of the mathematics.", "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/" }
       ],
       "sources": [
         { "label": "Levent Alpöge on X: the announcement (not opened by this tracker)", "url": "https://x.com/__alpoge__/status/2130080183470411888" },
         { "label": "University of Waterloo page where mathematicians parse the Lean statements (not opened by this tracker)", "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/" },
+        { "label": "Andrew Sutherland, MIT: verification records and Alpöge's Lean proofs (not opened by this tracker)", "url": "https://math.mit.edu/~drew/alpoge-anon-claude/" },
         { "label": "Scientific American, December 8: the claims, what was released and what experts say", "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/" },
         { "label": "Hürriyet Daily News: report on the claims (not opened by this tracker)", "url": "https://www.hurriyetdailynews.com/turkish-mathematician-claims-ai-breakthrough-on-decades-old-problem-230336" },
-        { "label": "Scientific American, December 12: OpenAI publishes overlapping proofs", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" }
+        { "label": "Scientific American, December 12: OpenAI publishes overlapping proofs", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
+        { "label": "Scientific American, December 14: Sutherland verifies the 41 Lean proofs", "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/" }
       ],
       "history": [
         { "date": "2026-12-07", "status": "unverified", "note": "Alpöge announces the results in a post on X, with Lean files that state them and no proofs, according to Scientific American." },
         { "date": "2026-12-08", "status": "unverified", "note": "Scientific American reports the claims. Andrew Sutherland says they should be regarded as unverified until proofs appear." },
         { "date": "2026-12-09", "status": "unverified", "note": "Entry added. Kept at unverified because only statements have been published and no proofs, so there is nothing others can inspect, and no named independent party has confirmed any of the results (https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/). No retraction and no published error was found. Alpöge's post, the Lean files and other coverage could not be opened in this check." },
-        { "date": "2026-12-13", "status": "unverified", "note": "Re-checked. Recorded that OpenAI published papers on December 12 claiming several of the same results (https://github.com/openai/math/blob/main/history.md). Scientific American's report of that day (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) says Alpöge shared only Lean statements and no proof, and that Anthropic did not respond to a request for comment. Nothing of his that others can check was found, and no retraction, so the status stays at unverified." }
+        { "date": "2026-12-13", "status": "unverified", "note": "Re-checked. Recorded that OpenAI published papers on December 12 claiming several of the same results (https://github.com/openai/math/blob/main/history.md). Scientific American's report of that day (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) says Alpöge shared only Lean statements and no proof, and that Anthropic did not respond to a request for comment. Nothing of his that others can check was found, and no retraction, so the status stays at unverified." },
+        { "date": "2026-12-14", "status": "unverified", "note": "Scientific American reports that Andrew Sutherland of MIT has verified Lean proofs of all 41 claims and posted them, with his verification details, on his website." },
+        { "date": "2026-12-15", "status": "review", "note": "Status changed from unverified to under review. Scientific American reported on December 14 (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) that Alpöge sent Sutherland Lean proofs of the 41 claims on December 12, that Sutherland says \"I have now verified all 41\", and that he posted the proofs and his verification details publicly. So evidence others can inspect is now reported to exist, and a named outside mathematician says he has checked it. Not moved to substantiated: this tracker could not open Sutherland's page (math.mit.edu is blocked here) and has read his confirmation only as a quote, no second named check was found, and the report does not say whether each Lean statement matches the conjecture as usually posed. No retraction and no published error was found." }
       ]
     },
     {
