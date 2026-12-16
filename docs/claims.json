@@ -18,6 +18,7 @@
         "Allstate says it does not believe the incident had or will have a material effect on its finances, and that it is working with law enforcement and answering regulators, according to TechCrunch.",
         "TechCrunch's report quotes no named Allstate executive, no outside investigator and no independent expert on the AI claim.",
         "TechCrunch notes attacks on other insurers in the same weeks, including Athene, MetLife and Principal Financial. It does not establish a link between them and Allstate's incident.",
+        "A separate TechCrunch report on December 15 says MetLife told regulators of a cyberattack dated November 18, the day Allstate says its suspicious activity began. That report gives no attack method for MetLife and draws no link to Allstate. The shared date is a coincidence on the record so far, not evidence of one campaign.",
         "This tracker could not open the filing itself or Bloomberg's report. Its account comes from TechCrunch."
       ],
       "pushback": [],
@@ -33,6 +34,10 @@
         {
           "label": "TechCrunch, December 7: the chief executive calls the outage intentional",
           "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+        },
+        {
+          "label": "TechCrunch, December 15: MetLife confirms a breach after a November 18 cyberattack",
+          "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
         },
         {
           "label": "Bloomberg, December 15: Allstate hit by suspected AI-driven cyberattacks last month (not opened by this tracker)",
@@ -54,6 +59,11 @@
           "date": "2026-12-16",
           "status": "unverified",
           "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at unverified because the statement that AI drove the attacks is Allstate's own, worded as a belief while its investigation continues, and the report opened (https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) gives no technical evidence and no outside confirmation. The filing and Bloomberg's report are on hosts this tracker could not open. No specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "unverified",
+          "note": "Re-checked. TechCrunch's report (https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) shows no update, no named Allstate spokesperson and no outside expert. A separate TechCrunch report (https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/) dates MetLife's cyberattack to November 18, the same day Allstate's suspicious activity began, without linking the two or saying AI was used against MetLife. The filing on sec.gov was tried again and still could not be opened. Nothing new that others can check, so the status stays at unverified."
         }
       ]
     },
@@ -65,11 +75,14 @@
       "date": "2026-12-14",
       "topic": "Security",
       "status": "unverified",
-      "verdict": "This tracker has now read two reports of the claim, by The Next Web and The Hacker News, but still none of the evidence: Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch are on hosts it could not open. By those reports the evidence is the hackers' own exposed data, and the firms differ on how much the AI tool did: Infrawatch counts hundreds of agent tasks, while SOCRadar says the intrusions it saw were worked by hand. Still missing: the firms' evidence read first-hand, and an affected agency confirming on the record that AI tools were used.",
+      "verdict": "This tracker has now read three reports of the claim, by The Next Web, The Hacker News and TechCrunch, but still none of the evidence: Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch are on hosts it could not open. By those reports the evidence is the hackers' own exposed data, and the firms differ on how much the AI tool did: Infrawatch counts hundreds of agent tasks, while SOCRadar says the intrusions it saw were worked by hand. Still missing: the firms' evidence read first-hand, and an affected agency confirming on the record that AI tools were used.",
       "caveats": [
         "The Next Web says Reuters reviewed the exposed data, which itemised victims and the AI tools used. The Next Web does not say it saw the data itself.",
         "Named victims in the report include Oak Ridge National Laboratory, the Nevada National Security Site, federal courts and Kentucky's state government. At NASA the data suggests the attackers obtained credentials and mailbox files, The Next Web reported. That is worded as a suggestion, not a confirmed loss.",
         "The Department of Energy said it had secured its systems, and Kentucky said it isolated an affected server. NASA said it does not generally comment on vulnerability reports, the FBI declined to comment, and most of the other named victims did not respond to Reuters, according to The Next Web.",
+        "TechCrunch reported on December 14 that the US Patent Office confirmed a \"very limited\" breach. As reported, that confirms a breach, not that AI tools were used, and the article does not say who gave the confirmation.",
+        "TechCrunch says the researchers found the attacks because the hackers had left their Artex systems exposed to the internet, and that both SOCRadar and Infrawatch said the hackers wrote their notes in Chinese. It says it is unclear who is behind the hacks.",
+        "Anurag Sen, a researcher who scans for exposed systems, told TechCrunch that at least 1,800 servers on federal .gov domains had not been patched. That is a count of exposed servers, not of break-ins.",
         "Infrawatch's own tally is 81 government servers compromised in under 13 hours, 31 of them fully. The firms' posts put the possible number of victim organisations above 300. These are the firms' counts, The Next Web reported.",
         "Infrawatch attributes the campaign to Chinese-speaking attackers. The Next Web says that has no official confirmation.",
         "The reports describe people using an AI tool, not an autonomous AI, and the firms' accounts of the split differ. Infrawatch said \"The agent carried out at least 928 individual tasks across 13 hours, more than one task a minute\", and that off-the-shelf exploit tooling was customised by a large language model inside the framework, as quoted by The Hacker News. SOCRadar said ARTEX agents ran 43 tasks against identifiable organisations while \"the intrusions themselves were worked by hand\", The Hacker News reported.",
@@ -81,16 +94,52 @@
       ],
       "pushback": [],
       "sources": [
-        { "label": "Reuters, December 14: US space, energy, patent agencies hit by new AI hacking wave, data shows (not opened by this tracker)", "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/" },
-        { "label": "SOCRadar: analysis of the NemesIIS campaign (not opened by this tracker)", "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/" },
-        { "label": "Infrawatch: ARTEX used against US government servers (not opened by this tracker)", "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis" },
-        { "label": "The Next Web, December 14: account of the Reuters report and the responses", "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis" },
-        { "label": "The Hacker News, December 15: account of the SOCRadar, Hudson Rock and Infrawatch reports", "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html" }
+        {
+          "label": "Reuters, December 14: US space, energy, patent agencies hit by new AI hacking wave, data shows (not opened by this tracker)",
+          "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+        },
+        {
+          "label": "SOCRadar: analysis of the NemesIIS campaign (not opened by this tracker)",
+          "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
+        },
+        {
+          "label": "Infrawatch: ARTEX used against US government servers (not opened by this tracker)",
+          "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+        },
+        {
+          "label": "The Next Web, December 14: account of the Reuters report and the responses",
+          "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis"
+        },
+        {
+          "label": "TechCrunch, December 14: the security firms' findings, the Patent Office's confirmation and the unpatched-server count",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+        },
+        {
+          "label": "The Hacker News, December 15: account of the SOCRadar, Hudson Rock and Infrawatch reports",
+          "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        }
       ],
       "history": [
-        { "date": "2026-12-14", "status": "unverified", "note": "Reuters reports that data two hackers left exposed online shows AI-assisted intrusions at NASA, the Department of Energy, the Patent Office and nearly 80 other government bodies. The Next Web reports it the same day." },
-        { "date": "2026-12-15", "status": "unverified", "note": "Entry added. Kept at unverified because this tracker has read the claim only through one report (https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis). Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch are on hosts it could not open, so it has seen none of the evidence, and no affected agency is reported as confirming that AI tools were used. If the firms' published evidence can be read and stands up, the entry would move to under review or further. No specific objection by a named expert was found." },
-        { "date": "2026-12-15", "status": "unverified", "note": "Re-checked. The Hacker News (https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) gives a second account of the three firms' reports. It quotes Infrawatch saying an ARTEX agent ran at least 928 tasks in 13 hours against US government servers, and SOCRadar saying that the intrusions it examined \"were worked by hand\" and that one server held nothing that would identify the tool. So the firms have published reports, and they do not agree on how much the AI did. Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch were tried again and are still on hosts this tracker could not open. Because it has read none of the evidence itself, and no agency is reported as confirming AI use, the status stays at unverified, the more cautious choice. No specific objection by a named expert was found." }
+        {
+          "date": "2026-12-14",
+          "status": "unverified",
+          "note": "Reuters reports that data two hackers left exposed online shows AI-assisted intrusions at NASA, the Department of Energy, the Patent Office and nearly 80 other government bodies. The Next Web reports it the same day."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "unverified",
+          "note": "Entry added. Kept at unverified because this tracker has read the claim only through one report (https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis). Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch are on hosts it could not open, so it has seen none of the evidence, and no affected agency is reported as confirming that AI tools were used. If the firms' published evidence can be read and stands up, the entry would move to under review or further. No specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "unverified",
+          "note": "Re-checked. The Hacker News (https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) gives a second account of the three firms' reports. It quotes Infrawatch saying an ARTEX agent ran at least 928 tasks in 13 hours against US government servers, and SOCRadar saying that the intrusions it examined \"were worked by hand\" and that one server held nothing that would identify the tool. So the firms have published reports, and they do not agree on how much the AI did. Reuters and the posts by SOCRadar, Hudson Rock and Infrawatch were tried again and are still on hosts this tracker could not open. Because it has read none of the evidence itself, and no agency is reported as confirming AI use, the status stays at unverified, the more cautious choice. No specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "unverified",
+          "note": "Re-checked. TechCrunch's December 14 report (https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) is a third account. It says SOCRadar and Infrawatch detected hacks on at least 80 government systems using Artex, and that the US Patent Office confirmed a \"very limited\" breach. The Patent Office's statement, as reported, does not say AI was used. Reuters and the posts by SOCRadar and Infrawatch were tried again and are still on hosts this tracker could not open. Because it has read none of the evidence itself, and no agency is reported confirming AI use, the status stays at unverified. No specific objection by a named expert was found."
+        }
       ]
     },
     {
@@ -578,6 +627,7 @@
         "The launch post does not name the schemes, The Next Web reported, and The Next Web says it has not independently verified the results.",
         "MiniMax's research repository on GitHub lists cryptanalysis results released on November 20, each with a paper and code: attacks on COLM, TII McEliece challenges, reduced-round ARADI, SBC-VOLE, HAWK, Blender, LOCKER and ROLLO, and Waterfall. The README says they were primarily discovered by an internal model. It does not name M4, it predates the M4 launch, and it reports no outside verification.",
         "Some of the listed results are partial by the repository's own description: the ARADI attacks cover up to 12 rounds, and the ROLLO result is against a 2019 parameter set. This tracker read the README only, not the papers or code.",
+        "MiniMax posted a technical paper on M4 to arXiv on December 7. Its abstract page describes the model's size, design and training and does not mention cryptanalysis. This tracker read the abstract page only, not the full paper.",
         "Atum Li, MiniMax's head of AI safety, said the algorithms are not the advanced ones that secure the internet today, according to The Next Web's account of a South China Morning Post report. The same report says their developers had earlier submitted them to the US National Institute of Standards and Technology as candidate standards.",
         "MiniMax said on December 11 that only vetted research institutes, companies and developers will test the strongest version of the model, which keeps the cryptography abilities removed from the public M4, The Next Web reported, citing Bloomberg. The Next Web notes those testers would be the first outsiders able to check the results.",
         "The same launch post says M4 found many unknown, high-severity flaws in open-source code and chained flaws to escape its test sandbox and attack MiniMax's own systems, as relayed by The Next Web. Those are also the company's own statements, with no outside check reported.",
@@ -594,6 +644,10 @@
         {
           "label": "MiniMax research repository on GitHub: cryptanalysis papers and code released November 20 (README read)",
           "url": "https://github.com/MiniMax-AI/Research"
+        },
+        {
+          "label": "MiniMax on arXiv, December 7: \"MiniMax-M4: Scaling Model Intelligence Under Compute Constraints\" (abstract page read)",
+          "url": "https://arxiv.org/abs/2612.11484"
         },
         {
           "label": "The Next Web, December 11: the restricted model, the launch post's claims and Li's remarks",
@@ -632,6 +686,11 @@
           "date": "2026-12-12",
           "status": "unverified",
           "note": "Re-check. MiniMax's research repository (https://github.com/MiniMax-AI/Research) lists eight cryptanalysis papers with code, released November 20 and credited to an internal model. Status kept at unverified: the README does not name M4, the release predates the M4 launch, and no opened source links these papers to the M4 statement or reports a named outside check. If MiniMax or a reputable report ties them to M4, the entry would move to under review."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "unverified",
+          "note": "Re-checked. The arXiv abstract page for MiniMax's M4 paper (https://arxiv.org/abs/2612.11484), submitted December 7, does not mention cryptanalysis. The research repository's README (https://github.com/MiniMax-AI/Research) still credits the cryptanalysis papers to \"our internal model\" and reports no outside verification. MiniMax's own blog is on a host this tracker could not open. No opened source ties named attacks to M4 or reports a named outside check, so the status stays at unverified."
         }
       ]
     },
@@ -782,27 +841,60 @@
         "Haywood Talcove, chief executive of LexisNexis Risk Solutions Government, told the Associated Press that agencies should block AI agents for now, The Next Web reported. That is advice, not a finding about who or what carried out these attacks.",
         "The Next Web says it has not independently verified the reports.",
         "This tracker could not open the Associated Press, Washington Post or CBS News reports. Its account comes from The Next Web and BleepingComputer.",
-        "An analysis by Ahmed M. Hamza of the University of Colorado Boulder, republished by Fortune on December 12, repeats the 17-state figure from the Associated Press and adds no evidence about these attacks. He writes: \"It's difficult to know with certainty whether AI agents or tools were used in any given attack.\""
+        "An analysis by Ahmed M. Hamza of the University of Colorado Boulder, republished by Fortune on December 12, repeats the 17-state figure from the Associated Press and adds no evidence about these attacks. He writes: \"It's difficult to know with certainty whether AI agents or tools were used in any given attack.\"",
+        "TechCrunch reported on December 14 that the attacks forced at least seven states to take portals offline, that Maryland declared a state of emergency, that New Jersey confirmed a data breach affecting some residents, and that the Social Security Administration said it was cutting some computer connections. The article does not say these attacks used AI. It was corrected to remove Pennsylvania from the states confirming breaches."
       ],
       "pushback": [],
       "sources": [
-        { "label": "Associated Press, December 9: the unnamed official's account (not opened by this tracker)", "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e" },
-        { "label": "The Washington Post, December 9: at least 17 states hit and a federal criminal investigation (not opened by this tracker)", "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/" },
-        { "label": "BleepingComputer, December 10: Texas and Maryland confirm cyber incidents", "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/" },
-        { "label": "The Next Web, December 10: summary of the reports and the state statements", "url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline" },
-        { "label": "CBS News: outages at state unemployment websites (not opened by this tracker)", "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/" },
+        {
+          "label": "Associated Press, December 9: the unnamed official's account (not opened by this tracker)",
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+        },
+        {
+          "label": "The Washington Post, December 9: at least 17 states hit and a federal criminal investigation (not opened by this tracker)",
+          "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+        },
+        {
+          "label": "BleepingComputer, December 10: Texas and Maryland confirm cyber incidents",
+          "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+        },
+        {
+          "label": "The Next Web, December 10: summary of the reports and the state statements",
+          "url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline"
+        },
+        {
+          "label": "CBS News: outages at state unemployment websites (not opened by this tracker)",
+          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+        },
         {
           "label": "Fortune, December 12: analysis by Ahmed M. Hamza, republished from The Conversation",
           "url": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/"
+        },
+        {
+          "label": "TechCrunch, December 14: later developments in the affected states",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
         }
       ],
       "history": [
-        { "date": "2026-12-09", "status": "unverified", "note": "An unnamed state official tells the Associated Press the attacks used AI, and The Washington Post reports that at least 17 states were hit, according to The Next Web and BleepingComputer." },
-        { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the claim that AI was used rests on one anonymous official, and the reports opened (https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline, https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/) give no technical evidence and no on-record attribution. Texas and Maryland confirm cyber incidents but, as reported, do not mention AI. No named expert's specific objection was found." },
+        {
+          "date": "2026-12-09",
+          "status": "unverified",
+          "note": "An unnamed state official tells the Associated Press the attacks used AI, and The Washington Post reports that at least 17 states were hit, according to The Next Web and BleepingComputer."
+        },
+        {
+          "date": "2026-12-10",
+          "status": "unverified",
+          "note": "Entry added. Kept at unverified because the claim that AI was used rests on one anonymous official, and the reports opened (https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline, https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/) give no technical evidence and no on-record attribution. Texas and Maryland confirm cyber incidents but, as reported, do not mention AI. No named expert's specific objection was found."
+        },
         {
           "date": "2026-12-12",
           "status": "unverified",
           "note": "Re-checked. Recorded an analysis republished by Fortune on December 12 (https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/). It quotes no official, names no state and gives no technical evidence on the unemployment attacks, and its author says it is hard to know for certain whether AI was used in any given attack. No on-record attribution was found, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "unverified",
+          "note": "Re-checked. TechCrunch's December 14 report (https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) adds that Maryland declared a state of emergency, New Jersey confirmed a data breach and the Social Security Administration said it was cutting some computer connections. It describes the unemployment attacks as cyberattacks and does not say AI was used. The Associated Press report it cites could not be opened. No on-record attribution of AI use was found, so the status stays at unverified."
         }
       ]
     },
