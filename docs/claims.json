@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "claims": [
+    {
+      "id": "allstate-ai-driven-cyberattacks",
+      "title": "AI-driven cyberattacks caused Allstate's weeks-long outage",
+      "claim": "The US insurer Allstate told securities regulators that suspicious activity in its systems from November 18, which led it to take applications offline, was what it now believes to be AI-driven cyberattacks.",
+      "who": "Allstate",
+      "date": "2026-12-15",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "Allstate's word only, and worded as a belief. Its filing with the US Securities and Exchange Commission, as quoted by TechCrunch, says its systems were hit by what it \"now believes to be AI-driven cyberattacks\", but the report gives no forensic findings, no attacker and no account of how AI was used. Still missing: technical details others can check, and a named independent party confirming that AI tools were used.",
+      "caveats": [
+        "The filing says Allstate \"identified periods of suspicious activity in its technology environment\" from November 18, and that it took applications offline and suspended access to other systems, TechCrunch reported.",
+        "The filing is the company's first public acknowledgement of a cyberattack, according to TechCrunch. The outage had been public since November 23.",
+        "On December 7 TechCrunch reported that Tom Wilson, the chief executive, said of the shutdown: \"It was necessary to do it really quickly, and we did it intentionally.\" He did not say what triggered it and did not confirm a cyberattack then.",
+        "Allstate says it is still investigating the \"full scope, nature, and impact of the incident\", TechCrunch reported. A belief stated in the middle of an investigation can change.",
+        "Allstate says it does not believe the incident had or will have a material effect on its finances, and that it is working with law enforcement and answering regulators, according to TechCrunch.",
+        "TechCrunch's report quotes no named Allstate executive, no outside investigator and no independent expert on the AI claim.",
+        "TechCrunch notes attacks on other insurers in the same weeks, including Athene, MetLife and Principal Financial. It does not establish a link between them and Allstate's incident.",
+        "This tracker could not open the filing itself or Bloomberg's report. Its account comes from TechCrunch."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Allstate: Form 8-K filed with the SEC, December 15 (not opened by this tracker)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
+        },
+        {
+          "label": "TechCrunch, December 15: the filing and what it says",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+        },
+        {
+          "label": "TechCrunch, December 7: the chief executive calls the outage intentional",
+          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+        },
+        {
+          "label": "Bloomberg, December 15: Allstate hit by suspected AI-driven cyberattacks last month (not opened by this tracker)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "status": "unverified",
+          "note": "TechCrunch reports that Allstate's chief executive called the outage, public since November 23, an intentional shutdown. He does not confirm a cyberattack."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "unverified",
+          "note": "Allstate files a disclosure with the SEC saying it now believes the suspicious activity it saw from November 18 was AI-driven cyberattacks. TechCrunch and Bloomberg report it."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "unverified",
+          "note": "Entry added, with the earlier dates above reconstructed from the sources. Kept at unverified because the statement that AI drove the attacks is Allstate's own, worded as a belief while its investigation continues, and the report opened (https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) gives no technical evidence and no outside confirmation. The filing and Bloomberg's report are on hosts this tracker could not open. No specific objection by a named expert was found."
+        }
+      ]
+    },
     {
       "id": "nemesiis-ai-hacks-us-agencies",
       "title": "AI-assisted hackers broke into NASA, the US Energy Department and dozens of other government bodies",
@@ -425,7 +481,8 @@
         "The papers build on a framework OpenAI calls \"arithmetic tensor geometry\", which grows out of its November 24 tensor papers. Those are tracked as openai-matrix-exponent-nine-fourths and vp-vnp-separation and are themselves still under review.",
         "The abc conjecture also has an older claimed proof, by Shinichi Mochizuki in 2012, which has been heavily disputed. This claim is separate from that one.",
         "OpenAI and Anthropic did not respond to Scientific American's request for comment. Its report is marked as breaking news that will be updated.",
-        "This tracker opened the release notes and the repository pages for three of the papers, not the PDFs. It could not open a second news report, hosted by Yahoo Tech."
+        "This tracker opened the release notes and the repository pages for three of the papers, not the PDFs. It could not open a second news report, hosted by Yahoo Tech.",
+        "A preprint by Baiying Liu, submitted to arXiv on December 14, claims an alternative proof of the extended Riemann hypothesis for Dedekind zeta functions. Its listing says it is inspired by OpenAI's proof and uses OpenAI's adelic comparison, and that a Lean formalisation is in progress. It builds on OpenAI's method and is itself unreviewed. It is not a check of OpenAI's paper."
       ],
       "pushback": [
         { "who": "Nestor Guillen, New York University", "said": "told Scientific American the companies are behaving like \"people running away with stolen electronics in the middle of a riot\", and that \"the PR value of these things is not going to be there in six months\".", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
@@ -439,7 +496,8 @@
         { "label": "OpenAI: Schanuel's conjecture (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026" },
         { "label": "OpenAI: The extended Riemann hypothesis for Dedekind zeta functions (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026" },
         { "label": "Scientific American, December 12: the release, what has been verified and what experts say", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
-        { "label": "Yahoo Tech: report on the release (not opened by this tracker)", "url": "https://tech.yahoo.com/ai/articles/openai-just-released-bunch-math-201703441.html" }
+        { "label": "Yahoo Tech: report on the release (not opened by this tracker)", "url": "https://tech.yahoo.com/ai/articles/openai-just-released-bunch-math-201703441.html" },
+        { "label": "Baiying Liu, arXiv, December 14: an alternative proof of the extended Riemann hypothesis, inspired by OpenAI's", "url": "https://arxiv.org/abs/2612.21460" }
       ],
       "history": [
         { "date": "2026-12-12", "status": "review", "note": "OpenAI adds twelve number theory manuscripts to its public repository, including claimed proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis. Scientific American reports that outside mathematicians have verified some and found bugs in others." },
@@ -447,7 +505,8 @@
         { "date": "2026-12-13", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 12 entry as its latest and records no correction or withdrawal. The README (https://github.com/openai/math) says about 42% of top-line results in the repository are formalised and that some unformalised results could have issues; the abc paper's page does not mention Lean. Scientific American's report is unchanged and still names no verifier. Status kept at under review: no named independent confirmation and no named expert's specific error report was found." },
         { "date": "2026-12-14", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American's report (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) is still dated December 12, still names no verifier and does not say which proofs have bugs. No named independent confirmation and no published specific objection was found, so the status stays at under review." },
         { "date": "2026-12-15", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American reported on December 14 (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) that Andrew Sutherland of MIT verified Lean proofs of Levent Alpöge's 41 overlapping claims, tracked as alpoge-abc-number-theory-claims. That is a check of Alpöge's proofs, not of OpenAI's manuscripts. No named independent confirmation of OpenAI's proofs and no published specific objection was found, so the status stays at under review." },
-        { "date": "2026-12-15", "status": "review", "note": "Re-checked later the same day. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) now has a December 14 entry adding four further manuscripts, which it says prove Beal's conjecture; it records no correction or withdrawal of the December 12 papers. Search results point to reports that a named outside mathematician has run checks on a Lean proof of the abc result, but every page carrying that account is on a host this tracker could not open, so nothing from them is recorded here. Status stays at under review." }
+        { "date": "2026-12-15", "status": "review", "note": "Re-checked later the same day. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) now has a December 14 entry adding four further manuscripts, which it says prove Beal's conjecture; it records no correction or withdrawal of the December 12 papers. Search results point to reports that a named outside mathematician has run checks on a Lean proof of the abc result, but every page carrying that account is on a host this tracker could not open, so nothing from them is recorded here. Status stays at under review." },
+        { "date": "2026-12-16", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry and records no correction or withdrawal of the December 12 papers. Recorded a preprint by Baiying Liu (https://arxiv.org/abs/2612.21460), submitted December 14, which claims an alternative proof of the extended Riemann hypothesis and says it is inspired by OpenAI's proof and uses part of its method. That is a new unreviewed claim built on OpenAI's work, not a named independent confirmation of it, so the status stays at under review. Scientific American's two reports are unchanged and still name no verifier of OpenAI's proofs. Pages said to carry a named mathematician's Lean checks are on hosts this tracker could not open." }
       ]
     },
     {
@@ -919,7 +978,8 @@
         { "date": "2026-12-09", "status": "unverified", "note": "Entry added. Kept at unverified because only statements have been published and no proofs, so there is nothing others can inspect, and no named independent party has confirmed any of the results (https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/). No retraction and no published error was found. Alpöge's post, the Lean files and other coverage could not be opened in this check." },
         { "date": "2026-12-13", "status": "unverified", "note": "Re-checked. Recorded that OpenAI published papers on December 12 claiming several of the same results (https://github.com/openai/math/blob/main/history.md). Scientific American's report of that day (https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) says Alpöge shared only Lean statements and no proof, and that Anthropic did not respond to a request for comment. Nothing of his that others can check was found, and no retraction, so the status stays at unverified." },
         { "date": "2026-12-14", "status": "unverified", "note": "Scientific American reports that Andrew Sutherland of MIT has verified Lean proofs of all 41 claims and posted them, with his verification details, on his website." },
-        { "date": "2026-12-15", "status": "review", "note": "Status changed from unverified to under review. Scientific American reported on December 14 (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) that Alpöge sent Sutherland Lean proofs of the 41 claims on December 12, that Sutherland says \"I have now verified all 41\", and that he posted the proofs and his verification details publicly. So evidence others can inspect is now reported to exist, and a named outside mathematician says he has checked it. Not moved to substantiated: this tracker could not open Sutherland's page (math.mit.edu is blocked here) and has read his confirmation only as a quote, no second named check was found, and the report does not say whether each Lean statement matches the conjecture as usually posed. No retraction and no published error was found." }
+        { "date": "2026-12-15", "status": "review", "note": "Status changed from unverified to under review. Scientific American reported on December 14 (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) that Alpöge sent Sutherland Lean proofs of the 41 claims on December 12, that Sutherland says \"I have now verified all 41\", and that he posted the proofs and his verification details publicly. So evidence others can inspect is now reported to exist, and a named outside mathematician says he has checked it. Not moved to substantiated: this tracker could not open Sutherland's page (math.mit.edu is blocked here) and has read his confirmation only as a quote, no second named check was found, and the report does not say whether each Lean statement matches the conjecture as usually posed. No retraction and no published error was found." },
+        { "date": "2026-12-16", "status": "review", "note": "Re-checked. Scientific American's December 14 report (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) is unchanged: it names no second verifier and does not say whether the Lean statements match the conjectures as usually posed. Sutherland's page is still on a host this tracker could not open. No retraction and no published error was found, so the status stays at under review." }
       ]
     },
     {
@@ -1272,7 +1332,8 @@
         "Paul Wedrich of the University of Hamburg told Nature \"We've just started to look at the details\", as quoted by The Next Web. Ciprian Manolescu of Stanford told Nature he saw new ideas in the proof and that it builds partly on his own work, by the same account. Neither says the proof is correct.",
         "OpenAI describes the manuscripts as raw research data and not polished papers, and says some results that are not formalised could have issues, The Next Web reported.",
         "Nature and The Decoder reported the claim. This tracker could not open either report and has read Nature's account only through The Next Web.",
-        "The manuscripts sit in the same repository as OpenAI's larger release, tracked as openai-722-manuscripts."
+        "The manuscripts sit in the same repository as OpenAI's larger release, tracked as openai-722-manuscripts.",
+        "A preprint by Rustam Sadykov, submitted to arXiv on December 12, derives further results on homotopy 4-spheres while assuming a calculation in OpenAI's paper. Its abstract states that assumption openly. It uses the result and does not check it."
       ],
       "pushback": [],
       "sources": [
@@ -1282,13 +1343,15 @@
         { "label": "Nature: OpenAI claims another maths breakthrough (not opened by this tracker)", "url": "https://www.nature.com/articles/d41586-026-03994-0" },
         { "label": "The Decoder: the claimed proof (not opened by this tracker)", "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/" },
         { "label": "The Next Web: outside machine checks, the benchmark change and Nature's quotes", "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof" },
-        { "label": "Scientific American, September: background on the open problem", "url": "https://www.scientificamerican.com/article/strange-things-happen-in-four-dimensions/" }
+        { "label": "Scientific American, September: background on the open problem", "url": "https://www.scientificamerican.com/article/strange-things-happen-in-four-dimensions/" },
+        { "label": "Rustam Sadykov, arXiv, December 12: results that assume a calculation in OpenAI's exotic 4-sphere paper", "url": "https://arxiv.org/abs/2612.20233" }
       ],
       "history": [
         { "date": "2026-12-04", "status": "review", "note": "OpenAI adds six manuscripts on exotic four-spheres to its public repository, with a Lean proof that the smooth four-dimensional Poincaré conjecture is false." },
         { "date": "2026-12-07", "status": "review", "note": "Entry added. Kept at under review because the papers and Lean code are public but no named independent confirmation was found. No published objection or error was found either. The Nature and Decoder reports could not be opened in this check." },
         { "date": "2026-12-09", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows the December 4 entry as its latest and records no withdrawal or correction of these manuscripts. No named independent confirmation and no published objection were found." },
-        { "date": "2026-12-09", "status": "review", "note": "Re-checked. Recorded The Next Web's report of December 7 (https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof): an outside tracker built the Lean theorem from source with no unfinished steps, and Google DeepMind's Formal Conjectures benchmark marked the problem solved without building the library. Both are machine or statement checks with no named person vouching for the result, and the Lean proof covers only the existence of one exotic sphere, not the papers' other claims. Wedrich told Nature mathematicians had just started on the details. That falls short of a named independent confirmation, so the status stays at under review. No published objection was found." }
+        { "date": "2026-12-09", "status": "review", "note": "Re-checked. Recorded The Next Web's report of December 7 (https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof): an outside tracker built the Lean theorem from source with no unfinished steps, and Google DeepMind's Formal Conjectures benchmark marked the problem solved without building the library. Both are machine or statement checks with no named person vouching for the result, and the Lean proof covers only the existence of one exotic sphere, not the papers' other claims. Wedrich told Nature mathematicians had just started on the details. That falls short of a named independent confirmation, so the status stays at under review. No published objection was found." },
+        { "date": "2026-12-16", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) records no correction or withdrawal of the December 4 papers. Recorded a preprint by Rustam Sadykov (https://arxiv.org/abs/2612.20233), which builds on the result while stating that it assumes OpenAI's skein-theoretic calculation. That is conditional use, not confirmation. An arXiv search found no December preprint that verifies the proof or reports an error in it, so the status stays at under review." }
       ]
     },
     {
