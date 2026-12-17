@@ -2152,13 +2152,16 @@
         "OpenAI put the three withdrawals down to a sign error that invalidated one argument and the construction two other papers depended on, Retraction Watch reported. It also revised 14 other manuscripts with proof repairs.",
         "A spokesperson said OpenAI found the errors in its own audit, according to Retraction Watch.",
         "TechCrunch reported on October 8 that 42% of the proofs had been formalised.",
-        "The repository's README now counts 736 manuscripts in 376 families, more than the 722 first announced."
+        "The repository's README now counts 736 manuscripts in 376 families, more than the 722 first announced.",
+        "One of the manuscripts claims that Catalan's constant is irrational, a long-open question. Scientific American reported on December 15 that mathematicians are still evaluating whether that proof is correct. It names nobody who has finished checking it."
       ],
       "pushback": [
         { "who": "Tristan Buckmaster, New York University", "said": "he doubts OpenAI did its due diligence on the results.", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" },
         { "who": "Association for Human Mathematics", "said": "it rejects the claim that the release advances the subject.", "url": "https://www.ahmath.org/statements" },
         { "who": "Alex Townsend, Cornell University", "said": "OpenAI should have announced the Lean-verified manuscripts first, and he suspects more errors will be found.", "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/" },
-        { "who": "Melanie Wood, Harvard University", "said": "model-generated solutions come with no human understanding at the point of release.", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" }
+        { "who": "Melanie Wood, Harvard University", "said": "model-generated solutions come with no human understanding at the point of release.", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" },
+        { "who": "Francis Brown, University of Oxford", "said": "told Scientific American that OpenAI's proof that Catalan's constant is irrational \"tries to pass off the entire proof mechanism as its own, which it is clearly not\". He also called the result \"a huge vindication\" of a technique he and others developed.", "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/" },
+        { "who": "Payman Eskandari, University of Winnipeg", "said": "told Scientific American the Catalan's constant proof could be called \"borderline unreadable\", and that a journal editor would have rejected a human-written version \"immediately\".", "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/" }
       ],
       "sources": [
         { "label": "OpenAI: Sharing AI progress in mathematics", "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/" },
@@ -2167,7 +2170,8 @@
         { "label": "Fortune: reactions and the withdrawals", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" },
         { "label": "Retraction Watch: the three withdrawals and the sign error", "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/" },
         { "label": "TechCrunch: how much was formalised, and mathematicians' criticism", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" },
-        { "label": "OpenAI: repository history of additions, fixes and withdrawals", "url": "https://github.com/openai/math/blob/main/history.md" }
+        { "label": "OpenAI: repository history of additions, fixes and withdrawals", "url": "https://github.com/openai/math/blob/main/history.md" },
+        { "label": "Scientific American, December 15: the Catalan's constant proof and what two mathematicians say about it", "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/" }
       ],
       "history": [
         { "date": "2026-10-06", "status": "review", "note": "OpenAI publishes the manuscripts." },
@@ -2177,7 +2181,8 @@
         { "date": "2026-12-06", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) records six new manuscripts on exotic four-spheres added on December 4, with a Lean proof. No independent check of them was found, and they are not yet tracked as a separate entry. The history lists no withdrawals after October 7. The local smoothing and Kakeya claim of October 26 is now tracked as a separate entry." },
         { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) lists no withdrawals or corrections among its entries dated after November 20. The exotic four-spheres manuscripts of December 4 are now tracked as openai-exotic-four-spheres." },
         { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) shows no new entries after December 4 and no new withdrawals. The Landau–Siegel result from the October release is now tracked as openai-landau-siegel-zeros." },
-        { "date": "2026-12-11", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) still shows December 4 as its latest entry, with no new withdrawals or corrections. No independent confirmation was found." }
+        { "date": "2026-12-11", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) still shows December 4 as its latest entry, with no new withdrawals or corrections. No independent confirmation was found." },
+        { "date": "2026-12-17", "status": "review", "note": "Re-checked. Recorded Scientific American's report of December 15 (https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) on one manuscript from the release, a claimed proof that Catalan's constant is irrational. It says mathematicians are still evaluating whether the proof is correct. Francis Brown of the University of Oxford says the proof presents a method developed by others as its own, and Payman Eskandari of the University of Winnipeg calls it borderline unreadable. Neither reports an error and neither confirms the proof. The repository's history file (https://github.com/openai/math/blob/main/history.md) records no new withdrawal. The status stays at under review." }
       ]
     },
     {
