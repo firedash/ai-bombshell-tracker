@@ -2,6 +2,117 @@
   "updated": "2026-12-17",
   "claims": [
     {
+      "id": "gambit-doj-alert-system-artex-breach",
+      "title": "Hackers using an AI attack tool broke into the US Justice Department's emergency alert system",
+      "claim": "The security firm Gambit Security says attackers running ARTEX, a tool that uses several AI models to carry out cyberattacks, broke into the US Justice Department's emergency alert system and copied files from it on December 10.",
+      "who": "Gambit Security, as reported by Forbes and Politico",
+      "date": "2026-12-16",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The Justice Department confirms an incident on an old system, but not that AI tools were used and not that files were taken. The AI link rests on Gambit Security's reading of logs the attackers left on a server running ARTEX, in a report that The Hacker News does not link and this tracker could not find or open. Still missing: Gambit's evidence published for others to check, and a named independent party or the department confirming that AI tools were used.",
+      "caveats": [
+        "This tracker read the claim only through The Hacker News. The reports by Forbes, Politico, Reuters and CNBC are on hosts it could not open.",
+        "Eyal Sela, Gambit's research lead, found the intrusion after the hackers left logs on a server running ARTEX, The Hacker News reported. It describes Gambit's report as reviewed by Politico and gives no link to it.",
+        "By Politico's account of the report, the attackers used AI to study the system's weaknesses and to identify other possible targets, The Hacker News reported. That describes AI helping people, not an autonomous attack.",
+        "The department's spokesperson said: \"The incident that occurred impacted a legacy system that was being decommissioned.\" The department said the system is offline and the matter is under investigation, according to The Hacker News.",
+        "The department has not said whether any files are confirmed taken or how many people are affected, The Hacker News reported.",
+        "What was copied is Gambit's belief, not a finding. Its report says: \"We believe the data includes phone numbers as well as textual communication.\" A source told Forbes the logs indicated stolen data on federal law enforcement personnel, according to The Hacker News. That source is not named.",
+        "The exact flaw used has not been publicly identified, and no public account names the attacker, The Hacker News reported. The intrusion came during the wave of attacks on NemesIIS, a flaw in Microsoft's web server software.",
+        "SOCRadar, another firm studying the same wave, described an actor that put the same alert system on a target list but did not attack it, and said it has seen no successful breach of any departmental system, The Hacker News reported. That is a different firm's view of different data, not a rebuttal of Gambit's logs.",
+        "Infrawatch's records of web shells on 81 US government servers do not name the Justice Department, according to The Hacker News.",
+        "Microsoft's statement in the article is general. Its spokesperson Ben Hope said \"The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity\". The Hacker News does not report Microsoft confirming this intrusion.",
+        "The wider claims are tracked as nemesiis-ai-hacks-us-agencies and microsoft-artex-nemesiis-exploitation."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "The Hacker News, December 17: account of the Gambit report, the department's statement and the other outlets' reporting",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+        },
+        {
+          "label": "Forbes, December 16: Justice Department hit in massive AI-powered cyberattack wave (not opened by this tracker)",
+          "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+        },
+        {
+          "label": "Politico, December 16: report on the Gambit findings (not opened by this tracker)",
+          "url": "https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051"
+        },
+        {
+          "label": "Reuters, December 16: US Justice Department targeted in AI-powered cyberattacks, Forbes reports (not opened by this tracker)",
+          "url": "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/"
+        },
+        {
+          "label": "CNBC, December 16: Justice Department breached as part of AI-powered hacking wave (not opened by this tracker)",
+          "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "status": "unverified",
+          "note": "Attackers copy files from the alert system, including from its databases, by Gambit Security's account as reported by The Hacker News."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "unverified",
+          "note": "Forbes, Politico and Reuters report the intrusion and Gambit's finding that the attackers ran ARTEX. The Justice Department says the incident hit a legacy system that was being decommissioned."
+        },
+        {
+          "date": "2026-12-17",
+          "status": "unverified",
+          "note": "Entry added, with the earlier dates above reconstructed from the source. Kept at unverified because the statement that an AI tool was used is Gambit Security's own, its report is not public as far as this tracker could find, and the one account opened (https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) reports the department confirming an incident but not AI use or data theft. Forbes, Politico, Reuters and CNBC are on hosts this tracker could not open. No specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
+      "id": "google-titanium-100-zero-days",
+      "title": "Google's Titanium cyber model found more than 100 zero-day flaws in 48 hours",
+      "claim": "Google says five outside researchers and research groups, given 48 hours with its new Gemini Titanium model, found and reported more than 100 previously unknown flaws in critical systems, and that the model beats OpenAI's and Anthropic's models on hacking benchmarks.",
+      "who": "Google",
+      "date": "2026-12-16",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "Google's word only. The two reports opened name none of the researchers, list no flaw and cite no technical report, and the model is limited to vetted partners, so outsiders cannot test it. Still missing: the flaws themselves once disclosed, the benchmark results in a form others can check, and a named party outside Google confirming either.",
+      "caveats": [
+        "This tracker could not open Google's announcement. Its account comes from TechCrunch and The Next Web.",
+        "The zero-day figure is Google's. TechCrunch's report names no specific vulnerability and none of the five researchers or groups. The Next Web says \"The findings are going through responsible disclosure\", so details may follow.",
+        "Flaws that have been reported are not the same as flaws confirmed by the affected vendors. Neither report says how many have been confirmed or fixed.",
+        "Google says Titanium outperforms OpenAI's GPT Astra and Anthropic's Claude Fable on WebExploitBench, SRE Bench and SEC-bench Pro, TechCrunch reported, without giving scores.",
+        "The one score in the reports opened is 92.2% on SEC-bench Pro, against 90.5% for Google's own Gemini 4 Neon, according to The Next Web. That is Google's figure, and the gap is under two points.",
+        "Chrome's security team used Titanium to find 140 new bugs in Chromium, according to Google, The Next Web reported. Chrome is a Google product, so this is not an outside check.",
+        "Wiz says Titanium went from a clue in a JavaScript file to unauthenticated cloud access in 15 minutes, The Next Web reported. The same report describes Wiz as a firm Google bought, so this is not an independent confirmation either.",
+        "Access is limited to approved critical infrastructure operators, allied governments, red teams and security researchers through a tier called Fairwind Beacon, The Next Web reported. That limits who can check the claims.",
+        "TechCrunch's report quotes no independent expert."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Google: announcement of Gemini Titanium (not opened by this tracker)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "label": "TechCrunch, December 16: Google launches Titanium, its first dedicated frontier cyber model",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        },
+        {
+          "label": "The Next Web, December 16: Google limits its Gemini Titanium hacking model to vetted defenders",
+          "url": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "status": "unverified",
+          "note": "Google announces Gemini Titanium for vetted partners, with the zero-day and benchmark claims. TechCrunch and The Next Web report it."
+        },
+        {
+          "date": "2026-12-17",
+          "status": "unverified",
+          "note": "Entry added. Kept at unverified because every figure is Google's own or comes from Wiz, which Google owns, and the reports opened (https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/ and https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon) name no flaw, no outside researcher and no published technical report. Google's announcement is on a host this tracker could not open. No specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
       "id": "allstate-ai-driven-cyberattacks",
       "title": "AI-driven cyberattacks caused Allstate's weeks-long outage",
       "claim": "The US insurer Allstate told securities regulators that suspicious activity in its systems from November 18, which led it to take applications offline, was what it now believes to be AI-driven cyberattacks.",
@@ -100,7 +211,8 @@
         "The Hacker News does not attribute any statement about AI to Hudson Rock. It quotes Hudson Rock describing \"an operator\" turning a web-server flaw into maintained access.",
         "Huzeyfe Onal, chief executive of SOCRadar, told Reuters that \"AI is enabling attackers to operate up to 100 times faster than before\", as quoted by The Next Web. The report opened gives no measurement behind that figure.",
         "ARTEX is an open-source framework that runs existing hacking tools through AI agents. The flaw, which Microsoft named NemesIIS, was patched on December 8. Microsoft's own statement that ARTEX was used against it is tracked as microsoft-artex-nemesiis-exploitation.",
-        "Earlier reports that China-linked hackers used the same tool against the CIA and FBI are tracked as artex-china-cia-fbi-breaches. Nothing opened for this entry links the two."
+        "Earlier reports that China-linked hackers used the same tool against the CIA and FBI are tracked as artex-china-cia-fbi-breaches. Nothing opened for this entry links the two.",
+        "Gambit Security's separate report that attackers running ARTEX broke into the Justice Department's emergency alert system is tracked as gambit-doj-alert-system-artex-breach. The Hacker News reported that Infrawatch's records do not name the Justice Department."
       ],
       "pushback": [],
       "sources": [
@@ -127,6 +239,10 @@
         {
           "label": "The Hacker News, December 15: account of the SOCRadar, Hudson Rock and Infrawatch reports",
           "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+        },
+        {
+          "label": "The Hacker News, December 17: the Justice Department alert-system intrusion",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
         }
       ],
       "history": [
@@ -149,6 +265,11 @@
           "date": "2026-12-16",
           "status": "unverified",
           "note": "Re-checked. TechCrunch's December 14 report (https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) is a third account. It says SOCRadar and Infrawatch detected hacks on at least 80 government systems using Artex, and that the US Patent Office confirmed a \"very limited\" breach. The Patent Office's statement, as reported, does not say AI was used. Reuters and the posts by SOCRadar and Infrawatch were tried again and are still on hosts this tracker could not open. Because it has read none of the evidence itself, and no agency is reported confirming AI use, the status stays at unverified. No specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-17",
+          "status": "unverified",
+          "note": "Re-checked. The Hacker News (https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) reports a further intrusion in the same wave, at the Justice Department's emergency alert system, attributed to ARTEX users by the firm Gambit Security. The department confirms an incident on a legacy system but, as reported, not AI use. That claim is tracked separately. It adds a named victim's statement but no evidence this tracker could read first-hand, and Reuters was tried again and could not be opened, so the status stays at unverified."
         }
       ]
     },
