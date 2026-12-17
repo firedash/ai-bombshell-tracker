@@ -2,6 +2,130 @@
   "updated": "2026-12-17",
   "claims": [
     {
+      "id": "zhang-codex-ecdlp-subexponential",
+      "title": "A mostly AI-written paper claims a faster classical attack on the elliptic curve maths behind Bitcoin and Ethereum",
+      "claim": "Kaiyi Zhang of Tsinghua University released papers, written mostly by OpenAI Codex, that claim an algorithm solving the elliptic curve discrete logarithm problem in subexponential time on an ordinary computer, with a machine-checked proof of a weaker form of the result.",
+      "who": "Kaiyi Zhang, Tsinghua University, crediting OpenAI Codex",
+      "date": "2026-12-15",
+      "topic": "Cryptography",
+      "status": "review",
+      "verdict": "The papers and their Lean code are public, so the evidence can be inspected, but no named independent party has confirmed the result. The one machine-checked theorem leaves its constant unspecified, and the sharper bound in the headline paper has no end-to-end formal proof, by the author's own release notes. By Zhang's rough estimate, as reported by The Hacker News, the method is slower than existing attacks at the key sizes in use, and no key has been recovered. Still missing: a check by named cryptographers, a reviewed formal proof of the sharper bound, and any measurement on real hardware.",
+      "caveats": [
+        "The release notes say of the headline paper: \"This work is primarily AI-generated and awaits human review.\" The notes for the machine-checked paper say: \"As of this version, no part of the work has been both checked and understood by a human.\"",
+        "There are two papers. One states a running time of L[1/2, c] for some constant c that the Lean proof does not specify. The other gives a paper proof of the sharper bound L[1/2, √12] for a different algorithm. The release notes say: \"The explicit constant for the full algorithm has no end-to-end formal verification.\"",
+        "The release notes say two outside proof checkers, Nanoda and con-leche, accepted the Lean proofs of the weaker result. That is the author's own report of running them. The same notes say the release \"makes no claim about practical performance\".",
+        "Zhang's rough estimate is about 2^151 operations against a 256-bit curve, The Hacker News reported, while the best existing attack needs about 2^128. So the claimed gain is for much larger key sizes only. There are no measurements on real hardware, and no key recovery has been shown or claimed.",
+        "Zhang calls it the first publicly disclosed classical algorithm to reach this speed for the general problem. The Hacker News notes that ranking is his own and not an audited finding.",
+        "The paper credits OpenAI Codex with much of the algorithm's design, the mathematics, the formal proofs and the writing, The Hacker News reported. It also reported that Zhang says OpenAI suspended his account on the morning of the release, and that the reason has not been stated publicly. The repository pages this tracker opened do not mention a suspension.",
+        "A GitHub user, enkynakamura, built a separate checker for sections 3 to 5 of the paper and reported that they \"found no error in the paper and eighteen in my own implementation\". Sections 6 to 10 were not examined. The Hacker News says those hold the claimed bound. This is a partial check from a pseudonymous account, not a named independent confirmation.",
+        "A pull request opened on December 17 by the GitHub user jacobalansussman claims a complete Lean formalisation of the sharper bound. When this tracker read it, it was open, with no review and no reply from the author.",
+        "Scott Aaronson called the result \"a major advance\" on his blog but said he had not checked the proofs himself, The Hacker News reported. This tracker could not open his blog.",
+        "The same repository holds further mostly AI-generated papers, including a claimed polynomial-time algorithm for discrete logarithms in binary fields. Its README says: \"These preprints await independent review.\" This entry does not assess them.",
+        "It is not established whether this algorithm uses the same mathematics as the undisclosed findings of Anthropic and OpenAI, The Hacker News reported. Those are tracked as labs-classical-crypto-weaknesses, and the rumour about 256-bit curves as ecc-256-broken.",
+        "This tracker read the claim through the author's repository and The Hacker News. The paper's own page, and reports by The Block and Crypto Briefing, are on hosts it could not open."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Kaiyi Zhang: repository with the papers, Lean code and README",
+          "url": "https://github.com/kzoacn/math"
+        },
+        {
+          "label": "Kaiyi Zhang: release notes for the two elliptic curve papers, with the statements on AI use and on what is verified",
+          "url": "https://github.com/kzoacn/math/releases"
+        },
+        {
+          "label": "GitHub issue, December 16: a partial outside check of sections 3 to 5",
+          "url": "https://github.com/kzoacn/math/issues/3"
+        },
+        {
+          "label": "GitHub pull request, December 17: a proposed Lean formalisation of the sharper bound, unreviewed",
+          "url": "https://github.com/kzoacn/math/pull/7"
+        },
+        {
+          "label": "The Hacker News, December 17: what the paper claims, what is checked and what is not",
+          "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+        },
+        {
+          "label": "Hexagon: the paper, Elliptic Curve Discrete Logarithms in L[1/2] Time (not opened by this tracker)",
+          "url": "https://hexagonmath.org/2612.02490v1"
+        },
+        {
+          "label": "The Block, December 16: report on the paper (not opened by this tracker)",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "review",
+          "note": "Zhang publishes the two elliptic curve papers and their Lean code in his public repository. The release notes call the work primarily AI-generated and awaiting human review."
+        },
+        {
+          "date": "2026-12-16",
+          "status": "review",
+          "note": "A GitHub user reports a partial check of sections 3 to 5 that found no error in the paper, and did not examine the sections with the claimed bound."
+        },
+        {
+          "date": "2026-12-17",
+          "status": "review",
+          "note": "Entry added, with the earlier dates above reconstructed from the sources. Set to under review: the papers and Lean code are public (https://github.com/kzoacn/math, https://github.com/kzoacn/math/releases), but the author's notes say no part has been both checked and understood by a human, the sharper bound has no end-to-end formal proof, and the only outside checks found are a partial one from a pseudonymous account (https://github.com/kzoacn/math/issues/3) and an unreviewed pull request (https://github.com/kzoacn/math/pull/7). The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) reports no sign-off by an outside auditor. No specific error published by a named expert was found."
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-conjectures-biology",
+      "title": "Claude agents found hundreds of possible new biology discoveries",
+      "claim": "Anthropic says teams of Claude agents searching public genome data produced tens of thousands of candidate biology discoveries in about two months, and it has published several hundred of them as \"conjectures\", with early lab evidence for four.",
+      "who": "Anthropic",
+      "date": "2026-12-17",
+      "topic": "Biology",
+      "status": "unverified",
+      "verdict": "Anthropic itself says these are conjectures that experiments have not confirmed, that some will prove false and that others may already be known. The only lab evidence, for four of them, is Anthropic's own and is described as preliminary, and no outside scientist has reported testing any of them. Anthropic says the catalogue and a technical paper are public, but both are on hosts this tracker could not open, so it has read the claim only in Anthropic's post and two news reports. Still missing: a reading of the published evidence, and a named outside lab confirming even one conjecture by experiment.",
+      "caveats": [
+        "Anthropic defines a conjecture as a statement backed by strong evidence that has not been confirmed by experiment. Its post says some \"will undoubtedly prove false\" and others \"may already be known to scientists\".",
+        "The post gives no exact count beyond \"several hundred\", chosen by Anthropic's scientists from tens of thousands of leads. How many leads were rejected, and why, is not stated in the pages this tracker opened.",
+        "Anthropic's own lab reports preliminary evidence for four: a family of RNA-guided DNA-cutting enzymes it names FRIDGE, a likely role for a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and possibly the first self-splicing proteins described in animals. The Next Web's report gives no data, methods or results for them.",
+        "The novelty checks were done by other Claude agents comparing each lead with published research, followed by review by Anthropic's scientists, according to the post. That is the company checking its own model's work.",
+        "The outside scientists quoted in Anthropic's post, among them Michael Fischbach of Stanford and Stephen Fried of Johns Hopkins, read the conjectures. None is reported to have tested one. Fried told Fortune: \"not all of these cases surprised me.\"",
+        "Eric Kauderer-Abrams, Anthropic's head of life sciences, told Fortune \"we have very clear evidence that we're not data limited\". Fortune notes that this goes against a common view among biologists.",
+        "Anthropic is offering up to $100 million in grants to academic and nonprofit labs to test the conjectures, at $120,000 in cash and $100,000 in Claude credits per project. It says labs design their own experiments and own the results, and it asks them to publish within six months, null results included.",
+        "Neither news report quotes a sceptical outside scientist. The Next Web's only outside voice is a comment taken from Anthropic's post.",
+        "An earlier Anthropic claim of a Claude-found enzyme system is tracked as claude-enzyme-system. The pages opened do not say whether it is among the conjectures.",
+        "This tracker could not open the catalogue at conjectures.claude.com or the technical paper, which redirects to assets.claude.com."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Anthropic, December 17: announcement of Claude Conjectures, the method and the grants",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "label": "Fortune, December 17: the claims, the grant terms and outside scientists' comments",
+          "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+        },
+        {
+          "label": "The Next Web, December 17: report on the catalogue and the grants",
+          "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
+        },
+        {
+          "label": "Anthropic: the Claude Conjectures catalogue (not opened by this tracker)",
+          "url": "https://conjectures.claude.com"
+        },
+        {
+          "label": "Anthropic: technical paper, Scaling agentic discovery reveals anomalous biological phenomena (not opened by this tracker)",
+          "url": "https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "status": "unverified",
+          "note": "Anthropic publishes the catalogue and announces the grants. Entry added the same day. Kept at unverified, the more cautious choice: Anthropic's post (https://www.anthropic.com/conjectures) says the conjectures are not confirmed by experiment, the lab evidence for four is its own and preliminary, and the reports opened (https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/, https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants) describe no outside test. The catalogue and the technical paper are reported to be public, which would support under review, but this tracker could not open either. No specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
       "id": "gambit-doj-alert-system-artex-breach",
       "title": "Hackers using an AI attack tool broke into the US Justice Department's emergency alert system",
       "claim": "The security firm Gambit Security says attackers running ARTEX, a tool that uses several AI models to carry out cyberattacks, broke into the US Justice Department's emergency alert system and copied files from it on December 10.",
@@ -1782,7 +1906,8 @@
         "Anthropic's notice says the checks may block some legitimate work and that it expects them to affect fewer than 0.006% of Opus sessions.",
         "The NSA said on December 8, in a statement given to Axios, that it \"is not slowing down advances in technology, contrary to reports\", and that foreign intelligence services are targeting US AI labs, The Next Web reported on December 9. The statement does not say whether the agency asked the labs to pause cryptography research, and it describes no finding. The Financial Times reported, citing people familiar with the matter, that the NSA asked OpenAI and Anthropic to pause that research, according to the same account. This tracker did not open the Axios or Financial Times reports.",
         "Dozens of cybersecurity experts signed a letter dated December 11 criticising the labs' limits on cryptography research with their models, Scientific American reported. The letter objects to the restrictions, not to the finding, and the report describes no algorithm, method or outside check. This tracker could not open the letter itself.",
-        "The Next Web reported on December 14 that more than 280 cryptographers have now signed the letter, among them Martin Hellman, Joan Daemen, Vincent Rijmen, Bruce Schneier and Phil Zimmermann. It also relays an Axios report that the findings have had little independent peer review. This tracker did not open the Axios report."
+        "The Next Web reported on December 14 that more than 280 cryptographers have now signed the letter, among them Martin Hellman, Joan Daemen, Vincent Rijmen, Bruce Schneier and Phil Zimmermann. It also relays an Axios report that the findings have had little independent peer review. This tracker did not open the Axios report.",
+        "A public paper by Kaiyi Zhang, released December 15 and written mostly by OpenAI Codex, claims a subexponential classical algorithm for the elliptic curve discrete logarithm problem. It is tracked as zhang-codex-ecdlp-subexponential. The Hacker News reported on December 17 that it is not established whether the labs' private findings and Zhang's algorithm describe the same mathematics. A separate public paper is not a check of the labs' findings."
       ],
       "pushback": [
         { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
@@ -1812,7 +1937,8 @@
         { "label": "Scientific American, December 11: questions and answers on encryption, with no new detail on the finding", "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/" },
         { "label": "Open letter of December 11 on AI and cryptography research (not opened by this tracker)", "url": "https://cryptography-letter.ai/" },
         { "label": "Fortune, December 13: NATO's response and outside experts on what has and has not been shown", "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/" },
-        { "label": "The Next Web, December 14: more than 280 cryptographers sign the letter against the labs' research limits", "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits" }
+        { "label": "The Next Web, December 14: more than 280 cryptographers sign the letter against the labs' research limits", "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits" },
+        { "label": "The Hacker News, December 17: a public AI-written elliptic curve algorithm, and how it relates to the labs' findings", "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
@@ -1828,7 +1954,8 @@
         { "date": "2026-12-10", "status": "unverified", "note": "Re-checked. Scientific American's explainer of December 9 (https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/) reports no published attack, names no affected algorithm and quotes no outside expert on the finding; it says the scope is unknown. No method, paper or outside check was found, so the status stays at unverified." },
         { "date": "2026-12-12", "status": "unverified", "note": "Re-checked. Recorded Scientific American's report of December 11 (https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) that dozens of cybersecurity experts, Bruce Schneier among them, signed a letter saying limits on cryptography research with the labs' models can hand attackers an advantage. The letter is about the restrictions and adds no evidence about what was found. A second Scientific American piece of the same day (https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/) describes the finding only as reported, and names no attack or paper. No algorithm, method or outside check has been published, so the status stays at unverified." },
         { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. Fortune reported on December 13 (https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/) that NATO's secretary general called the labs' announcements an extra impetus to stay ahead, and quoted Eli Ben-Sasson of StarkWare and Phil Kwok of EasyA saying that no working attack on everyday encryption has been shown. The report names no affected algorithm and cites no published method or outside check, so the status stays at unverified." },
-        { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. The Next Web reported on December 14 (https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits) that more than 280 cryptographers, including Martin Hellman, Joan Daemen and Vincent Rijmen, have signed the December 11 letter asking the labs to lift their limits on cryptography research, and it quotes Nicky Mouha of KeyCryptic saying the responsibility is on the labs to make their results public. The letter is about access, not about whether the finding is right. The report relays Axios as saying the findings have had little independent peer review. No algorithm, method or outside check has been published, so the status stays at unverified." }
+        { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. The Next Web reported on December 14 (https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits) that more than 280 cryptographers, including Martin Hellman, Joan Daemen and Vincent Rijmen, have signed the December 11 letter asking the labs to lift their limits on cryptography research, and it quotes Nicky Mouha of KeyCryptic saying the responsibility is on the labs to make their results public. The letter is about access, not about whether the finding is right. The report relays Axios as saying the findings have had little independent peer review. No algorithm, method or outside check has been published, so the status stays at unverified." },
+        { "date": "2026-12-17", "status": "unverified", "note": "Re-checked. Recorded a public paper by Kaiyi Zhang, tracked as zhang-codex-ecdlp-subexponential, that claims a classical elliptic curve algorithm built largely by OpenAI Codex. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) says it is not established whether this is the mathematics the labs found. The labs have still named no algorithm and published no method, and no outside check of their findings was found, so the status stays at unverified." }
       ]
     },
     {
@@ -1891,7 +2018,11 @@
         "The New York Times reported on December 7 that Anthropic found the weakness in October and OpenAI largely replicated it in November, BleepingComputer reported. Its sources are not named. This tracker could not open the Times report and has read it only through TechCrunch and BleepingComputer.",
         "According to BleepingComputer's account of the Times report, the specific curve, the severity and the computing power needed are undisclosed, and one source said the weakness appears to affect only a weaker variant of elliptic curve cryptography. That does not say P-256 or Curve25519 is affected.",
         "Neither Google nor the AI companies have confirmed that P-256 is affected, BleepingComputer reported on December 8.",
-        "Anthropic's notice of December 8 banning the use of Claude to develop new attacks on widely used cryptography names no algorithm and describes no weakness."
+        "Anthropic's notice of December 8 banning the use of Claude to develop new attacks on widely used cryptography names no algorithm and describes no weakness.",
+        "Kaiyi Zhang of Tsinghua University released a mostly AI-written paper on December 15 claiming a subexponential classical algorithm for the elliptic curve discrete logarithm problem, tracked as zhang-codex-ecdlp-subexponential. By his rough estimate it needs about 2^151 operations on a 256-bit curve, against about 2^128 for the best existing attack, The Hacker News reported. So it does not show that 256-bit curves are broken, and it is not yet independently checked.",
+        "Whether the labs' private findings and Zhang's algorithm describe the same mathematics is not established, The Hacker News reported on December 17.",
+        "Justin Drake, an Ethereum Foundation researcher, said in a webinar that a seven-person Foundation team had found a \"much more devastating\" attack on elliptic curve cryptography that is not yet published, The Hacker News reported, adding that it reviewed the recording's automatic transcript. Nothing about that attack has been published for others to check, and the report names no curve.",
+        "The Ethereum Foundation warned on December 6 that BN254, a curve used by some privacy applications, should be treated as insecure even against ordinary computers, and said ordinary wallets and Ethereum itself are not affected, according to The Hacker News. BN254 is not P-256 or Curve25519. This tracker did not open the Foundation's warning."
       ],
       "pushback": [],
       "sources": [
@@ -1910,7 +2041,8 @@
         { "label": "The Next Web: Axios's report on the labs' talks with the NSA", "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios" },
         { "label": "BleepingComputer, December 8: the New York Times report on an elliptic curve weakness, and Anthropic's ban", "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/" },
         { "label": "TechCrunch, December 8: Anthropic's ban and the New York Times report", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" },
-        { "label": "The New York Times, December 7: report on the labs' finding (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" }
+        { "label": "The New York Times, December 7: report on the labs' finding (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" },
+        { "label": "The Hacker News, December 17: Zhang's public algorithm, the Ethereum Foundation's warnings and Drake's remarks", "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html" }
       ],
       "history": [
         { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." },
@@ -1918,7 +2050,8 @@
         { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. Recorded Bruce Schneier's post of December 3 (https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html), including his later addition that a source he calls reliable told him P-256 was broken. The source is anonymous and no details are given, so the status stays at unverified. Scientific American and VentureBeat, both on December 3, report no public demonstration and no official confirmation." },
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Anthropic and OpenAI said on December 5 that they found weaknesses in some cryptography in use (https://www.anthropic.com/news/joint-statement-cryptography), but named no algorithm, so this does not confirm a break of 256-bit curves. Recorded Google's plan to stop trusting P-256 certificate authority keys in Chrome from March 15, 2027 (https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/); the report does not say the plan follows from a break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." },
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Axios reported on December 6, citing unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, according to The Next Web's account (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios). The report names no algorithm and its sources are anonymous, so it does not settle whether 256-bit curves are affected. The status stays at unverified." },
-        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/): unnamed sources say the labs' finding is a mathematical attack on elliptic curve cryptography that needs no quantum computer, found by Anthropic in October and largely replicated by OpenAI in November. No curve is named and one source said only a weaker variant is affected. Anonymous sources are not enough to change a status, and no method, paper or outside check has been published, so the status stays at unverified. The Times report itself could not be opened." }
+        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/): unnamed sources say the labs' finding is a mathematical attack on elliptic curve cryptography that needs no quantum computer, found by Anthropic in October and largely replicated by OpenAI in November. No curve is named and one source said only a weaker variant is affected. Anonymous sources are not enough to change a status, and no method, paper or outside check has been published, so the status stays at unverified. The Times report itself could not be opened." },
+        { "date": "2026-12-17", "status": "unverified", "note": "Re-checked. Recorded a public, mostly AI-written paper by Kaiyi Zhang claiming a subexponential classical algorithm for elliptic curve discrete logarithms, now tracked as zhang-codex-ecdlp-subexponential. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) reports his own rough estimate of about 2^151 operations on a 256-bit curve, slower than the roughly 2^128 of existing attacks, with no key recovered. Also recorded, from the same report, Justin Drake's remark that an Ethereum Foundation team has an unpublished and \"much more devastating\" attack, and the Foundation's December 6 warning about the BN254 curve. None of this is a published, checkable break of P-256 or Curve25519, and an unpublished attack described in a webinar is one party's word. The status stays at unverified." }
       ]
     },
     {
