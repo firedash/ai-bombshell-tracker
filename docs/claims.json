@@ -2,6 +2,63 @@
   "updated": "2026-12-18",
   "claims": [
     {
+      "id": "openai-beal-conjecture",
+      "title": "An OpenAI model proved Beal's conjecture, a million-dollar generalisation of Fermat's Last Theorem",
+      "claim": "OpenAI says an internal model proved Beal's conjecture, with a Lean formalisation, in four number theory manuscripts it added to its public repository on December 14.",
+      "who": "OpenAI",
+      "date": "2026-12-14",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "The four manuscripts and a Lean proof are public, so the evidence can be inspected. OpenAI's own notes say the Lean proof differs from the proof in its paper and does not cover the main results of the other three papers. This tracker has not been able to read any named independent check, so the claim stays under review. Still missing: a named outside check that this tracker can open, a named expert's confirmation that the formal statement is the conjecture as number theorists pose it, and expert review of the written papers.",
+      "caveats": [
+        "OpenAI's history file lists four manuscripts under the heading \"Beal's conjecture and powerful progressions\". It says they prove Beal's conjecture, give a new proof of Fermat's Last Theorem and settle the Erdős–Mollin–Walsh conjecture on three consecutive powerful integers.",
+        "OpenAI's Lean notes say: \"Lean proves Beal's conjecture.\" The form stated there is that for positive integers with exponents at least 3, the bases share a common prime divisor. The notes say Fermat's Last Theorem follows for equal exponents.",
+        "The same notes say: \"The Lean proof of Beal's conjecture differs from the proof in the first paper.\" So a successful run of the Lean code checks the formal argument, not the written paper.",
+        "The notes also say \"the formalization does not cover the main results of the other three papers.\" The claimed proof of the Erdős–Mollin–Walsh conjecture is among the results with no formal proof.",
+        "The notes and the history file name no outside reviewer. The repository README says: \"Some of the unformalized results could have issues.\"",
+        "Search results point to reports that a named outside mathematician re-ran the Lean proof and that it passed. Every page carrying that account is on a host this tracker could not open, so it is not recorded here as a confirmation.",
+        "Search results also point to a Quanta Magazine report whose headline says a new set of AI-generated proofs shows evidence of intentional obfuscation. This tracker could not open it and records nothing from it.",
+        "The banker Andrew Beal funds a prize for the conjecture. This tracker opened no page stating the prize rules or any decision on it.",
+        "The papers build on a framework OpenAI calls arithmetic tensor geometry, introduced in its December 12 papers. Those are tracked as openai-abc-schanuel-extended-rh and are themselves still under review.",
+        "This tracker read the claim in OpenAI's repository only. The news reports listed below are on hosts it could not open."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "OpenAI: release notes for the December 14 papers",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "label": "OpenAI: Lean notes for the Beal's conjecture papers, on what is and is not formalised",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/385.md"
+        },
+        {
+          "label": "OpenAI: repository README, on how much is formalised",
+          "url": "https://github.com/openai/math"
+        },
+        {
+          "label": "CTV News, December 16: OpenAI says it has solved another million dollar math problem (not opened by this tracker)",
+          "url": "https://www.ctvnews.ca/sci-tech/article/openai-says-it-has-solved-another-million-dollar-math-problem/"
+        },
+        {
+          "label": "Quanta Magazine: Among a new set of huge AI-generated proofs, evidence of intentional obfuscation (not opened by this tracker)",
+          "url": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-14",
+          "status": "review",
+          "note": "OpenAI adds four manuscripts to its public repository and says they prove Beal's conjecture. Its Lean notes say a formal proof of the conjecture is included."
+        },
+        {
+          "date": "2026-12-18",
+          "status": "review",
+          "note": "Entry added, with the earlier date above reconstructed from the sources. Set to under review: the manuscripts and a Lean proof are public (https://github.com/openai/math/blob/main/history.md, https://github.com/openai/math/blob/main/lean/docs/385.md), but OpenAI's notes say the Lean proof differs from the paper's proof and leaves the other three papers' main results unformalised, and they name no outside reviewer. Reports of a named mathematician's check of the Lean proof exist only on hosts this tracker could not open, so no independent confirmation is recorded. No published specific objection and no withdrawal was found."
+        }
+      ]
+    },
+    {
       "id": "zhang-codex-ecdlp-subexponential",
       "title": "A mostly AI-written paper claims a faster classical attack on the elliptic curve maths behind Bitcoin and Ethereum",
       "claim": "Kaiyi Zhang of Tsinghua University released papers, written mostly by OpenAI Codex, that claim an algorithm solving the elliptic curve discrete logarithm problem in subexponential time on an ordinary computer, with a machine-checked proof of a weaker form of the result.",
@@ -842,7 +899,8 @@
         { "date": "2026-12-15", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows the December 12 entry as its latest and records no correction or withdrawal of these twelve manuscripts. Scientific American reported on December 14 (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) that Andrew Sutherland of MIT verified Lean proofs of Levent Alpöge's 41 overlapping claims, tracked as alpoge-abc-number-theory-claims. That is a check of Alpöge's proofs, not of OpenAI's manuscripts. No named independent confirmation of OpenAI's proofs and no published specific objection was found, so the status stays at under review." },
         { "date": "2026-12-15", "status": "review", "note": "Re-checked later the same day. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) now has a December 14 entry adding four further manuscripts, which it says prove Beal's conjecture; it records no correction or withdrawal of the December 12 papers. Search results point to reports that a named outside mathematician has run checks on a Lean proof of the abc result, but every page carrying that account is on a host this tracker could not open, so nothing from them is recorded here. Status stays at under review." },
         { "date": "2026-12-16", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry and records no correction or withdrawal of the December 12 papers. Recorded a preprint by Baiying Liu (https://arxiv.org/abs/2612.21460), submitted December 14, which claims an alternative proof of the extended Riemann hypothesis and says it is inspired by OpenAI's proof and uses part of its method. That is a new unreviewed claim built on OpenAI's work, not a named independent confirmation of it, so the status stays at under review. Scientific American's two reports are unchanged and still name no verifier of OpenAI's proofs. Pages said to carry a named mathematician's Lean checks are on hosts this tracker could not open." },
-        { "date": "2026-12-17", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry, with no correction, withdrawal or outside review of the December 12 papers. No assessment by a named number theorist was found. The status stays at under review." }
+        { "date": "2026-12-17", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry, with no correction, withdrawal or outside review of the December 12 papers. No assessment by a named number theorist was found. The status stays at under review." },
+        {"date": "2026-12-18", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry and records no correction, withdrawal or outside review of the December 12 papers. The December 14 Beal's conjecture papers, which build on the same framework, are now tracked separately as openai-beal-conjecture. No assessment by a named number theorist was found on a page this tracker could open, so the status stays at under review."}
       ]
     },
     {
@@ -1057,11 +1115,13 @@
       "sources": [
         { "label": "GOV.UK: the department's notice on disruption to its online services (not opened by this tracker)", "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services" },
         { "label": "TechCrunch, November 30: Burnham's statement to MPs", "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/" },
-        { "label": "The Next Web, December 1: Burnham's and McFadden's statements and the responses", "url": "https://thenextweb.com/news/burnham-dwp-hack-ai-enabled-tipping-point-manchester-compact" }
+        { "label": "The Next Web, December 1: Burnham's and McFadden's statements and the responses", "url": "https://thenextweb.com/news/burnham-dwp-hack-ai-enabled-tipping-point-manchester-compact" },
+        {"label": "TNW, December 18: round-up of December cyberattacks, listing this incident", "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex"}
       ],
       "history": [
         { "date": "2026-11-30", "status": "unverified", "note": "Burnham tells a parliamentary committee that the attack on the Department for Work and Pensions was enabled by AI tools, days after the department took its online services offline." },
-        { "date": "2026-12-11", "status": "unverified", "note": "Entry added, with the earlier date above reconstructed from the sources. Kept at unverified because the claim that AI was used is the government's own, and the reports opened (https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/, https://thenextweb.com/news/burnham-dwp-hack-ai-enabled-tipping-point-manchester-compact) give no technical evidence, no named tool or attacker and no independent confirmation. Kemi Badenoch's objection is recorded as pushback; as reported it offers no evidence, so it does not change the status." }
+        { "date": "2026-12-11", "status": "unverified", "note": "Entry added, with the earlier date above reconstructed from the sources. Kept at unverified because the claim that AI was used is the government's own, and the reports opened (https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/, https://thenextweb.com/news/burnham-dwp-hack-ai-enabled-tipping-point-manchester-compact) give no technical evidence, no named tool or attacker and no independent confirmation. Kemi Badenoch's objection is recorded as pushback; as reported it offers no evidence, so it does not change the status." },
+        {"date": "2026-12-18", "status": "unverified", "note": "Re-checked. A TNW round-up of December cyberattacks (https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex) says the department called the hack AI-enabled and that the prime minister backed that account. It adds no technical evidence. No published forensic finding and no outside confirmation was found, so the status stays at unverified."}
       ]
     },
     {
@@ -1210,12 +1270,14 @@
         { "label": "BleepingComputer, December 3: the disclosure, the dates and the data involved", "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/" },
         { "label": "The Next Web, December 4: report on DoorDash's notice", "url": "https://thenextweb.com/news/doordash-ai-attack-user-data-breach" },
         { "label": "TechCrunch, December 7: Have I Been Pwned's figure of more than 273 million customers", "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/" },
-        { "label": "The Record: report on the breach (not opened by this tracker)", "url": "https://therecord.media/doordash-data-breach-used-ai-tools" }
+        { "label": "The Record: report on the breach (not opened by this tracker)", "url": "https://therecord.media/doordash-data-breach-used-ai-tools" },
+        {"label": "TNW, December 18: round-up of December cyberattacks, listing this incident", "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex"}
       ],
       "history": [
         { "date": "2026-12-03", "status": "unverified", "note": "DoorDash discloses the breach. BleepingComputer reports that its incident FAQ says attackers used automated AI tools." },
         { "date": "2026-12-10", "status": "unverified", "note": "Entry added. Kept at unverified because the account is DoorDash's own and the reports opened (https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/, https://thenextweb.com/news/doordash-ai-attack-user-data-breach) give no technical details and name no independent party confirming the use of AI. No named expert's specific objection was found." },
-        { "date": "2026-12-10", "status": "unverified", "note": "Re-checked. Recorded TechCrunch's report of December 7 (https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/): Have I Been Pwned says it obtained a copy of the stolen data and counts more than 273 million affected customers. That is an outside party supporting the data theft, not the claim that AI tools were used, which still rests on DoorDash's statement alone. The status stays at unverified." }
+        { "date": "2026-12-10", "status": "unverified", "note": "Re-checked. Recorded TechCrunch's report of December 7 (https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/): Have I Been Pwned says it obtained a copy of the stolen data and counts more than 273 million affected customers. That is an outside party supporting the data theft, not the claim that AI tools were used, which still rests on DoorDash's statement alone. The status stays at unverified." },
+        {"date": "2026-12-18", "status": "unverified", "note": "Re-checked. A TNW round-up of December cyberattacks (https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex) lists the DoorDash incident as an attack using AI tools and gives no evidence for the AI element beyond the company's account. No forensic report and no outside confirmation was found, so the status stays at unverified."}
       ]
     },
     {
