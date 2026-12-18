@@ -2,6 +2,47 @@
   "updated": "2026-12-18",
   "claims": [
     {
+      "id": "us-banks-china-ai-cyberattacks",
+      "title": "Big US banks believe China and other states are behind many AI-powered attacks on them",
+      "claim": "Several of the largest US banks have concluded that China and other state actors are behind many of the AI-powered cyberattacks against them, many of which use the Artex tool, the Wall Street Journal reported.",
+      "who": "Unnamed large US banks, as reported by the Wall Street Journal",
+      "date": "2026-12-18",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "Rests on unnamed people describing banks' internal assessments. The one report this tracker opened names no bank that made the assessment, and gives no technical evidence for the attribution or for the use of Artex. Still missing: a bank or agency saying this on the record, and evidence others can inspect.",
+      "caveats": [
+        "The Wall Street Journal cites \"people familiar with the matter\", according to The Next Web. The Next Web says it has not independently confirmed the banks' assessments.",
+        "By that account, several unnamed large banks judged \"with high probability\" that state actors were behind a significant share of the attacks. That is a statement of confidence, not published evidence.",
+        "The same unnamed sources said many of the attacks use Artex, and that some appear to come from Russia and North Korea, The Next Web reported.",
+        "The sources said the attackers appear mostly to be gathering intelligence on the US financial system, and that some may be preparing to disrupt it in a conflict, The Next Web reported. No bank is reported to have said it was breached.",
+        "The executives quoted by name do not make the attribution. Bill Demchak, chief executive of PNC, said at a conference that he is \"scared to death of this stuff\", The Next Web reported.",
+        "Jonathan Gould, the Comptroller of the Currency, told a Senate hearing: \"Americans should know that the banking system is one of the most heavily fortified industry sectors\", as quoted by The Next Web.",
+        "The report also says the Treasury's financial crimes unit, FinCEN, took systems offline last month after a cybersecurity incident, and that an official told the Journal the attacker is no longer in its systems. The Next Web's account does not say that incident involved AI.",
+        "This tracker could not find a link to the Wall Street Journal article to open, and read the claim only through The Next Web.",
+        "Earlier reports that China-linked hackers used Artex against US agencies are tracked as artex-china-cia-fbi-breaches. They also rest on unnamed officials."
+      ],
+      "pushback": [
+        {
+          "who": "A spokesperson for China's embassy",
+          "said": "told the Wall Street Journal the embassy was not aware of the specifics and said \"We do not encourage, support or condone hacking activities\", as reported by The Next Web.",
+          "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Next Web, December 18: account of the Wall Street Journal report and the responses",
+          "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "status": "unverified",
+          "note": "The Next Web reports the Wall Street Journal's account that several large US banks believe China and other state actors are behind many AI-powered attacks on them. Entry added the same day. Set to unverified: the assessments come from unnamed people, no bank is named as making them, and the report opened (https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj) gives no technical evidence for the attribution or for the use of Artex. The Wall Street Journal article itself was not opened. China's embassy, as reported, says it does not condone hacking, which is a denial in general terms and not a specific objection."
+        }
+      ]
+    },
+    {
       "id": "openai-beal-conjecture",
       "title": "An OpenAI model proved Beal's conjecture, a million-dollar generalisation of Fermat's Last Theorem",
       "claim": "OpenAI says an internal model proved Beal's conjecture, with a Lean formalisation, in four number theory manuscripts it added to its public repository on December 14.",
@@ -81,7 +122,9 @@
         "Scott Aaronson called the result \"a major advance\" on his blog but said he had not checked the proofs himself, The Hacker News reported. This tracker could not open his blog.",
         "The same repository holds further mostly AI-generated papers, including a claimed polynomial-time algorithm for discrete logarithms in binary fields. Its README says: \"These preprints await independent review.\" This entry does not assess them.",
         "It is not established whether this algorithm uses the same mathematics as the undisclosed findings of Anthropic and OpenAI, The Hacker News reported. Those are tracked as labs-classical-crypto-weaknesses, and the rumour about 256-bit curves as ecc-256-broken.",
-        "This tracker read the claim through the author's repository and The Hacker News. The paper's own page, and reports by The Block and Crypto Briefing, are on hosts it could not open."
+        "This tracker read the claim through the author's repository and The Hacker News. The paper's own page, and reports by The Block and Crypto Briefing, are on hosts it could not open.",
+        "Chris Peikert, a cryptography professor at the University of Michigan, told the Financial Times the result is \"Not yet a practical attack\" and called it \"extremely strong\" in theory, The Next Web reported on December 18. That is an expert's assessment as relayed by a news report. The Next Web does not say he checked the proofs, and says no independent verification is reported.",
+        "The Next Web says Zhang ran OpenAI's GPT-6.3 Astra through Codex with 32 subagents. It reports, on Zhang's account, that OpenAI banned his account on the morning of December 15, and says OpenAI has not publicly explained the ban. The Next Web says it has not independently verified his results."
       ],
       "pushback": [],
       "sources": [
@@ -120,6 +163,14 @@
         {
           "label": "The Block, December 16: report on the paper (not opened by this tracker)",
           "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+        },
+        {
+          "label": "The Next Web, December 18: how the result was produced, an outside cryptographer's comment and the account ban",
+          "url": "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang"
+        },
+        {
+          "label": "Financial Times: report carrying Chris Peikert's comment and OpenAI's statement (not opened by this tracker)",
+          "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23"
         }
       ],
       "history": [
@@ -142,6 +193,11 @@
           "date": "2026-12-18",
           "status": "review",
           "note": "Re-checked. The pull request claiming a Lean formalisation of the sharper bound (https://github.com/kzoacn/math/pull/7) is now merged by Zhang, with no recorded review; its checks are the submitter's own report. Also recorded two GitHub users' reports of rebuilding and re-checking the Lean proof of the weaker result (https://github.com/kzoacn/math/issues/2), both AI-assisted and neither a review of the mathematics, and a thread on a similar AI-proposed approach (https://github.com/kzoacn/math/issues/9). The release page (https://github.com/kzoacn/math/releases) shows no new version and no correction since December 15. No assessment by a named cryptographer and no published error was found. The status stays at under review."
+        },
+        {
+          "date": "2026-12-18",
+          "status": "review",
+          "note": "Re-checked. The Next Web's report of December 18 (https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang) relays a comment by the cryptographer Chris Peikert to the Financial Times: not yet a practical attack, but extremely strong in theory. As reported, that is an assessment and not a check of the proofs, and the report says no independent verification exists. The Financial Times article was not opened. No published error and no withdrawal was found. The status stays at under review."
         }
       ]
     },
@@ -227,6 +283,7 @@
         "SOCRadar, another firm studying the same wave, described an actor that put the same alert system on a target list but did not attack it, and said it has seen no successful breach of any departmental system, The Hacker News reported. That is a different firm's view of different data, not a rebuttal of Gambit's logs.",
         "Infrawatch's records of web shells on 81 US government servers do not name the Justice Department, according to The Hacker News.",
         "Microsoft's statement in the article is general. Its spokesperson Ben Hope said \"The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity\". The Hacker News does not report Microsoft confirming this intrusion.",
+        "The Next Web's report of December 18 gives the same account: Gambit found the intrusion in logs on a server running ARTEX, and the department has not said what was taken or how many people are affected. It adds no confirmation of AI use by the department.",
         "The wider claims are tracked as nemesiis-ai-hacks-us-agencies and microsoft-artex-nemesiis-exploitation."
       ],
       "pushback": [],
@@ -234,6 +291,10 @@
         {
           "label": "The Hacker News, December 17: account of the Gambit report, the department's statement and the other outlets' reporting",
           "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+        },
+        {
+          "label": "The Next Web, December 18: the department's statement alongside other governments' confirmations",
+          "url": "https://thenextweb.com/news/nemesiis-governments-confirm-break-ins-luxembourg-austria"
         },
         {
           "label": "Forbes, December 16: Justice Department hit in massive AI-powered cyberattack wave (not opened by this tracker)",
@@ -267,6 +328,11 @@
           "date": "2026-12-17",
           "status": "unverified",
           "note": "Entry added, with the earlier dates above reconstructed from the source. Kept at unverified because the statement that an AI tool was used is Gambit Security's own, its report is not public as far as this tracker could find, and the one account opened (https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) reports the department confirming an incident but not AI use or data theft. Forbes, Politico, Reuters and CNBC are on hosts this tracker could not open. No specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-18",
+          "status": "unverified",
+          "note": "Re-checked. The Next Web's report of December 18 (https://thenextweb.com/news/nemesiis-governments-confirm-break-ins-luxembourg-austria) repeats Gambit's account and the department's statement about a legacy system, with no confirmation of AI use or of data taken. A BleepingComputer report on the department's confirmation returned an error and was not read. Gambit's report is still not public as far as this tracker could find. The status stays at unverified."
         }
       ]
     },
@@ -418,7 +484,9 @@
         "Huzeyfe Onal, chief executive of SOCRadar, told Reuters that \"AI is enabling attackers to operate up to 100 times faster than before\", as quoted by The Next Web. The report opened gives no measurement behind that figure.",
         "ARTEX is an open-source framework that runs existing hacking tools through AI agents. The flaw, which Microsoft named NemesIIS, was patched on December 8. Microsoft's own statement that ARTEX was used against it is tracked as microsoft-artex-nemesiis-exploitation.",
         "Earlier reports that China-linked hackers used the same tool against the CIA and FBI are tracked as artex-china-cia-fbi-breaches. Nothing opened for this entry links the two.",
-        "Gambit Security's separate report that attackers running ARTEX broke into the Justice Department's emergency alert system is tracked as gambit-doj-alert-system-artex-breach. The Hacker News reported that Infrawatch's records do not name the Justice Department."
+        "Gambit Security's separate report that attackers running ARTEX broke into the Justice Department's emergency alert system is tracked as gambit-doj-alert-system-artex-breach. The Hacker News reported that Infrawatch's records do not name the Justice Department.",
+        "The Next Web reported on December 18 that Luxembourg and Austria have confirmed break-ins in the same wave. Austria's Interior Ministry said international, AI-generated attacks hit part of the network of its state protection and intelligence service, by that account, which cites the Austrian outlet News.at and the APA news agency. The ministry named neither the flaw nor an attacker.",
+        "Austria's statement is a government saying on the record that AI was involved, but it concerns Austria, not the US agencies in this entry, and the report describes no evidence behind the wording. Luxembourg's statement, as reported, describes an attacker exploiting NemesIIS and does not mention AI."
       ],
       "pushback": [],
       "sources": [
@@ -449,6 +517,10 @@
         {
           "label": "The Hacker News, December 17: the Justice Department alert-system intrusion",
           "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+        },
+        {
+          "label": "The Next Web, December 18: confirmations by Luxembourg, Austria and the US Justice Department",
+          "url": "https://thenextweb.com/news/nemesiis-governments-confirm-break-ins-luxembourg-austria"
         }
       ],
       "history": [
@@ -476,6 +548,11 @@
           "date": "2026-12-17",
           "status": "unverified",
           "note": "Re-checked. The Hacker News (https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) reports a further intrusion in the same wave, at the Justice Department's emergency alert system, attributed to ARTEX users by the firm Gambit Security. The department confirms an incident on a legacy system but, as reported, not AI use. That claim is tracked separately. It adds a named victim's statement but no evidence this tracker could read first-hand, and Reuters was tried again and could not be opened, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-18",
+          "status": "unverified",
+          "note": "Re-checked. The Next Web's report of December 18 (https://thenextweb.com/news/nemesiis-governments-confirm-break-ins-luxembourg-austria) says Austria's Interior Ministry attributed an intrusion at its intelligence service to international, AI-generated attacks, and that Luxembourg confirmed a NemesIIS break-in without mentioning AI. Neither concerns the US agencies named in this entry, and no evidence behind the Austrian wording is described. The firms' evidence was still not read first-hand and no affected US agency is reported confirming AI use, so the status stays at unverified."
         }
       ]
     },
@@ -1189,7 +1266,9 @@
         "The Next Web says it has not independently verified the reports.",
         "This tracker could not open the Associated Press, Washington Post or CBS News reports. Its account comes from The Next Web and BleepingComputer.",
         "An analysis by Ahmed M. Hamza of the University of Colorado Boulder, republished by Fortune on December 12, repeats the 17-state figure from the Associated Press and adds no evidence about these attacks. He writes: \"It's difficult to know with certainty whether AI agents or tools were used in any given attack.\"",
-        "TechCrunch reported on December 14 that the attacks forced at least seven states to take portals offline, that Maryland declared a state of emergency, that New Jersey confirmed a data breach affecting some residents, and that the Social Security Administration said it was cutting some computer connections. The article does not say these attacks used AI. It was corrected to remove Pennsylvania from the states confirming breaches."
+        "TechCrunch reported on December 14 that the attacks forced at least seven states to take portals offline, that Maryland declared a state of emergency, that New Jersey confirmed a data breach affecting some residents, and that the Social Security Administration said it was cutting some computer connections. The article does not say these attacks used AI. It was corrected to remove Pennsylvania from the states confirming breaches.",
+        "Fortune reported on December 18 that the Labor Department and its inspector general's office confirmed the attacks, and that the department said it was coordinating with state agencies and federal law enforcement. As reported, neither said AI was used. The article attributes the AI link only to unnamed \"reports\".",
+        "The same article says economists think the outages are distorting jobless data. Matthew Martin of Oxford Economics found claims fell 35% in a week in nine states with outages, against 18% elsewhere, and said \"the latest decline likely overstates the improvement\". That concerns the outages' effect, not whether AI was used."
       ],
       "pushback": [],
       "sources": [
@@ -1220,6 +1299,10 @@
         {
           "label": "TechCrunch, December 14: later developments in the affected states",
           "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+        },
+        {
+          "label": "Fortune, December 18: federal confirmation of the attacks and their effect on jobless claims data",
+          "url": "https://fortune.com/2026/12/18/unemployment-data-cyberattacks-jobless-claims-report"
         }
       ],
       "history": [
@@ -1242,6 +1325,11 @@
           "date": "2026-12-16",
           "status": "unverified",
           "note": "Re-checked. TechCrunch's December 14 report (https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) adds that Maryland declared a state of emergency, New Jersey confirmed a data breach and the Social Security Administration said it was cutting some computer connections. It describes the unemployment attacks as cyberattacks and does not say AI was used. The Associated Press report it cites could not be opened. No on-record attribution of AI use was found, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-18",
+          "status": "unverified",
+          "note": "Re-checked. Fortune's report of December 18 (https://fortune.com/2026/12/18/unemployment-data-cyberattacks-jobless-claims-report) says the Labor Department and its inspector general's office confirmed the attacks. As reported, they did not say AI was used, and the article gives no source for the AI link beyond earlier reports. That puts the attacks on the federal record but not the claim tracked here. No on-record attribution of AI use and no technical evidence was found, so the status stays at unverified."
         }
       ]
     },
@@ -1987,37 +2075,131 @@
         "The other FBI breach, of its recruitment portal in September, was claimed by the group ShinyHunters, The Next Web reported. The report does not link that breach to AI or to China.",
         "NBC News reported on December 10 that a foreign adversary recently entered two internal US Cyber Command networks, citing two people familiar with the matter, according to The Next Web. Two people told Nextgov/FCW the attackers may have used a version of Artex, and one of them said the suspects are linked to the Chinese government, The Next Web reported.",
         "The Pentagon has not confirmed any intrusion at Cyber Command. A spokesperson described \"planned, highly coordinated upgrades\" to several unclassified networks, The Next Web reported. The Next Web says it has not independently verified NBC's report, and this tracker could not open the NBC News or Nextgov/FCW reports.",
-        "Microsoft wrote on December 11 that Artex is \"an open-source framework used by both nation-state actors and cybercriminals\" and that it has seen attackers use it to exploit new flaws in ASP.NET and IIS. That post names no country, gives no victim count and mentions no breach of a US agency."
+        "Microsoft wrote on December 11 that Artex is \"an open-source framework used by both nation-state actors and cybercriminals\" and that it has seen attackers use it to exploit new flaws in ASP.NET and IIS. That post names no country, gives no victim count and mentions no breach of a US agency.",
+        "The Wall Street Journal reported that several large US banks believe China and other state actors are behind many AI-powered attacks on them, often using Artex, according to The Next Web on December 18. That report also rests on unnamed people and is tracked as us-banks-china-ai-cyberattacks."
       ],
       "pushback": [
-        { "who": "Brett Leatherman, FBI Cyber Branch", "said": "said the FBI has not directly attributed an attack on critical infrastructure to Artex, while activity on federal networks looks similar to what industry is tracking, as reported by The Next Web from a Nextgov/FCW interview.", "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" },
-        { "who": "Joe Lin, chief executive of Twenty", "said": "said the tool's speed comes at the cost of stealth and depth, as reported by The Next Web.", "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" }
+        {
+          "who": "Brett Leatherman, FBI Cyber Branch",
+          "said": "said the FBI has not directly attributed an attack on critical infrastructure to Artex, while activity on federal networks looks similar to what industry is tracking, as reported by The Next Web from a Nextgov/FCW interview.",
+          "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+        },
+        {
+          "who": "Joe Lin, chief executive of Twenty",
+          "said": "said the tool's speed comes at the cost of stealth and depth, as reported by The Next Web.",
+          "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+        }
       ],
       "sources": [
-        { "label": "Microsoft: What defenders need to know about ARTEX (November 25)", "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" },
-        { "label": "The Next Web: the New York Times report and the responses", "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt" },
-        { "label": "The Next Web: the FBI notice of December 5", "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure" },
-        { "label": "BleepingComputer: the FBI notice of December 5", "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/" },
-        { "label": "The Next Web: Microsoft's report on groups using Artex", "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers" },
-        { "label": "The Next Web: the November 24 report on the CIA, ODNI and NGA breach", "url": "https://thenextweb.com/news/cia-odni-nga-breach-artex-jay-clayton-acting-cyber-director" },
-        { "label": "BleepingComputer: the reported breach of a CIA intelligence analysis system", "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/" },
-        { "label": "BleepingComputer: CISA's warning on AI attack frameworks", "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/" },
-        { "label": "BleepingComputer: CrowdStrike on Vapor Panda's use of Artex", "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs" },
-        { "label": "The Next Web, December 10: Raskin's letter on two FBI breaches", "url": "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters" },
-        { "label": "The Next Web, December 11: the reported breach of two US Cyber Command networks", "url": "https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline" },
-        { "label": "Microsoft, December 11: guidance on AI-enabled attacks like Artex", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/" }
+        {
+          "label": "Microsoft: What defenders need to know about ARTEX (November 25)",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+        },
+        {
+          "label": "The Next Web: the New York Times report and the responses",
+          "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+        },
+        {
+          "label": "The Next Web: the FBI notice of December 5",
+          "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure"
+        },
+        {
+          "label": "BleepingComputer: the FBI notice of December 5",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+        },
+        {
+          "label": "The Next Web: Microsoft's report on groups using Artex",
+          "url": "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers"
+        },
+        {
+          "label": "The Next Web: the November 24 report on the CIA, ODNI and NGA breach",
+          "url": "https://thenextweb.com/news/cia-odni-nga-breach-artex-jay-clayton-acting-cyber-director"
+        },
+        {
+          "label": "BleepingComputer: the reported breach of a CIA intelligence analysis system",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
+        },
+        {
+          "label": "BleepingComputer: CISA's warning on AI attack frameworks",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+        },
+        {
+          "label": "BleepingComputer: CrowdStrike on Vapor Panda's use of Artex",
+          "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs"
+        },
+        {
+          "label": "The Next Web, December 10: Raskin's letter on two FBI breaches",
+          "url": "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters"
+        },
+        {
+          "label": "The Next Web, December 11: the reported breach of two US Cyber Command networks",
+          "url": "https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline"
+        },
+        {
+          "label": "Microsoft, December 11: guidance on AI-enabled attacks like Artex",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+        },
+        {
+          "label": "The Next Web, December 18: the Wall Street Journal report on banks' assessments",
+          "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
+        }
       ],
       "history": [
-        { "date": "2026-11-24", "status": "unverified", "note": "The New York Times reports a breach of an unclassified intelligence system used by the CIA and two other agencies. Unnamed sources say Artex was used and that investigators do not know who is responsible." },
-        { "date": "2026-11-25", "status": "unverified", "note": "Microsoft reports that six groups, including the China-linked Salt Typhoon and Crystal Typhoon, are using Artex. It names no US government victim." },
-        { "date": "2026-12-04", "status": "unverified", "note": "The New York Times reports that US officials believe China-linked hackers are most likely behind several breaches of government networks, including systems used by the CIA and FBI, and that Artex was used." },
-        { "date": "2026-12-05", "status": "unverified", "note": "The FBI issues a public notice on largely automated AI-driven attacks, naming Artex as one example and no victims." },
-        { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the attribution and the tool's role in these breaches rest on unnamed officials, with no formal attribution and no evidence others can inspect. The New York Times article, the FBI notice and several other reports could not be opened in this check." },
-        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No formal attribution and no technical evidence tying Artex to the agency breaches was found. Recorded earlier reports this entry had missed: the November 24 account of the CIA, ODNI and NGA breach (https://thenextweb.com/news/cia-odni-nga-breach-artex-jay-clayton-acting-cyber-director, https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/), CISA's warning of November 30 (https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/) and CrowdStrike's report on a China-linked group using Artex (https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs). These support that Artex is in use by China-linked groups and that federal agencies have been hit by such tools. The link between the two in the CIA and FBI breaches still rests on unnamed sources, so the status stays at unverified." },
-        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No on-record attribution of the agency breaches was found. Recorded BleepingComputer's report of December 6 on the FBI notice (https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/), which names no victims and attributes nothing to China. The notice itself could still not be opened. The status stays at unverified." },
-        { "date": "2026-12-11", "status": "unverified", "note": "Re-checked. Recorded The Next Web's report of December 10 (https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters): a congressman's letter puts the November breach of the FBI's National Crime Information Center on the record, but the statement that China-linked hackers used an AI tool still comes from unnamed officials quoted by the New York Times. The report names no tool and gives no technical evidence. The letter itself could not be opened. The status stays at unverified." },
-        { "date": "2026-12-11", "status": "unverified", "note": "Re-checked. Recorded The Next Web's report of December 11 (https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline) on a reported breach of two US Cyber Command networks: unnamed people said the attackers may have used a version of Artex, and one said the suspects are linked to the Chinese government. That is a further report resting on unnamed sources. The Pentagon has not confirmed an intrusion, and the report describes no technical evidence. The NBC News and Nextgov/FCW reports could not be opened. The status stays at unverified." },
-        { "date": "2026-12-13", "status": "unverified", "note": "Re-checked. Recorded Microsoft's post of December 11 (https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/), which says nation-state actors and criminals both use Artex and describes its use against ASP.NET and IIS flaws. It attributes no breach of the CIA, the FBI or any other US agency to the tool or to China-linked groups. No on-record attribution was found, so the status stays at unverified." }
+        {
+          "date": "2026-11-24",
+          "status": "unverified",
+          "note": "The New York Times reports a breach of an unclassified intelligence system used by the CIA and two other agencies. Unnamed sources say Artex was used and that investigators do not know who is responsible."
+        },
+        {
+          "date": "2026-11-25",
+          "status": "unverified",
+          "note": "Microsoft reports that six groups, including the China-linked Salt Typhoon and Crystal Typhoon, are using Artex. It names no US government victim."
+        },
+        {
+          "date": "2026-12-04",
+          "status": "unverified",
+          "note": "The New York Times reports that US officials believe China-linked hackers are most likely behind several breaches of government networks, including systems used by the CIA and FBI, and that Artex was used."
+        },
+        {
+          "date": "2026-12-05",
+          "status": "unverified",
+          "note": "The FBI issues a public notice on largely automated AI-driven attacks, naming Artex as one example and no victims."
+        },
+        {
+          "date": "2026-12-06",
+          "status": "unverified",
+          "note": "Entry added. Kept at unverified because the attribution and the tool's role in these breaches rest on unnamed officials, with no formal attribution and no evidence others can inspect. The New York Times article, the FBI notice and several other reports could not be opened in this check."
+        },
+        {
+          "date": "2026-12-07",
+          "status": "unverified",
+          "note": "Re-checked. No formal attribution and no technical evidence tying Artex to the agency breaches was found. Recorded earlier reports this entry had missed: the November 24 account of the CIA, ODNI and NGA breach (https://thenextweb.com/news/cia-odni-nga-breach-artex-jay-clayton-acting-cyber-director, https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/), CISA's warning of November 30 (https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/) and CrowdStrike's report on a China-linked group using Artex (https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs). These support that Artex is in use by China-linked groups and that federal agencies have been hit by such tools. The link between the two in the CIA and FBI breaches still rests on unnamed sources, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-07",
+          "status": "unverified",
+          "note": "Re-checked. No on-record attribution of the agency breaches was found. Recorded BleepingComputer's report of December 6 on the FBI notice (https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/), which names no victims and attributes nothing to China. The notice itself could still not be opened. The status stays at unverified."
+        },
+        {
+          "date": "2026-12-11",
+          "status": "unverified",
+          "note": "Re-checked. Recorded The Next Web's report of December 10 (https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters): a congressman's letter puts the November breach of the FBI's National Crime Information Center on the record, but the statement that China-linked hackers used an AI tool still comes from unnamed officials quoted by the New York Times. The report names no tool and gives no technical evidence. The letter itself could not be opened. The status stays at unverified."
+        },
+        {
+          "date": "2026-12-11",
+          "status": "unverified",
+          "note": "Re-checked. Recorded The Next Web's report of December 11 (https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline) on a reported breach of two US Cyber Command networks: unnamed people said the attackers may have used a version of Artex, and one said the suspects are linked to the Chinese government. That is a further report resting on unnamed sources. The Pentagon has not confirmed an intrusion, and the report describes no technical evidence. The NBC News and Nextgov/FCW reports could not be opened. The status stays at unverified."
+        },
+        {
+          "date": "2026-12-13",
+          "status": "unverified",
+          "note": "Re-checked. Recorded Microsoft's post of December 11 (https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/), which says nation-state actors and criminals both use Artex and describes its use against ASP.NET and IIS flaws. It attributes no breach of the CIA, the FBI or any other US agency to the tool or to China-linked groups. No on-record attribution was found, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-18",
+          "status": "unverified",
+          "note": "Re-checked. Recorded The Next Web's report of December 18 (https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj) on banks' internal assessments, tracked separately as us-banks-china-ai-cyberattacks. It rests on unnamed people and adds no on-record attribution and no technical evidence about the agency breaches. The status stays at unverified."
+        }
       ]
     },
     {
