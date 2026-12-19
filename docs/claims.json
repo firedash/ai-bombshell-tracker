@@ -2,6 +2,69 @@
   "updated": "2026-12-19",
   "claims": [
     {
+      "id": "astra-shredded-documents-reconstruction",
+      "title": "OpenAI's GPT-6.3 Astra pieced shredded documents back together, including Epstein papers the FBI recovered",
+      "claim": "A Stanford student says OpenAI's GPT-6.3 Astra rebuilt four documents he had shredded from one overhead photo in about 20 minutes, and then turned 109 pages of FBI photos of shredded paper from Jeffrey Epstein's island into 182 reconstructed panels.",
+      "who": "Thijs Simonian, a Stanford student",
+      "date": "2026-12-15",
+      "topic": "Models",
+      "status": "unverified",
+      "verdict": "The demo and the Epstein reconstructions are one person's own account, and Fortune reports that nobody has independently repeated the test under controlled conditions. The reconstructed panels are reported to be public, which would support under review, but this tracker could not open them, the demo post or CBS News' report, so it chose the more cautious status. Still missing: a reading of the published panels, a controlled repeat by a named outside party, and a check of the panels against the source photos.",
+      "caveats": [
+        "This tracker read the claim only through Fortune. Simonian's posts on X, the JShred pages on Jmail and CBS News' report are on hosts it could not open.",
+        "The demo, posted on December 15, shows four documents Simonian shredded himself: a sample Social Security card, a W-9 form, an invoice and a photo of a dog. He said the model worked from one overhead photo in about 20 minutes, Fortune reported.",
+        "Simonian told Fortune the footage \"is completely real; no generative models (like AI-generated video) were used to create it.\" By his account as reported, an AI model wrote the code that animates the pieces sliding into place.",
+        "He laid the shreds out by hand first. Fortune reports he did not sort them, flattened crumpled ones, and spent about 90 minutes arranging them on a plexiglass table.",
+        "The test used a P-4 cross-cut shredder. Simonian has not tested finer grades, and his remarks on them, as reported, are guesses.",
+        "The Epstein work, published as JShred on the Jmail archive, covers paper the FBI found shredded on Epstein's island in 2019. Most of what was recovered is mundane, such as household records, receipts and staffing lists, according to Fortune.",
+        "CBS News reported the Epstein results on December 18. Its reporter had earlier tried and failed to reassemble the pages by hand and with other AI models, Fortune said. That is a comparison of attempts, not a check that the 182 panels are correct.",
+        "Simonian's X profile lists an earlier stint on OpenAI's robotics team, Fortune reported. Its article does not report any comment from OpenAI.",
+        "Fortune compares the demo with DARPA's 2011 Shredder Challenge, where the winning team needed 33 days to rebuild more than 10,000 shreds. The demo covered four pages, so the two are not directly comparable."
+      ],
+      "pushback": [
+        {
+          "who": "An Italian tech blog, Pasquale Pillitteri's",
+          "said": "went through the demo video frame by frame and found holes, notches along the strip edges and broken or misaligned letters in the output, as reported by Fortune. Simonian's post had said the documents were \"recovered perfectly\". The blog post itself was not opened by this tracker.",
+          "url": "https://fortune.com/2026/12/18/openai-astra-shredded-documents-avengers-doomsday-ai-backlash/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Fortune, December 18: account of the demo, the Epstein reconstructions, CBS News' report and the blog's analysis",
+          "url": "https://fortune.com/2026/12/18/openai-astra-shredded-documents-avengers-doomsday-ai-backlash/"
+        },
+        {
+          "label": "Thijs Simonian on X, December 15: the demo post (not opened by this tracker)",
+          "url": "https://x.com/thijs/status/2132926162313920640"
+        },
+        {
+          "label": "CBS News, December 18: AI reconstructs shredded Epstein files (not opened by this tracker)",
+          "url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/"
+        },
+        {
+          "label": "Pasquale Pillitteri's blog: frame-by-frame look at the demo video (not opened by this tracker)",
+          "url": "https://pasqualepillitteri.it/en/news/43108/gpt-6-3-astra-shredded-documents-unverified-test"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "unverified",
+          "note": "Simonian posts a video on X showing GPT-6.3 Astra rebuilding four documents he had shredded himself. Fortune reports the post passed 53 million views."
+        },
+        {
+          "date": "2026-12-18",
+          "status": "unverified",
+          "note": "CBS News reports that Simonian used the model to turn 109 pages of FBI photos of shredded Epstein papers into 182 reconstructed panels, published as JShred on Jmail, by Fortune's account."
+        },
+        {
+          "date": "2026-12-19",
+          "status": "unverified",
+          "note": "Entry added, with the earlier dates above taken from Fortune's report (https://fortune.com/2026/12/18/openai-astra-shredded-documents-avengers-doomsday-ai-backlash/). Set to unverified, the more cautious choice: the results are Simonian's own, Fortune reports no independent controlled repeat, and this tracker could not open the demo post, the published panels or CBS News' report. A blog's frame-by-frame look found flaws in the demo output, as reported by Fortune, which bears on the words \"recovered perfectly\" and not on whether the method works."
+        }
+      ]
+    },
+    {
       "id": "openai-dynamic-weird-machine-nginx-exploit",
       "title": "OpenAI's GPT-6 Cyber made a failing NGINX exploit work every time by adapting it mid-attack",
       "claim": "OpenAI says its GPT-6 Cyber model, steering an exploit for an NGINX flaw while it ran, reached code execution in every test run under conditions where a fixed, pre-written exploit failed every time.",
@@ -176,7 +239,8 @@
         "It is not established whether this algorithm uses the same mathematics as the undisclosed findings of Anthropic and OpenAI, The Hacker News reported. Those are tracked as labs-classical-crypto-weaknesses, and the rumour about 256-bit curves as ecc-256-broken.",
         "This tracker read the claim through the author's repository and The Hacker News. The paper's own page, and reports by The Block and Crypto Briefing, are on hosts it could not open.",
         "Chris Peikert, a cryptography professor at the University of Michigan, told the Financial Times the result is \"Not yet a practical attack\" and called it \"extremely strong\" in theory, The Next Web reported on December 18. That is an expert's assessment as relayed by a news report. The Next Web does not say he checked the proofs, and says no independent verification is reported.",
-        "The Next Web says Zhang ran OpenAI's GPT-6.3 Astra through Codex with 32 subagents. It reports, on Zhang's account, that OpenAI banned his account on the morning of December 15, and says OpenAI has not publicly explained the ban. The Next Web says it has not independently verified his results."
+        "The Next Web says Zhang ran OpenAI's GPT-6.3 Astra through Codex with 32 subagents. It reports, on Zhang's account, that OpenAI banned his account on the morning of December 15, and says OpenAI has not publicly explained the ban. The Next Web says it has not independently verified his results.",
+        "A review posted on the repository on December 19, signed \"Wang, Ying\" with no affiliation given, says the Lean package for the sharper bound is conditional: \"The Schedule fields are hypotheses, not conclusions derived by Lean.\" It also says a constant in the bound is never estimated, so the bound gives no prediction at real key sizes. The review says it does not judge whether the algorithm is correct."
       ],
       "pushback": [],
       "sources": [
@@ -223,6 +287,10 @@
         {
           "label": "Financial Times: report carrying Chris Peikert's comment and OpenAI's statement (not opened by this tracker)",
           "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23"
+        },
+        {
+          "label": "GitHub issue 10, December 19: a review of the paper's evidence status and cost reporting",
+          "url": "https://github.com/kzoacn/math/issues/10"
         }
       ],
       "history": [
@@ -255,6 +323,11 @@
           "date": "2026-12-19",
           "status": "review",
           "note": "Re-checked. The repository's issue list (https://github.com/kzoacn/math/issues) shows five open issues, the newest from December 17, and none reports a new error in the proofs. No check by a named cryptographer, no published error and no withdrawal was found. The status stays at under review."
+        },
+        {
+          "date": "2026-12-19",
+          "status": "review",
+          "note": "Re-checked again. A new issue on the repository (https://github.com/kzoacn/math/issues/10), signed \"Wang, Ying\" with no affiliation given, reviews how the paper reports its evidence. It reports no error, and says its points are not claims of error. It notes that the Lean package for the sharper bound takes key steps as hypotheses, that the work awaits independent review, and that an unestimated constant means the bound predicts nothing at real key sizes. No reply from Zhang was visible. This is not a confirmation and not a specific objection to the proofs. No check by a named cryptographer and no withdrawal was found. The status stays at under review."
         }
       ]
     },
