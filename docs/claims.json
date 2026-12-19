@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "claims": [
+    {
+      "id": "openai-dynamic-weird-machine-nginx-exploit",
+      "title": "OpenAI's GPT-6 Cyber made a failing NGINX exploit work every time by adapting it mid-attack",
+      "claim": "OpenAI says its GPT-6 Cyber model, steering an exploit for an NGINX flaw while it ran, reached code execution in every test run under conditions where a fixed, pre-written exploit failed every time.",
+      "who": "OpenAI",
+      "date": "2026-12-15",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "OpenAI's word only. Its post gives no number of runs and publishes no exploit code, logs or test setup, so nobody outside can repeat the comparison. The test covers one flaw on one test server. Still missing: the run counts and a test harness others can use, and a named outside party repeating the result.",
+      "caveats": [
+        "OpenAI's post says: \"GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed.\" It calls the approach \"dynamic weird machine programming\".",
+        "The comparison it describes is on its own Rocky Linux test server under heavy load: the hardcoded exploit \"stopped in every run we observed\", and the model-driven one reached code execution \"in every run under the same conditions\". The post does not say how many runs that was.",
+        "The model was given a way to read the target's memory, which comes from the flaw itself, and a local copy of the NGINX source code, the post says. OpenAI says it was not told the operating system ahead of time.",
+        "The model did not find the flaw in this test. OpenAI says the Japanese firm Ikotas Labs found it using Codex and shared it with a working exploit and proposed fixes.",
+        "OpenAI says the flaw is tracked as CVE-2026-123007 and that F5 fixed it in NGINX Open Source 1.31.9 and 1.30.7. This tracker did not open F5's advisory.",
+        "No exploit code, logs or harness are published. The post says OpenAI \"may release open-source skills or test harnesses\".",
+        "The Hacker News summarised the post in its December 17 roundup, quoting OpenAI only. CSO Online also reported it, on a host this tracker could not open.",
+        "The broader statement in the post, that this can change how exploitable a flaw is in practice, is OpenAI's inference from this one test."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "OpenAI, December 15: Dynamic weird machine programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+        },
+        {
+          "label": "The Hacker News, December 17: weekly roundup, with an item on OpenAI's post",
+          "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+        },
+        {
+          "label": "CSO Online: OpenAI demonstrates AI technique that adapts exploits during execution (not opened by this tracker)",
+          "url": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "status": "unverified",
+          "note": "OpenAI publishes a post saying GPT-6 Cyber, adjusting an exploit for an NGINX flaw while it ran, reached code execution in every trial where a fixed exploit failed."
+        },
+        {
+          "date": "2026-12-19",
+          "status": "unverified",
+          "note": "Entry added, with the earlier date above taken from OpenAI's post. Set to unverified: the result is OpenAI's own account (https://openai.com/index/dynamic-weird-machine-programming/), with no run count and no code, logs or harness published, and The Hacker News' summary (https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) quotes only OpenAI. CSO Online's report is on a host this tracker could not open. No outside replication and no specific objection by a named expert was read."
+        }
+      ]
+    },
     {
       "id": "us-banks-china-ai-cyberattacks",
       "title": "Big US banks believe China and other states are behind many AI-powered attacks on them",
@@ -96,6 +143,11 @@
           "date": "2026-12-18",
           "status": "review",
           "note": "Entry added, with the earlier date above reconstructed from the sources. Set to under review: the manuscripts and a Lean proof are public (https://github.com/openai/math/blob/main/history.md, https://github.com/openai/math/blob/main/lean/docs/385.md), but OpenAI's notes say the Lean proof differs from the paper's proof and leaves the other three papers' main results unformalised, and they name no outside reviewer. Reports of a named mathematician's check of the Lean proof exist only on hosts this tracker could not open, so no independent confirmation is recorded. No published specific objection and no withdrawal was found."
+        },
+        {
+          "date": "2026-12-19",
+          "status": "review",
+          "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows no entry after December 14 and no correction or withdrawal for these papers, and its Lean notes (https://github.com/openai/math/blob/main/lean/docs/385.md) still name no outside reviewer. Search results again point to reports that a named outside mathematician re-ran the Lean proof, but every page carrying that account, and Quanta Magazine, is on a host this tracker could not open, and no public record of the check was found in a place it could read. No published specific objection was found. The status stays at under review."
         }
       ]
     },
@@ -198,6 +250,11 @@
           "date": "2026-12-18",
           "status": "review",
           "note": "Re-checked. The Next Web's report of December 18 (https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang) relays a comment by the cryptographer Chris Peikert to the Financial Times: not yet a practical attack, but extremely strong in theory. As reported, that is an assessment and not a check of the proofs, and the report says no independent verification exists. The Financial Times article was not opened. No published error and no withdrawal was found. The status stays at under review."
+        },
+        {
+          "date": "2026-12-19",
+          "status": "review",
+          "note": "Re-checked. The repository's issue list (https://github.com/kzoacn/math/issues) shows five open issues, the newest from December 17, and none reports a new error in the proofs. No check by a named cryptographer, no published error and no withdrawal was found. The status stays at under review."
         }
       ]
     },
@@ -369,6 +426,10 @@
         {
           "label": "The Next Web, December 16: Google limits its Gemini Titanium hacking model to vetted defenders",
           "url": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon"
+        },
+        {
+          "label": "The Hacker News, December 17: weekly roundup, with an item on Gemini Titanium",
+          "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
         }
       ],
       "history": [
@@ -381,6 +442,11 @@
           "date": "2026-12-17",
           "status": "unverified",
           "note": "Entry added. Kept at unverified because every figure is Google's own or comes from Wiz, which Google owns, and the reports opened (https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/ and https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon) name no flaw, no outside researcher and no published technical report. Google's announcement is on a host this tracker could not open. No specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-19",
+          "status": "unverified",
+          "note": "Re-checked. The Hacker News' roundup of December 17 (https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) repeats Google's account and quotes Raluca Ada Popa of Google DeepMind on the model's design. It names no flaw and no outside researcher. Nothing new that others can check, so the status stays at unverified."
         }
       ]
     },
@@ -2261,7 +2327,9 @@
         "The NSA said on December 8, in a statement given to Axios, that it \"is not slowing down advances in technology, contrary to reports\", and that foreign intelligence services are targeting US AI labs, The Next Web reported on December 9. The statement does not say whether the agency asked the labs to pause cryptography research, and it describes no finding. The Financial Times reported, citing people familiar with the matter, that the NSA asked OpenAI and Anthropic to pause that research, according to the same account. This tracker did not open the Axios or Financial Times reports.",
         "Dozens of cybersecurity experts signed a letter dated December 11 criticising the labs' limits on cryptography research with their models, Scientific American reported. The letter objects to the restrictions, not to the finding, and the report describes no algorithm, method or outside check. This tracker could not open the letter itself.",
         "The Next Web reported on December 14 that more than 280 cryptographers have now signed the letter, among them Martin Hellman, Joan Daemen, Vincent Rijmen, Bruce Schneier and Phil Zimmermann. It also relays an Axios report that the findings have had little independent peer review. This tracker did not open the Axios report.",
-        "A public paper by Kaiyi Zhang, released December 15 and written mostly by OpenAI Codex, claims a subexponential classical algorithm for the elliptic curve discrete logarithm problem. It is tracked as zhang-codex-ecdlp-subexponential. The Hacker News reported on December 17 that it is not established whether the labs' private findings and Zhang's algorithm describe the same mathematics. A separate public paper is not a check of the labs' findings."
+        "A public paper by Kaiyi Zhang, released December 15 and written mostly by OpenAI Codex, claims a subexponential classical algorithm for the elliptic curve discrete logarithm problem. It is tracked as zhang-codex-ecdlp-subexponential. The Hacker News reported on December 17 that it is not established whether the labs' private findings and Zhang's algorithm describe the same mathematics. A separate public paper is not a check of the labs' findings.",
+        "Mark Russinovich, chief technology officer of Microsoft's Azure, said as Microsoft brought its post-quantum target forward to the end of 2027: \"Do we know about some flaw that AI has discovered in classical cryptography that says it's broken? No\", The Next Web reported on December 18. He said Microsoft fears AI could find a critical weakness before quantum computers can. That is one company saying it knows of no break, not a check of the labs' findings.",
+        "Steve Schmidt, Amazon's chief security officer, wrote on LinkedIn that \"AI is changing the way the fundamental mathematics of encryption is understood\", according to the same report. He describes no finding. This tracker did not open his post."
       ],
       "pushback": [
         { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
@@ -2292,7 +2360,8 @@
         { "label": "Open letter of December 11 on AI and cryptography research (not opened by this tracker)", "url": "https://cryptography-letter.ai/" },
         { "label": "Fortune, December 13: NATO's response and outside experts on what has and has not been shown", "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/" },
         { "label": "The Next Web, December 14: more than 280 cryptographers sign the letter against the labs' research limits", "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits" },
-        { "label": "The Hacker News, December 17: a public AI-written elliptic curve algorithm, and how it relates to the labs' findings", "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html" }
+        { "label": "The Hacker News, December 17: a public AI-written elliptic curve algorithm, and how it relates to the labs' findings", "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html" },
+        { "label": "The Next Web, December 18: Microsoft moves its post-quantum encryption deadline forward to 2027", "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking" }
       ],
       "history": [
         { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
@@ -2309,7 +2378,8 @@
         { "date": "2026-12-12", "status": "unverified", "note": "Re-checked. Recorded Scientific American's report of December 11 (https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) that dozens of cybersecurity experts, Bruce Schneier among them, signed a letter saying limits on cryptography research with the labs' models can hand attackers an advantage. The letter is about the restrictions and adds no evidence about what was found. A second Scientific American piece of the same day (https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/) describes the finding only as reported, and names no attack or paper. No algorithm, method or outside check has been published, so the status stays at unverified." },
         { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. Fortune reported on December 13 (https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/) that NATO's secretary general called the labs' announcements an extra impetus to stay ahead, and quoted Eli Ben-Sasson of StarkWare and Phil Kwok of EasyA saying that no working attack on everyday encryption has been shown. The report names no affected algorithm and cites no published method or outside check, so the status stays at unverified." },
         { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. The Next Web reported on December 14 (https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits) that more than 280 cryptographers, including Martin Hellman, Joan Daemen and Vincent Rijmen, have signed the December 11 letter asking the labs to lift their limits on cryptography research, and it quotes Nicky Mouha of KeyCryptic saying the responsibility is on the labs to make their results public. The letter is about access, not about whether the finding is right. The report relays Axios as saying the findings have had little independent peer review. No algorithm, method or outside check has been published, so the status stays at unverified." },
-        { "date": "2026-12-17", "status": "unverified", "note": "Re-checked. Recorded a public paper by Kaiyi Zhang, tracked as zhang-codex-ecdlp-subexponential, that claims a classical elliptic curve algorithm built largely by OpenAI Codex. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) says it is not established whether this is the mathematics the labs found. The labs have still named no algorithm and published no method, and no outside check of their findings was found, so the status stays at unverified." }
+        { "date": "2026-12-17", "status": "unverified", "note": "Re-checked. Recorded a public paper by Kaiyi Zhang, tracked as zhang-codex-ecdlp-subexponential, that claims a classical elliptic curve algorithm built largely by OpenAI Codex. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) says it is not established whether this is the mathematics the labs found. The labs have still named no algorithm and published no method, and no outside check of their findings was found, so the status stays at unverified." },
+        { "date": "2026-12-19", "status": "unverified", "note": "Re-checked. The Next Web reported on December 18 (https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking) that Microsoft now aims to protect its critical products with post-quantum encryption by the end of 2027, not 2029, and that Mark Russinovich of Azure said Microsoft knows of no flaw found by AI that breaks classical cryptography. Companies moving their deadlines shows they take the labs' statement seriously; it is not evidence of what was found. The Bloomberg and Reuters reports behind the account and Russinovich's blog post were not opened. The labs have still named no algorithm and published no method, so the status stays at unverified." }
       ]
     },
     {
@@ -2376,7 +2446,8 @@
         "Kaiyi Zhang of Tsinghua University released a mostly AI-written paper on December 15 claiming a subexponential classical algorithm for the elliptic curve discrete logarithm problem, tracked as zhang-codex-ecdlp-subexponential. By his rough estimate it needs about 2^151 operations on a 256-bit curve, against about 2^128 for the best existing attack, The Hacker News reported. So it does not show that 256-bit curves are broken, and it is not yet independently checked.",
         "Whether the labs' private findings and Zhang's algorithm describe the same mathematics is not established, The Hacker News reported on December 17.",
         "Justin Drake, an Ethereum Foundation researcher, said in a webinar that a seven-person Foundation team had found a \"much more devastating\" attack on elliptic curve cryptography that is not yet published, The Hacker News reported, adding that it reviewed the recording's automatic transcript. Nothing about that attack has been published for others to check, and the report names no curve.",
-        "The Ethereum Foundation warned on December 6 that BN254, a curve used by some privacy applications, should be treated as insecure even against ordinary computers, and said ordinary wallets and Ethereum itself are not affected, according to The Hacker News. BN254 is not P-256 or Curve25519. This tracker did not open the Foundation's warning."
+        "The Ethereum Foundation warned on December 6 that BN254, a curve used by some privacy applications, should be treated as insecure even against ordinary computers, and said ordinary wallets and Ethereum itself are not affected, according to The Hacker News. BN254 is not P-256 or Curve25519. This tracker did not open the Foundation's warning.",
+        "Mark Russinovich, chief technology officer of Microsoft's Azure, said on the record that Microsoft does not know of a flaw found by AI that breaks classical cryptography: \"So we don't want people to walk away and go, 'It's broken'\", The Next Web reported on December 18. He named no algorithm."
       ],
       "pushback": [],
       "sources": [
@@ -2396,7 +2467,8 @@
         { "label": "BleepingComputer, December 8: the New York Times report on an elliptic curve weakness, and Anthropic's ban", "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/" },
         { "label": "TechCrunch, December 8: Anthropic's ban and the New York Times report", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" },
         { "label": "The New York Times, December 7: report on the labs' finding (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" },
-        { "label": "The Hacker News, December 17: Zhang's public algorithm, the Ethereum Foundation's warnings and Drake's remarks", "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html" }
+        { "label": "The Hacker News, December 17: Zhang's public algorithm, the Ethereum Foundation's warnings and Drake's remarks", "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html" },
+        { "label": "The Next Web, December 18: Microsoft moves its post-quantum encryption deadline forward to 2027", "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking" }
       ],
       "history": [
         { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." },
@@ -2405,7 +2477,8 @@
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Anthropic and OpenAI said on December 5 that they found weaknesses in some cryptography in use (https://www.anthropic.com/news/joint-statement-cryptography), but named no algorithm, so this does not confirm a break of 256-bit curves. Recorded Google's plan to stop trusting P-256 certificate authority keys in Chrome from March 15, 2027 (https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/); the report does not say the plan follows from a break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." },
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Axios reported on December 6, citing unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, according to The Next Web's account (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios). The report names no algorithm and its sources are anonymous, so it does not settle whether 256-bit curves are affected. The status stays at unverified." },
         { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/): unnamed sources say the labs' finding is a mathematical attack on elliptic curve cryptography that needs no quantum computer, found by Anthropic in October and largely replicated by OpenAI in November. No curve is named and one source said only a weaker variant is affected. Anonymous sources are not enough to change a status, and no method, paper or outside check has been published, so the status stays at unverified. The Times report itself could not be opened." },
-        { "date": "2026-12-17", "status": "unverified", "note": "Re-checked. Recorded a public, mostly AI-written paper by Kaiyi Zhang claiming a subexponential classical algorithm for elliptic curve discrete logarithms, now tracked as zhang-codex-ecdlp-subexponential. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) reports his own rough estimate of about 2^151 operations on a 256-bit curve, slower than the roughly 2^128 of existing attacks, with no key recovered. Also recorded, from the same report, Justin Drake's remark that an Ethereum Foundation team has an unpublished and \"much more devastating\" attack, and the Foundation's December 6 warning about the BN254 curve. None of this is a published, checkable break of P-256 or Curve25519, and an unpublished attack described in a webinar is one party's word. The status stays at unverified." }
+        { "date": "2026-12-17", "status": "unverified", "note": "Re-checked. Recorded a public, mostly AI-written paper by Kaiyi Zhang claiming a subexponential classical algorithm for elliptic curve discrete logarithms, now tracked as zhang-codex-ecdlp-subexponential. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) reports his own rough estimate of about 2^151 operations on a 256-bit curve, slower than the roughly 2^128 of existing attacks, with no key recovered. Also recorded, from the same report, Justin Drake's remark that an Ethereum Foundation team has an unpublished and \"much more devastating\" attack, and the Foundation's December 6 warning about the BN254 curve. None of this is a published, checkable break of P-256 or Curve25519, and an unpublished attack described in a webinar is one party's word. The status stays at unverified." },
+        { "date": "2026-12-19", "status": "unverified", "note": "Re-checked. Recorded a statement by Mark Russinovich of Microsoft's Azure, as reported by The Next Web on December 18 (https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking), that Microsoft knows of no flaw found by AI that breaks classical cryptography. That is one company's statement, not a published check, and it names no curve. Still no public demonstration, so the status stays at unverified." }
       ]
     },
     {
