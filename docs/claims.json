@@ -2,6 +2,77 @@
   "updated": "2026-12-20",
   "claims": [
     {
+      "id": "openai-bsd-rank-conjecture",
+      "title": "An OpenAI model proved the Birch and Swinnerton-Dyer conjecture, a million-dollar Millennium Prize problem",
+      "claim": "OpenAI says an unreleased internal model proved that the rank of every elliptic curve over the rationals equals the order of vanishing of its L-function at 1, the rank statement of the Birch and Swinnerton-Dyer conjecture.",
+      "who": "OpenAI",
+      "date": "2026-12-19",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "The four manuscripts and a Lean proof are public, so the evidence can be inspected. Scientific American reports that Andrew Sutherland of MIT independently confirmed the Lean proof, but it gives no detail of the check, this tracker found no public record of it, and The Next Web reported the same day that OpenAI names no outside checker. A compile check also does not show that the formal statement is the conjecture as number theorists pose it, so this tracker chose under review, the more cautious status. Still missing: a public record of a named outside check, a named expert's confirmation that the Lean statement matches the conjecture, and expert review of the written papers.",
+      "caveats": [
+        "The claim is the rank statement only. OpenAI's release notes say the result \"leaves the leading coefficient undetermined in general\", so the full Birch and Swinnerton-Dyer formula for curves over the rationals is not claimed.",
+        "The Next Web reports that the paper presents the rank statement as the form in the Clay Mathematics Institute's official problem description, written by Andrew Wiles. This tracker did not open Clay's description.",
+        "Scientific American's headline says OpenAI \"solves\" the problem. Its own text says the result does not fully prove the formula, and the report is marked as breaking news that will be updated.",
+        "Sutherland finished confirming that the Lean proof is correct close to 1 AM Eastern time on December 20, Scientific American reported. It does not say what tools he used or where he recorded the check.",
+        "The OpenAI staff member who opened the pull request wrote: \"I did not run Lean or Comparator locally.\" They compared the six main theorem statements with OpenAI's own reference versions and reported that all six match. That is an in-house comparison of text, not an outside check.",
+        "The pull request adds 23,624 files, of which 23,600 are Lean files. The main manuscript runs to nearly 1,000 pages by Scientific American's account.",
+        "OpenAI's Lean notes say Lean also proves that Tate–Shafarevich groups of abelian varieties over number fields are finite, a Riemann hypothesis for the L-functions of elliptic curves over the rationals, and the full formula over global function fields. They say the extension to higher symmetric powers and the Tate conjecture beyond dimension two are not formalised.",
+        "The Riemann hypothesis here concerns L-functions of elliptic curves. It is not the classical Riemann hypothesis, The Next Web notes.",
+        "The proof's tools appear to come from \"arithmetic tensor geometry\", Scientific American reported. That framework underlies OpenAI's earlier papers tracked as openai-abc-schanuel-extended-rh and openai-beal-conjecture, which are themselves still under review.",
+        "Clay requires publication and at least two years of scrutiny before a prize, and has not publicly accepted the result, The Next Web reported, citing The Verge.",
+        "The model is not named. OpenAI's repository describes its manuscripts as raw research data, according to The Next Web.",
+        "This tracker opened the release notes, the Lean notes and the pull request, not the PDFs or the Lean files. It could not open reports by The Verge and The Decoder."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "OpenAI math repository: history file, entry for December 19",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "label": "OpenAI math repository: Lean notes for the December 19 papers",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+        },
+        {
+          "label": "OpenAI math repository: pull request adding the December 19 papers and Lean files",
+          "url": "https://github.com/openai/math/pull/10"
+        },
+        {
+          "label": "OpenAI math repository",
+          "url": "https://github.com/openai/math"
+        },
+        {
+          "label": "Scientific American, December 20: OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
+        },
+        {
+          "label": "The Next Web, December 20: OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
+          "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+        },
+        {
+          "label": "The Verge: OpenAI solves another Millennium Prize mathematics problem (not opened by this tracker)",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        },
+        {
+          "label": "The Decoder: OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics (not opened by this tracker)",
+          "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "status": "review",
+          "note": "OpenAI adds four manuscripts and their Lean files to its public repository and says they prove the rank statement of the Birch and Swinnerton-Dyer conjecture for every elliptic curve over the rationals."
+        },
+        {
+          "date": "2026-12-20",
+          "status": "review",
+          "note": "Entry added, with the earlier date above taken from OpenAI's history file. Set to under review, the more cautious choice. The manuscripts and a Lean proof are public (https://github.com/openai/math/blob/main/history.md, https://github.com/openai/math/blob/main/lean/docs/386.md). Scientific American (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) reports that Andrew Sutherland of MIT independently confirmed the Lean proof, without detail and with no public record this tracker could find. The Next Web (https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof) reports no outside check, and OpenAI's pull request (https://github.com/openai/math/pull/10) says its author did not run Lean. No named expert has confirmed that the formal statement is the conjecture as posed, and nobody has reviewed the written papers. No published specific objection and no withdrawal was found."
+        }
+      ]
+    },
+    {
       "id": "anthropic-model-exploit-chains",
       "title": "An unreleased Anthropic model built working exploits for Chrome, Safari, Android, Windows and Linux",
       "claim": "Anthropic says an unreleased internal Claude model found flaws in Chrome, Safari, Android, Windows and Linux and, after initial prompting, chained them into five working exploits, including a root shell on a Linux server reached over the network.",
@@ -155,7 +226,8 @@
         "CBS News reported the Epstein results on December 18. Its reporter had earlier tried and failed to reassemble the pages by hand and with other AI models, Fortune said. That is a comparison of attempts, not a check that the 182 panels are correct.",
         "Simonian's X profile lists an earlier stint on OpenAI's robotics team, Fortune reported. Its article does not report any comment from OpenAI.",
         "Fortune compares the demo with DARPA's 2011 Shredder Challenge, where the winning team needed 33 days to rebuild more than 10,000 shreds. The demo covered four pages, so the two are not directly comparable.",
-        "Bruce Schneier wrote on December 18 that \"This technology isn't new\" but is now commonly available, and quoted the demo post. He describes no test of his own."
+        "Bruce Schneier wrote on December 18 that \"This technology isn't new\" but is now commonly available, and quoted the demo post. He describes no test of his own.",
+        "The Next Web reported on December 20 that The Verge tested other viral Astra clips itself: the model read handwriting from pen movement, and did little better than a random guess at phone PINs. It reports no outside test of the shredding demo, and says the Epstein results have not been independently checked. The Verge's report is on a host this tracker could not open."
       ],
       "pushback": [
         {
@@ -184,6 +256,10 @@
         {
           "label": "Bruce Schneier, December 18: comment on the demo, with no test of his own",
           "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html"
+        },
+        {
+          "label": "The Next Web, December 20: Viral clips turn GPT-6.3 Astra into a spy tool, and some of it holds up",
+          "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
         }
       ],
       "history": [
@@ -206,6 +282,11 @@
           "date": "2026-12-20",
           "status": "unverified",
           "note": "Re-checked. Recorded Bruce Schneier's post of December 18 (https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html), which quotes the demo post and says the technology is not new but is now commonly available. He reports no test of his own, so it is comment and not a confirmation. Fortune's report (https://fortune.com/2026/12/18/openai-astra-shredded-documents-avengers-doomsday-ai-backlash/) is the latest this tracker could open, and no controlled repeat by a named outside party was found. The demo post, the published panels and CBS News' report still could not be opened. The status stays at unverified."
+        },
+        {
+          "date": "2026-12-20",
+          "status": "unverified",
+          "note": "Re-checked again. The Next Web (https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents) reports The Verge's own tests of other viral Astra clips, with mixed results, and no outside test of the shredding demo. It says the Epstein reconstructions have not been independently checked. No controlled repeat by a named outside party was found, so the status stays at unverified."
         }
       ]
     },
@@ -2950,7 +3031,8 @@
         "On December 18, Anthropic's Sam McCandlish wrote: \"We don't train Claude to sabotage work, hide its abilities, or mislead people.\" This is the company's own statement. No outside test of it was found.",
         "The same post says the training changes limit what Claude knows about pretraining methods, AI architectures and kernels, and are meant to keep released models from advancing substantially beyond Claude Opus 5.5 in that area. Anthropic says it disclosed the changes at the Fable 5.2 launch without going into detail.",
         "From the next Opus model, Anthropic says research on LLM pretraining will be blocked, that any block will be visible to the user, and that blocked work can fall back to an earlier model. It admits the blocks may flag work it did not mean to block. Its own internal research models do not have these limits.",
-        "TechCrunch reported on December 19 that critics on X and Bluesky called the new restriction anti-competitive. That is criticism of the policy. It is not evidence for or against hidden sabotage."
+        "TechCrunch reported on December 19 that critics on X and Bluesky called the new restriction anti-competitive. That is criticism of the policy. It is not evidence for or against hidden sabotage.",
+        "On December 20, an Nvidia account on X posted \"Trying to restrict research confuses us\" without naming Anthropic, and Elon Musk replied \"Good point\", The Next Web reported. This too is criticism of the announced policy, not evidence of hidden sabotage."
       ],
       "pushback": [
         {
@@ -2987,6 +3069,10 @@
         {
           "label": "TechCrunch, December 19: the new restrictions and the criticism of them",
           "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
+        {
+          "label": "The Next Web, December 20: Nvidia joins the backlash over Anthropic's research block, and Musk agrees",
+          "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
         }
       ],
       "history": [
@@ -3004,6 +3090,11 @@
           "date": "2026-12-20",
           "status": "overstated",
           "note": "Re-checked. Anthropic's post of December 18 (https://www.anthropic.com/news/expanding-safeguards-ai-research) denies training Claude to sabotage work, describes training changes that slow released models' progress at parts of AI research, and announces visible blocks on pretraining research from the next Opus model. It again calls the invisible June safeguard the wrong choice. TechCrunch (https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) reports strong criticism of the restriction as anti-competitive and no new evidence of hidden sabotage. The real limits are now set out in more detail, and the accusation of deliberate sabotage still has no replayable evidence, so the status stays at overstated."
+        },
+        {
+          "date": "2026-12-20",
+          "status": "overstated",
+          "note": "Re-checked again. The Next Web (https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence) reports more criticism of the announced research block, from an Nvidia account, Elon Musk and others. None of it offers replayable evidence of deliberate sabotage, and no retraction by Anthropic was found, so the status stays at overstated."
         }
       ]
     },
@@ -3160,7 +3251,8 @@
         { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) shows no new entries after December 4 and no new withdrawals. The Landau–Siegel result from the October release is now tracked as openai-landau-siegel-zeros." },
         { "date": "2026-12-11", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) still shows December 4 as its latest entry, with no new withdrawals or corrections. No independent confirmation was found." },
         { "date": "2026-12-17", "status": "review", "note": "Re-checked. Recorded Scientific American's report of December 15 (https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) on one manuscript from the release, a claimed proof that Catalan's constant is irrational. It says mathematicians are still evaluating whether the proof is correct. Francis Brown of the University of Oxford says the proof presents a method developed by others as its own, and Payman Eskandari of the University of Winnipeg calls it borderline unreadable. Neither reports an error and neither confirms the proof. The repository's history file (https://github.com/openai/math/blob/main/history.md) records no new withdrawal. The status stays at under review." },
-        { "date": "2026-12-20", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) records a new batch dated December 19: four manuscripts that claim the rank part of the Birch and Swinnerton-Dyer conjecture for every elliptic curve over the rationals, finiteness of Tate–Shafarevich groups for abelian varieties over number fields, and related results. The file says the rank result leaves the leading coefficient undetermined in general. OpenAI's Lean notes (https://github.com/openai/math/blob/main/lean/docs/386.md) say Lean proves the rank statement and several of the others, and name no outside reviewer. No named independent check was found. This tracker has not opened reports on the new batch from two major outlets, so it is noted here and has no entry of its own yet. The file records no new withdrawal or correction, so the status stays at under review." }
+        { "date": "2026-12-20", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) records a new batch dated December 19: four manuscripts that claim the rank part of the Birch and Swinnerton-Dyer conjecture for every elliptic curve over the rationals, finiteness of Tate–Shafarevich groups for abelian varieties over number fields, and related results. The file says the rank result leaves the leading coefficient undetermined in general. OpenAI's Lean notes (https://github.com/openai/math/blob/main/lean/docs/386.md) say Lean proves the rank statement and several of the others, and name no outside reviewer. No named independent check was found. This tracker has not opened reports on the new batch from two major outlets, so it is noted here and has no entry of its own yet. The file records no new withdrawal or correction, so the status stays at under review." },
+        { "date": "2026-12-20", "status": "review", "note": "The December 19 batch now has reports from two major outlets and is tracked separately as openai-bsd-rank-conjecture. Nothing else changed here, so the status stays at under review." }
       ]
     },
     {
