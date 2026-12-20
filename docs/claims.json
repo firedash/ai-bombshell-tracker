@@ -154,7 +154,8 @@
         "The Epstein work, published as JShred on the Jmail archive, covers paper the FBI found shredded on Epstein's island in 2019. Most of what was recovered is mundane, such as household records, receipts and staffing lists, according to Fortune.",
         "CBS News reported the Epstein results on December 18. Its reporter had earlier tried and failed to reassemble the pages by hand and with other AI models, Fortune said. That is a comparison of attempts, not a check that the 182 panels are correct.",
         "Simonian's X profile lists an earlier stint on OpenAI's robotics team, Fortune reported. Its article does not report any comment from OpenAI.",
-        "Fortune compares the demo with DARPA's 2011 Shredder Challenge, where the winning team needed 33 days to rebuild more than 10,000 shreds. The demo covered four pages, so the two are not directly comparable."
+        "Fortune compares the demo with DARPA's 2011 Shredder Challenge, where the winning team needed 33 days to rebuild more than 10,000 shreds. The demo covered four pages, so the two are not directly comparable.",
+        "Bruce Schneier wrote on December 18 that \"This technology isn't new\" but is now commonly available, and quoted the demo post. He describes no test of his own."
       ],
       "pushback": [
         {
@@ -179,6 +180,10 @@
         {
           "label": "Pasquale Pillitteri's blog: frame-by-frame look at the demo video (not opened by this tracker)",
           "url": "https://pasqualepillitteri.it/en/news/43108/gpt-6-3-astra-shredded-documents-unverified-test"
+        },
+        {
+          "label": "Bruce Schneier, December 18: comment on the demo, with no test of his own",
+          "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html"
         }
       ],
       "history": [
@@ -196,6 +201,11 @@
           "date": "2026-12-19",
           "status": "unverified",
           "note": "Entry added, with the earlier dates above taken from Fortune's report (https://fortune.com/2026/12/18/openai-astra-shredded-documents-avengers-doomsday-ai-backlash/). Set to unverified, the more cautious choice: the results are Simonian's own, Fortune reports no independent controlled repeat, and this tracker could not open the demo post, the published panels or CBS News' report. A blog's frame-by-frame look found flaws in the demo output, as reported by Fortune, which bears on the words \"recovered perfectly\" and not on whether the method works."
+        },
+        {
+          "date": "2026-12-20",
+          "status": "unverified",
+          "note": "Re-checked. Recorded Bruce Schneier's post of December 18 (https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html), which quotes the demo post and says the technology is not new but is now commonly available. He reports no test of his own, so it is comment and not a confirmation. Fortune's report (https://fortune.com/2026/12/18/openai-astra-shredded-documents-avengers-doomsday-ai-backlash/) is the latest this tracker could open, and no controlled repeat by a named outside party was found. The demo post, the published panels and CBS News' report still could not be opened. The status stays at unverified."
         }
       ]
     },
@@ -1776,7 +1786,9 @@
         "Alpöge sent the proofs to Sutherland privately on December 12, hours after OpenAI announced overlapping results, Scientific American reported. Sutherland told the magazine: \"The key point of posting these verifications is that others can independently confirm them.\" No second named check was found.",
         "Scientific American marks its December 14 report as breaking news that will be updated. As read by this tracker, it quotes no response from Anthropic and does not say what Claude contributed.",
         "Sutherland's repository says a small number of proofs were edited so that every independent checker accepts them, with no statement changed, and it lists the edits. It also says the proofs were released on December 12 with every name replaced by a code, and that its readable names and descriptions are editorial summaries written by Claude readers, not the authors'.",
-        "The classical abc conjecture, with an unspecified constant, is not one of the 41 published statements. Sutherland's repository adds it as a further statement written for his edition and says it follows from the published explicit-constant abc statement."
+        "The classical abc conjecture, with an unspecified constant, is not one of the 41 published statements. Sutherland's repository adds it as a further statement written for his edition and says it follows from the published explicit-constant abc statement.",
+        "Sutherland's repository added a note dated December 18. It says the machine-made names in its readable edition \"are labels and not descriptions\", that \"no check depends on a name\", and that it does not plan to fix them. It points readers to a shorter rewriting of the proofs, published by Luke Sernau, as the place to read them.",
+        "That rewriting says the proof is by Alpöge and others with Claude, the simplification is by Sernau with Claude, and the Lean text was written by Claude. It carries an Anthropic copyright notice, so it is not an independent check. It says it states the results in standard form. Its own limits section says some definitions are written by hand and \"agreement with the textbook definitions is not proved\", and that \"no person has read the proof in full\"."
       ],
       "pushback": [
         {
@@ -1826,6 +1838,10 @@
         {
           "label": "Scientific American, December 14: Sutherland verifies the 41 Lean proofs",
           "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/"
+        },
+        {
+          "label": "Luke Sernau, with Claude: a shorter rewriting of the Lean proofs, under an Anthropic copyright notice",
+          "url": "https://github.com/lsernau/abc-lean"
         }
       ],
       "history": [
@@ -1868,6 +1884,11 @@
           "date": "2026-12-16",
           "status": "review",
           "note": "Re-checked later the same day. Read Sutherland's record first-hand for the first time, in his public repository (https://github.com/AndrewVSutherland/alpoge-anon-claude) and its verification file (https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/main/VERIFICATION.md). It holds the 14 proof archives as released on December 12 and the 41 statements as published on December 7. It says every project was built from scratch on December 16 and that all 448 checks of 59 target theorems pass, using several independent checkers, including a comparison that each proof proves exactly the published statement from the standard axioms only. So the evidence can be inspected and a named outside mathematician's check of it is public. Not moved to substantiated: the record confirms that the formal statements are proved, not that they are the famous problems, and the claim tracked here is that those problems are settled. Scientific American's December 14 report (https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/), read again, names no second verifier and does not address the match. The page where mathematicians are parsing the statements could not be opened. No retraction and no published error was found, so the status stays at under review, the more cautious choice."
+        },
+        {
+          "date": "2026-12-20",
+          "status": "review",
+          "note": "Re-checked. Sutherland's repository (https://github.com/AndrewVSutherland/alpoge-anon-claude) added a note, dated December 18 and committed on December 20, saying the machine-made names in its readable edition are labels and not descriptions, that no check depends on a name, and that it does not plan to fix them. It points to a shorter rewriting of the proofs (https://github.com/lsernau/abc-lean) as the place to read them. That rewriting is credited to Luke Sernau with Claude and carries an Anthropic copyright notice, so it is not an independent check. Its notes say it states the results in standard form, and also that agreement of its hand-written definitions with the textbook ones is not proved and that no person has read the proof in full. Sutherland's note adds no new verification. No second named check, no named expert's confirmation that the statements are the famous problems, no retraction and no published error was found, so the status stays at under review."
         }
       ]
     },
@@ -3107,7 +3128,8 @@
         "A spokesperson said OpenAI found the errors in its own audit, according to Retraction Watch.",
         "TechCrunch reported on October 8 that 42% of the proofs had been formalised.",
         "The repository's README now counts 736 manuscripts in 376 families, more than the 722 first announced.",
-        "One of the manuscripts claims that Catalan's constant is irrational, a long-open question. Scientific American reported on December 15 that mathematicians are still evaluating whether that proof is correct. It names nobody who has finished checking it."
+        "One of the manuscripts claims that Catalan's constant is irrational, a long-open question. Scientific American reported on December 15 that mathematicians are still evaluating whether that proof is correct. It names nobody who has finished checking it.",
+        "On December 19 OpenAI added four more manuscripts, by its history file. They claim the rank part of the Birch and Swinnerton-Dyer conjecture for every elliptic curve over the rationals, and that Tate–Shafarevich groups of abelian varieties over number fields are finite. The file says the rank result \"leaves the leading coefficient undetermined in general\", so it is not the full conjecture. OpenAI's Lean notes name no outside reviewer, and this tracker found no named independent check."
       ],
       "pushback": [
         { "who": "Tristan Buckmaster, New York University", "said": "he doubts OpenAI did its due diligence on the results.", "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/" },
@@ -3125,7 +3147,8 @@
         { "label": "Retraction Watch: the three withdrawals and the sign error", "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/" },
         { "label": "TechCrunch: how much was formalised, and mathematicians' criticism", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" },
         { "label": "OpenAI: repository history of additions, fixes and withdrawals", "url": "https://github.com/openai/math/blob/main/history.md" },
-        { "label": "Scientific American, December 15: the Catalan's constant proof and what two mathematicians say about it", "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/" }
+        { "label": "Scientific American, December 15: the Catalan's constant proof and what two mathematicians say about it", "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/" },
+        { "label": "OpenAI: what the Lean formalisation of the December 19 batch covers", "url": "https://github.com/openai/math/blob/main/lean/docs/386.md" }
       ],
       "history": [
         { "date": "2026-10-06", "status": "review", "note": "OpenAI publishes the manuscripts." },
@@ -3136,7 +3159,8 @@
         { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) lists no withdrawals or corrections among its entries dated after November 20. The exotic four-spheres manuscripts of December 4 are now tracked as openai-exotic-four-spheres." },
         { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) shows no new entries after December 4 and no new withdrawals. The Landau–Siegel result from the October release is now tracked as openai-landau-siegel-zeros." },
         { "date": "2026-12-11", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) still shows December 4 as its latest entry, with no new withdrawals or corrections. No independent confirmation was found." },
-        { "date": "2026-12-17", "status": "review", "note": "Re-checked. Recorded Scientific American's report of December 15 (https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) on one manuscript from the release, a claimed proof that Catalan's constant is irrational. It says mathematicians are still evaluating whether the proof is correct. Francis Brown of the University of Oxford says the proof presents a method developed by others as its own, and Payman Eskandari of the University of Winnipeg calls it borderline unreadable. Neither reports an error and neither confirms the proof. The repository's history file (https://github.com/openai/math/blob/main/history.md) records no new withdrawal. The status stays at under review." }
+        { "date": "2026-12-17", "status": "review", "note": "Re-checked. Recorded Scientific American's report of December 15 (https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) on one manuscript from the release, a claimed proof that Catalan's constant is irrational. It says mathematicians are still evaluating whether the proof is correct. Francis Brown of the University of Oxford says the proof presents a method developed by others as its own, and Payman Eskandari of the University of Winnipeg calls it borderline unreadable. Neither reports an error and neither confirms the proof. The repository's history file (https://github.com/openai/math/blob/main/history.md) records no new withdrawal. The status stays at under review." },
+        { "date": "2026-12-20", "status": "review", "note": "Re-checked. The repository's history file (https://github.com/openai/math/blob/main/history.md) records a new batch dated December 19: four manuscripts that claim the rank part of the Birch and Swinnerton-Dyer conjecture for every elliptic curve over the rationals, finiteness of Tate–Shafarevich groups for abelian varieties over number fields, and related results. The file says the rank result leaves the leading coefficient undetermined in general. OpenAI's Lean notes (https://github.com/openai/math/blob/main/lean/docs/386.md) say Lean proves the rank statement and several of the others, and name no outside reviewer. No named independent check was found. This tracker has not opened reports on the new batch from two major outlets, so it is noted here and has no entry of its own yet. The file records no new withdrawal or correction, so the status stays at under review." }
       ]
     },
     {
