@@ -1,6 +1,75 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "claims": [
+    {
+      "id": "faa-smart-ai-air-traffic-whistleblower",
+      "title": "The FAA's AI flight-routing tool is confusing air traffic controllers and putting flights at risk",
+      "claim": "Michael Rejent, a traffic management specialist at the US Federal Aviation Administration, told Congress through his lawyers that the hasty rollout of SMART, an AI tool that suggests flight routes, has left controllers confused and raises the risk to the flying public.",
+      "who": "Michael Rejent, FAA traffic management specialist",
+      "date": "2026-12-18",
+      "topic": "Safety",
+      "status": "unverified",
+      "verdict": "This is one employee's account, sent to Congress by his lawyers. The disclosure is reported to be public and to list four cases, but this tracker could not open it or NPR's original report, and neither news report it did open says anyone outside has checked those cases. A second controller backed some of the confusion, but spoke anonymously and said it was too early to judge the effect on safety. Still missing: a reading of the disclosure, a named independent party confirming the cases, and any finding by the FAA, Congress or an investigator.",
+      "caveats": [
+        "No accident or near miss is alleged in the reports this tracker opened. The claim is about confusion, extra work and added risk.",
+        "Rejent works at the FAA's national command centre in Warrenton, Virginia. His lawyers at the Government Accountability Project sent the disclosure to lawmakers on December 18, The Next Web reported.",
+        "The letter lists four cases since the national rollout in which local controllers asked for clarity or overrode SMART, The Next Web reported. In one, controllers rejected new routes for two flights leaving Fort Lauderdale that led into airspace under a weather advisory. The reports opened do not say that anyone outside has checked these cases.",
+        "Rejent does not reject the tool itself. His lawyers wrote that it could be beneficial but was \"hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers\", as quoted by TechCrunch.",
+        "Rejent also says managers pressed controllers to accept SMART's routes so that the FAA could validate the model, The Next Web reported. That is his account only.",
+        "A second controller, who works high-altitude traffic and spoke anonymously to NPR, confirmed some of the confusion, The Next Web reported. That controller said it was too early to judge the safety effect and that SMART does not reach the controllers who separate aircraft in real time.",
+        "The Next Web's own report says Rejent may be overstating the risk of a midair collision.",
+        "SMART is built by Air Space Intelligence, a Boston start-up. It went live around Washington in September and nationwide on November 10, The Next Web reported.",
+        "The FAA said it investigates all reports, according to The Next Web. TechCrunch's report carries no direct FAA answer to the disclosure.",
+        "The FAA's separate plans to give AI some controller duties, reported by The New York Times, are plans and are not part of this claim.",
+        "This tracker could not open NPR's report, the disclosure itself or The New York Times' report. The details above come from The Next Web and TechCrunch."
+      ],
+      "pushback": [
+        {
+          "who": "Air Space Intelligence, the maker of SMART",
+          "said": "said \"SMART does not perform tactical air traffic control or separate aircraft\", as quoted by The Next Web. That answers the collision risk and not the reported confusion.",
+          "url": "https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent"
+        },
+        {
+          "who": "Sean Duffy, US Transportation Secretary",
+          "said": "said the department would take the concerns seriously, that he did not think the rollout had moved too fast, and \"We're seeing real benefits\", as reported by The Next Web. He gave no answer to the four cases in that report.",
+          "url": "https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Government Accountability Project: Rejent's disclosure to Congress (not opened by this tracker)",
+          "url": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf"
+        },
+        {
+          "label": "NPR, December 18: the original report on the disclosure (not opened by this tracker)",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
+        },
+        {
+          "label": "TechCrunch, December 19: FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "label": "The Next Web, December 20: FAA whistleblower says its AI air traffic tool is putting flights at risk",
+          "url": "https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent"
+        },
+        {
+          "label": "The New York Times, December 18: the FAA's plans for AI in air traffic control (not opened by this tracker)",
+          "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "status": "unverified",
+          "note": "Rejent's lawyers at the Government Accountability Project send his disclosure to lawmakers, and NPR reports it, according to The Next Web."
+        },
+        {
+          "date": "2026-12-21",
+          "status": "unverified",
+          "note": "Entry added, with the earlier date above taken from The Next Web's report. Set to unverified: the claim is one employee's account, the four cases it lists are not reported as checked by anyone outside, and the only supporting voice is an anonymous controller who said it was too early to judge the safety effect (https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent, https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/). The disclosure is reported to be public, which could support under review, but this tracker could not open it or NPR's report, so it chose the more cautious status. The maker of SMART says the tool does not separate aircraft, and the Transportation Secretary defended the rollout. Those are statements by the parties criticised, not findings."
+        }
+      ]
+    },
     {
       "id": "openai-bsd-rank-conjecture",
       "title": "An OpenAI model proved the Birch and Swinnerton-Dyer conjecture, a million-dollar Millennium Prize problem",
@@ -69,6 +138,11 @@
           "date": "2026-12-20",
           "status": "review",
           "note": "Entry added, with the earlier date above taken from OpenAI's history file. Set to under review, the more cautious choice. The manuscripts and a Lean proof are public (https://github.com/openai/math/blob/main/history.md, https://github.com/openai/math/blob/main/lean/docs/386.md). Scientific American (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) reports that Andrew Sutherland of MIT independently confirmed the Lean proof, without detail and with no public record this tracker could find. The Next Web (https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof) reports no outside check, and OpenAI's pull request (https://github.com/openai/math/pull/10) says its author did not run Lean. No named expert has confirmed that the formal statement is the conjecture as posed, and nobody has reviewed the written papers. No published specific objection and no withdrawal was found."
+        },
+        {
+          "date": "2026-12-21",
+          "status": "review",
+          "note": "Re-checked. Scientific American's report (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) was read again. It is still marked as breaking news, still gives Andrew Sutherland's confirmation of the Lean proof in one sentence with no method or record, and reports no objection by a mathematician. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows no entry after December 19 and no correction or withdrawal. No named expert's check of the formal statement against the conjecture and no review of the written papers was found, so the status stays at under review."
         }
       ]
     },
@@ -368,6 +442,10 @@
         {
           "label": "The Next Web, December 18: account of the Wall Street Journal report and the responses",
           "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
+        },
+        {
+          "label": "Fortune, December 19: central bankers' advice to keep cash, with the Wall Street Journal's account repeated",
+          "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/"
         }
       ],
       "history": [
@@ -375,6 +453,11 @@
           "date": "2026-12-18",
           "status": "unverified",
           "note": "The Next Web reports the Wall Street Journal's account that several large US banks believe China and other state actors are behind many AI-powered attacks on them. Entry added the same day. Set to unverified: the assessments come from unnamed people, no bank is named as making them, and the report opened (https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj) gives no technical evidence for the attribution or for the use of Artex. The Wall Street Journal article itself was not opened. China's embassy, as reported, says it does not condone hacking, which is a denial in general terms and not a specific objection."
+        },
+        {
+          "date": "2026-12-21",
+          "status": "unverified",
+          "note": "Re-checked. Fortune (https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/) repeats the Wall Street Journal's account, again from unnamed people, and gives no public evidence for the attribution. It names recent incidents at financial firms without tying them to China or to a specific AI tool. No bank or agency was found saying this on the record, so the status stays at unverified."
         }
       ]
     },
@@ -3073,6 +3156,10 @@
         {
           "label": "The Next Web, December 20: Nvidia joins the backlash over Anthropic's research block, and Musk agrees",
           "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
+        },
+        {
+          "label": "The Next Web, December 20: Anthropic's next Opus will refuse pretraining research, and critics object",
+          "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
         }
       ],
       "history": [
@@ -3095,6 +3182,11 @@
           "date": "2026-12-20",
           "status": "overstated",
           "note": "Re-checked again. The Next Web (https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence) reports more criticism of the announced research block, from an Nvidia account, Elon Musk and others. None of it offers replayable evidence of deliberate sabotage, and no retraction by Anthropic was found, so the status stays at overstated."
+        },
+        {
+          "date": "2026-12-21",
+          "status": "overstated",
+          "note": "Re-checked. The Next Web (https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus) reports further named criticism of the announced, visible block on pretraining research, and restates Anthropic's denial that it trains Claude to sabotage users' work. The report contains no independent evidence of hidden sabotage and no retraction, so the status stays at overstated."
         }
       ]
     },
