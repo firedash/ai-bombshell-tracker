@@ -9,7 +9,7 @@
       "date": "2026-12-21",
       "topic": "Hardware",
       "status": "unverified",
-      "verdict": "These are OpenAI's own figures for a model that only chosen partners can use. OpenAI says SemiAnalysis validated its cost benchmarks and that independent evaluators tested the model, but it names no evaluator, and this tracker found no report by SemiAnalysis or any other outside party. Still missing: benchmark runs and code that others can inspect, and a published confirmation by a named independent party.",
+      "verdict": "These are OpenAI's own figures for a model that only chosen partners can use. OpenAI's post names no outside evaluator. VentureBeat reports that the model's system card lists evaluations by Epoch AI, Vals AI and SemiAnalysis, and that SemiAnalysis validated the cost tests, but the statements it links are on X, which this tracker could not open, and the evaluators worked with access OpenAI gave them. Still missing: benchmark runs and code that others can inspect, and a published confirmation by a named independent party that this tracker can read.",
       "caveats": [
         "GPT-Ada is not public. OpenAI says it \"will grant access to partners on specific use cases\" through a new programme called Voyager. TechCrunch names AMD, Shopify and Epic Games as early partners.",
         "On chip design, OpenAI says \"GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2's score of 15.6\" on the SemiAnalysis GDPx benchmark.",
@@ -19,6 +19,10 @@
         "OpenAI rates the model highly on risk. It says \"GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement under our Preparedness Framework\". That is its own rating.",
         "OpenAI says the model went through safety, security and alignment testing \"including with third parties\" and that it \"worked with independent evaluators\". It names none in the post. TechCrunch wrote that OpenAI does not appear to have let independent evaluators test the model's alignment.",
         "TechCrunch reports that GPT-Ada reached the highest score recorded on the Vals RSI index, which tries to measure how well a model does AI research. It gives no number, OpenAI's post as read by this tracker does not mention the index, and vals.ai could not be opened.",
+        "VentureBeat's table gives GPT-Ada 38.31 on the RSI index, against 29.01 for GPT-6.2 Astra. The table carries no source note.",
+        "VentureBeat reports that the system card addendum lists third-party evaluations by Epoch AI, Vals AI and SemiAnalysis, that SemiAnalysis validated the tests behind the cost claim, and that the $28 million figure is a SemiAnalysis estimate. It links posts on X by SemiAnalysis, Epoch AI and Vals AI. This tracker could not open X or the system card, so it has read none of those statements itself.",
+        "Not every outside result VentureBeat reports favours the model. It says GPT-Ada scored 91% on Epoch AI's Mirrorcode test against 99% for Claude Fable 5.2, and that in wet-lab simulations by Sequitur Research it scored 57.9 against 74.5 for the older GPT-6.2 Astra. VentureBeat gives no link for the Sequitur result.",
+        "VentureBeat notes that \"the public cannot buy it, test it, or even see its API price tag\". Pre-release evaluators chosen by OpenAI are named outside parties, but nobody else can repeat their runs.",
         "Some results in the post are credited to \"a candidate model for Voyager\" and not to GPT-Ada by name. These include a 9.3% cut in simulated drag for a Mazda CX-5 design and a 14.5% cut in forecast error on 824 questions.",
         "An earlier OpenAI chip claim is tracked as openai-amd-chip-gains. OpenAI's December 20 incident report, tracked as openai-eim1-agents-goal-drift, concerned agents set to chip and kernel work with an internal model called EIM1. The pages this tracker opened do not say whether EIM1 and GPT-Ada are related.",
         "Fortune's report describes the launch and gives no benchmark figures."
@@ -38,6 +42,10 @@
           "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
         },
         {
+          "label": "VentureBeat, December 21: the benchmark table, the named outside evaluators and the limits on access",
+          "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program"
+        },
+        {
           "label": "Vals AI: RSI index (not opened by this tracker)",
           "url": "https://www.vals.ai/benchmarks/rsi_index"
         }
@@ -52,6 +60,11 @@
           "date": "2026-12-22",
           "status": "unverified",
           "note": "Entry added after reports by TechCrunch (https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) and Fortune (https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/). Set to unverified: every figure is OpenAI's own, the model is open only to chosen partners, and no runs or code are published for others to check. OpenAI says SemiAnalysis validated its cost benchmarks and that independent evaluators tested the model, but names no evaluator, and no outside report was found. A vendor's own statement is not enough for a higher status. No named expert's objection to the figures was found."
+        },
+        {
+          "date": "2026-12-22",
+          "status": "unverified",
+          "note": "Re-checked later the same day. Recorded VentureBeat's report of December 21 (https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program). It says the system card lists evaluations by Epoch AI, Vals AI and SemiAnalysis, that SemiAnalysis validated the cost tests and made the $28 million estimate, and that some outside results were weaker than earlier models'. This corrects the earlier note that no evaluator was named anywhere: OpenAI's post names none, but its system card reportedly does. The verdict was rewritten to say so. Not moved to under review: the evaluators' own statements are on X, which this tracker could not open, the system card could not be opened, and no runs or code are published for anyone else to repeat. No named expert's objection to the figures was found."
         }
       ]
     },
@@ -63,10 +76,12 @@
       "date": "2026-12-21",
       "topic": "Security",
       "status": "unverified",
-      "verdict": "These are OpenAI's own test results for a model that only vetted customers can use. Its post redacts the details of the flaws it describes, names no affected vendor and gives no CVE numbers, so nobody outside can check the cases. The Next Web's report cites no independent test. Still missing: benchmark runs others can inspect, published advisories for the flaws, and a repeat by a named outside party.",
+      "verdict": "These are OpenAI's own test results for a model that only vetted customers can use. Its post redacts the details of the flaws it describes, names no affected vendor and gives no CVE numbers, so nobody outside can check the cases. TechCrunch attributes the comparison with rival models to OpenAI's own evaluation, and neither it nor The Next Web cites an independent test. Still missing: benchmark runs others can inspect, published advisories for the flaws, and a repeat by a named outside party.",
       "caveats": [
         "Access is narrow. OpenAI offers the model \"to select customers\" in Daybreak Red, its vetted programme for authorised attack testing, and through Amazon Bedrock, The Next Web and Fortune report.",
         "The comparison with rival models is on ExploitBench Plus, which The Next Web describes as a test of turning a known Chrome bug into running code. OpenAI's post, as read by this tracker, does not say who ran the benchmark. Google and Anthropic are not reported to have confirmed the scores given for their models.",
+        "TechCrunch describes the ExploitBench Plus comparison as OpenAI's own evaluation. Its report cites no outside test and carries no comment from Google or Anthropic on the scores given for their models.",
+        "The higher score came at a cost. TechCrunch reports that the benchmark data showed GPT-6.2 Cyber used twice as many tokens as GPT-6.3 Astra to complete the evaluation, and that OpenAI did not answer its questions about pricing.",
         "OpenAI also says that on RemoteExploitBench, at maximum reasoning effort, \"GPT-6.2 Cyber completed 100% of tasks, compared with 0% for GPT-6.3 Astra\".",
         "OpenAI says the model \"discovered how to combine six vulnerabilities across the kernel and userspace\" of a network security appliance, which The Next Web reports would give a remote attacker root access without a password. OpenAI says \"We privately notified the vendor\". It names no vendor and gives no CVE numbers.",
         "OpenAI says its president \"Greg Brockman used GPT-6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system\", and flaws in a router and a mobile phone. No product is named.",
@@ -87,6 +102,10 @@
           "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak"
         },
         {
+          "label": "TechCrunch, December 21: OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        },
+        {
           "label": "Fortune, December 21: OpenAI released 51 AI models this year, and its newest two are only for customers who apply and get picked",
           "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
         }
@@ -101,6 +120,11 @@
           "date": "2026-12-22",
           "status": "unverified",
           "note": "Entry added after reports by The Next Web (https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak) and Fortune (https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/). Set to unverified: the figures and cases are OpenAI's own, the details are redacted, no vendor or CVE is named, and neither report cites an independent test. No named expert's objection was found."
+        },
+        {
+          "date": "2026-12-22",
+          "status": "unverified",
+          "note": "Re-checked later the same day. Recorded TechCrunch's report of December 21 (https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/), which attributes the ExploitBench Plus comparison to OpenAI's own evaluation, cites no outside test, carries no comment from Google or Anthropic, and says the model used twice as many tokens as GPT-6.3 Astra on the benchmark. A third report with no independent test does not change the picture. No published advisory, no CVE and no repeat by a named outside party was found, so the status stays at unverified."
         }
       ]
     },
