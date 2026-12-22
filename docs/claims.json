@@ -25,13 +25,22 @@
         "VentureBeat notes that \"the public cannot buy it, test it, or even see its API price tag\". Pre-release evaluators chosen by OpenAI are named outside parties, but nobody else can repeat their runs.",
         "Some results in the post are credited to \"a candidate model for Voyager\" and not to GPT-Ada by name. These include a 9.3% cut in simulated drag for a Mazda CX-5 design and a 14.5% cut in forecast error on 824 questions.",
         "An earlier OpenAI chip claim is tracked as openai-amd-chip-gains. OpenAI's December 20 incident report, tracked as openai-eim1-agents-goal-drift, concerned agents set to chip and kernel work with an internal model called EIM1. The pages this tracker opened do not say whether EIM1 and GPT-Ada are related.",
-        "Fortune's report describes the launch and gives no benchmark figures."
+        "Fortune's report describes the launch and gives no benchmark figures.",
+        "OpenAI also credits the model with physics work. In a separate December 21 post it says GPT-Ada helped G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba develop \"the simplest model yet of an accelerating universe in M-theory\", and that for Nathaniel Craig's work on putting the Standard Model on a lattice \"GPT-Ada produced a proof that this could be done in principle\". Both preprints are public, so physicists can check the results. The post quotes none of the physicists and does not say how the work was split between them and the model. The arXiv abstract of the first paper says only that it was \"developed with a frontier OpenAI model\". This tracker found no outside physicist's assessment of either paper. The physics papers do not bear on the chip, speed or cost figures."
       ],
       "pushback": [],
       "sources": [
         {
           "label": "OpenAI, December 21: Introducing OpenAI Voyager",
           "url": "https://openai.com/index/voyager/"
+        },
+        {
+          "label": "OpenAI, December 21: GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics/"
+        },
+        {
+          "label": "De Luca, Silverstein and Torroba, December 18: A Frontier de Sitter model in M theory (arXiv preprint)",
+          "url": "https://arxiv.org/abs/2612.30255"
         },
         {
           "label": "TechCrunch, December 21: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -65,6 +74,11 @@
           "date": "2026-12-22",
           "status": "unverified",
           "note": "Re-checked later the same day. Recorded VentureBeat's report of December 21 (https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program). It says the system card lists evaluations by Epoch AI, Vals AI and SemiAnalysis, that SemiAnalysis validated the cost tests and made the $28 million estimate, and that some outside results were weaker than earlier models'. This corrects the earlier note that no evaluator was named anywhere: OpenAI's post names none, but its system card reportedly does. The verdict was rewritten to say so. Not moved to under review: the evaluators' own statements are on X, which this tracker could not open, the system card could not be opened, and no runs or code are published for anyone else to repeat. No named expert's objection to the figures was found."
+        },
+        {
+          "date": "2026-12-22",
+          "status": "unverified",
+          "note": "Re-checked. Noted OpenAI's separate December 21 post crediting GPT-Ada with help on two physics preprints (https://openai.com/index/gpt-ada-physics/), one of them on arXiv (https://arxiv.org/abs/2612.30255). VentureBeat is the only major outlet this tracker opened that describes them, so they are recorded here as a caveat and not as an entry of their own. They are public and can be checked, but no outside physicist's assessment was found, and they do not bear on the chip, speed and cost figures this entry tracks. OpenAI's Voyager post (https://openai.com/index/voyager/) still names no outside safety evaluator. No published statement by SemiAnalysis, Epoch AI or Vals AI that this tracker can open was found. The status stays at unverified."
         }
       ]
     },
