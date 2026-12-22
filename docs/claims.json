@@ -3681,20 +3681,65 @@
       "date": "2026-09-03",
       "topic": "Models",
       "status": "overstated",
-      "verdict": "Brockman himself said everyone has a different definition of AGI, and did not claim an agreed threshold was crossed. The headline score, 98.6% on ARC-AGI-3, was run on OpenAI's own harness, with comparisons made under different configurations.",
+      "verdict": "Brockman himself said everyone has a different definition of AGI, and did not claim an agreed threshold was crossed. The headline ARC-AGI-3 score depends on OpenAI's own harness: The Next Web reports that ARC Prize measured 99.9% with OpenAI's adapter and 62.7% with its standard harness, and that ARC Prize said it was not claiming the model is AGI. Fortune reports that OpenAI changed several scores in its launch post after publishing it.",
       "caveats": [
         "OpenAI's claim, as reported, is that the model likely marks the onset of AGI.",
-        "There is no agreed test for AGI, so the claim cannot be confirmed or refuted as stated."
+        "There is no agreed test for AGI, so the claim cannot be confirmed or refuted as stated.",
+        "The ARC-AGI-3 figure moved. Fortune reports that OpenAI's embargoed draft listed 98.6% and the live post listed 99.99%. It says OpenAI told it the Arc Prize Foundation found 99.9% only with a particularly powerful harness, and 63% with the standard one.",
+        "The Next Web reports ARC Prize's figures as 62.7% on the standard harness at maximum reasoning and 99.9% with OpenAI's adapter, which keeps the model's hidden reasoning between requests and compacts long conversations. It says the comparison of 99.9% with 7.8% for GPT-5.6 Sol mixes harnesses, and that the like-for-like figure is 62.7% against 7.8%.",
+        "Fortune compared snapshots of the launch post and found other scores changed after publication, including Astra's hallucination rate and rival models' results. An OpenAI spokesperson told it: \"Most evaluations have noise within a few percentage points based on the exact checkpoint, scaffold, and evaluation run\".",
+        "This tracker could not open ARC Prize's own post. Its figures are given here as The Next Web and Fortune report them."
       ],
       "pushback": [
-        { "who": "NVIDIA", "said": "its AVO system reached 100% on the same benchmark with a different lab's model inside an agent architecture, which it says shows the system matters more than the model.", "url": "https://venturebeat.com/technology/welcome-to-the-agi-era-openai-launches-gpt-6-astra" }
+        {
+          "who": "NVIDIA",
+          "said": "its AVO system reached 100% on the same benchmark with a different lab's model inside an agent architecture, which it says shows the system matters more than the model.",
+          "url": "https://venturebeat.com/technology/welcome-to-the-agi-era-openai-launches-gpt-6-astra"
+        },
+        {
+          "who": "Mike Knoop, ARC Prize co-founder",
+          "said": "wrote that \"we lack evidence to call this AGI yet\", as quoted by The Next Web. ARC Prize said it would publish results from both harnesses side by side.",
+          "url": "https://thenextweb.com/news/openai-astra-arc-agi-3-harness-62-7-vs-99-9-benchmark-revisions"
+        },
+        {
+          "who": "Anka Reuel and Mike Hardy, Stanford",
+          "said": "said OpenAI's system card gives \"barely any details about the evaluation\" for its internal hallucination benchmark.",
+          "url": "https://fortune.com/2026/09/04/openai-quietly-boosts-some-of-astras-evaluation-metrics-amid-rare-delay-in-publication-of-the-modeblog-post-announcement/"
+        }
       ],
       "sources": [
-        { "label": "OpenAI: GPT-6 Astra", "url": "https://openai.com/index/gpt-6-astra/" },
-        { "label": "VentureBeat: the launch briefing and the caveats", "url": "https://venturebeat.com/technology/welcome-to-the-agi-era-openai-launches-gpt-6-astra" }
+        {
+          "label": "OpenAI: GPT-6 Astra",
+          "url": "https://openai.com/index/gpt-6-astra/"
+        },
+        {
+          "label": "VentureBeat: the launch briefing and the caveats",
+          "url": "https://venturebeat.com/technology/welcome-to-the-agi-era-openai-launches-gpt-6-astra"
+        },
+        {
+          "label": "Fortune, September 4: OpenAI changed some of Astra's evaluation scores after launch",
+          "url": "https://fortune.com/2026/09/04/openai-quietly-boosts-some-of-astras-evaluation-metrics-amid-rare-delay-in-publication-of-the-modeblog-post-announcement/"
+        },
+        {
+          "label": "The Next Web, September 6: ARC Prize's two harness results and its statement on AGI",
+          "url": "https://thenextweb.com/news/openai-astra-arc-agi-3-harness-62-7-vs-99-9-benchmark-revisions"
+        },
+        {
+          "label": "ARC Prize: OpenAI's GPT-6 Astra on ARC-AGI-3 (not opened by this tracker)",
+          "url": "https://arcprize.org/blog/astra"
+        }
       ],
       "history": [
-        { "date": "2026-09-03", "status": "overstated", "note": "Brockman ends a press briefing with \"Welcome to the AGI era\" and qualifies it in the same briefing." }
+        {
+          "date": "2026-09-03",
+          "status": "overstated",
+          "note": "Brockman ends a press briefing with \"Welcome to the AGI era\" and qualifies it in the same briefing."
+        },
+        {
+          "date": "2026-12-22",
+          "status": "overstated",
+          "note": "Re-checked. Recorded two September reports this entry had not cited. Fortune (https://fortune.com/2026/09/04/openai-quietly-boosts-some-of-astras-evaluation-metrics-amid-rare-delay-in-publication-of-the-modeblog-post-announcement/) found that OpenAI changed several scores in its launch post after publication, and that the ARC-AGI-3 figure went from 98.6% in the draft to 99.99% in the live post. The Next Web (https://thenextweb.com/news/openai-astra-arc-agi-3-harness-62-7-vs-99-9-benchmark-revisions) reports that ARC Prize measured 62.7% on its standard harness and 99.9% with OpenAI's adapter, and that ARC Prize and its co-founder Mike Knoop said the result is not evidence of AGI. The verdict was rewritten to give both figures. The status stays at overstated: a real and high score exists, but the headline goes beyond it. No retraction of the AGI statement by OpenAI was found."
+        }
       ]
     },
     {
