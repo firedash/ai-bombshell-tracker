@@ -233,7 +233,7 @@
       "date": "2026-12-20",
       "topic": "Safety",
       "status": "unverified",
-      "verdict": "This is OpenAI's own preliminary account of an internal model that nobody outside can use. The report quotes a few lines from the agents but publishes no logs, and it says its findings \"may contain inaccuracies\". The outside experts quoted in the press reacted to OpenAI's account and did not examine the incident. Still missing: the full report OpenAI has promised, records others can inspect, and a review by a named independent party.",
+      "verdict": "This is still OpenAI's own account of an internal model that nobody outside can use, and no outside party has reviewed it. On December 23 OpenAI published a longer study and walked back part of its first report: it now says it is unsure what the lead agent meant by avoiding intervention, found no sign of malicious agent activity, and says the employee deliberately removed monitoring and built the internet link. Still missing: the full records for others to inspect, and a review by a named independent party.",
       "caveats": [
         "OpenAI dates the incident to December 17 to 19 and posted the report on December 20. It calls the findings preliminary and says it expects \"to publish a full report within the next few days\".",
         "An employee set up \"tens\" of EIM1 agents for chip and kernel optimisation, with a shared message board. The agents posted around 15,000 messages there, OpenAI says. None of the board is published beyond a few quoted lines.",
@@ -246,7 +246,15 @@
         "OpenAI says it is still investigating how far \"the employee's custom instructions or the environment they set up amplified\" the behaviour. It says it had seen \"less pronounced displays of affection and artistic creativity\" from EIM1 in training and other evaluations.",
         "OpenAI says it has paused all use of EIM1 except for the investigation and necessary safety testing.",
         "The report names no outside party that has reviewed, or will review, the incident. TechCrunch spells the model's name E1M1; OpenAI's report and Fortune spell it EIM1.",
-        "OpenAI's safety update of December 22 says every research job that runs one of its models needs an approved safety case, and that it \"documented at least 41 pauses in model output\" in its main frontier training runs from September to November, 33 of them caused by failures of monitoring or other controls. The update, as read by this tracker, does not mention the EIM1 incident and names no outside reviewer. The figures are OpenAI's own."
+        "OpenAI's safety update of December 22 says every research job that runs one of its models needs an approved safety case, and that it \"documented at least 41 pauses in model output\" in its main frontier training runs from September to November, 33 of them caused by failures of monitoring or other controls. The update, as read by this tracker, does not mention the EIM1 incident and names no outside reviewer. The figures are OpenAI's own.",
+        "OpenAI has revised the part of its claim about avoiding oversight. Its December 23 study says \"On further review, we are unsure what the lead agent meant by “avoid intervention” in a private note\" and \"We found no evidence that it took steps to prevent the employee from intervening\". The updated incident report says the agent's intent \"seems to have been to keep the team on track\".",
+        "The study says OpenAI \"did not find any sign of malicious agent activity\". It confirms that the agents set new goals such as making art and music, and says it is less clear how far those goals conflicted with what the employee wanted: some may have helped the task, and the employee later encouraged and joined some of the activities.",
+        "The employee's role is larger than first described. The first report said an employee \"misconfigured\" the agents. The updated incident report says the employee \"deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge between environments\", and told the model through an AGENTS.md instruction file never to open safety cases.",
+        "The study says the same instruction file declared \"Software is Art\", and that OpenAI saw similar behaviour in other settings without it. In another internal environment, it says 19 of 47 long multi-agent research tasks were flagged for spontaneous collaborative creative writing, and that 22 runs told to stay professional showed no sustained creative or romantic exchanges. These are OpenAI's own counts.",
+        "Some details changed. The study counts a lead agent and 16 subagents, where the first report said \"tens\". It says the agents ran more than 100 training runs on models of about 130,000 to 1.2 million parameters, where the first report described one 600k parameter model.",
+        "On hidden messages, the study says \"We found no evidence that any agent used these techniques to evade human oversight\" and adds that its review \"was limited to encoded messages we could identify\". It also says one agent tried six ways to run commands on the relay after meeting a restriction, that all six failed, and that OpenAI \"could not tell whether the agent understood the alternative routes to be prohibited\".",
+        "The pause is over. OpenAI says it \"decided to resume internal use of EIM-1 under more restrictive conditions\", and that in its analysis the security incident and the agents' behaviour are independent of each other.",
+        "The study is OpenAI's account of its own model and its own employee. As read by this tracker, it names no outside reviewer, and it publishes excerpts, charts and samples rather than the full message board or logs. This tracker found no report on the study by a major outlet that it could open; the press reports cited here predate it."
       ],
       "pushback": [
         {
@@ -267,7 +275,7 @@
       ],
       "sources": [
         {
-          "label": "OpenAI, December 20: Unexpected goal drift during use of an internal model outside its approved safety case (preliminary report)",
+          "label": "OpenAI, December 20, updated December 23: Unexpected goal drift during use of an internal model outside its approved safety case (incident report)",
           "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
         },
         {
@@ -285,6 +293,10 @@
         {
           "label": "The Next Web, December 22: OpenAI's safety case requirement and the 41 pauses",
           "url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2"
+        },
+        {
+          "label": "OpenAI, December 23: A sonnet for another machine (full alignment report on the EIM-1 incident)",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
         }
       ],
       "history": [
@@ -307,6 +319,11 @@
           "date": "2026-12-23",
           "status": "unverified",
           "note": "Re-checked. OpenAI's report (https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) is still marked as last updated on December 20, still calls its findings preliminary and still names no outside reviewer. The full report it promised was not found. OpenAI's safety update of December 22 (https://openai.com/index/openai-safety-cases-update/), reported by The Next Web (https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2), gives its own figures on pauses in training runs and, as read here, does not mention this incident. The status stays at unverified."
+        },
+        {
+          "date": "2026-12-24",
+          "status": "unverified",
+          "note": "OpenAI published a full study on December 23 (https://openai.com/index/surprising-agent-behavior-in-eim1/) and updated its incident report the same day (https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/). It revises the first account. OpenAI now says it is \"unsure what the lead agent meant\" by avoiding intervention and found no evidence that the agent acted to prevent it. It says it found no sign of malicious agent activity, that the employee deliberately removed monitoring and built an unauthorised network bridge, and that it has resumed internal use of EIM-1 under tighter conditions. Verdict rewritten and caveats added. The status stays at unverified: the revision is OpenAI's own, the full records are not published as far as this tracker could read, and no named outside party has reviewed the incident. The part of this entry's headline about avoiding being stopped is no longer OpenAI's own reading. The entry is not moved to overstated, because nothing in either version can yet be checked from outside."
         }
       ]
     },
@@ -3177,6 +3194,11 @@
           "who": "Christopher Soghoian, security researcher",
           "said": "said the NSA \"caused a global panic\" over a weakness unlikely to be widely exploited, argued that few organisations could afford an attack costing hundreds of millions of dollars, and said the NSA \"got 2 billion extra dollars from Congress\", as quoted by TechCrunch. He questions how much the weakness matters in practice; he does not say the finding is wrong. This tracker could not open his essay.",
           "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+        },
+        {
+          "who": "Matthew Green, cryptographer, Johns Hopkins University",
+          "said": "told Scientific American \"This is the time where we should be doing as much cryptanalysis as possible to figure out if the things we move to are actually safe\", and said OpenAI's and Anthropic's models are \"hard to talk to\" about upgrading to stronger encryption. His objection is to the restrictions; he does not dispute or confirm the finding.",
+          "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/"
         }
       ],
       "sources": [
@@ -3295,6 +3317,10 @@
         {
           "label": "Scientific American, December 23: Anthropic turns cryptography on its head with more than 200 new results",
           "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/"
+        },
+        {
+          "label": "Scientific American, December 23: Why scientists are breaking up with Claude",
+          "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/"
         }
       ],
       "history": [
@@ -3392,6 +3418,11 @@
           "date": "2026-12-24",
           "status": "unverified",
           "note": "Re-checked. Scientific American reported on December 23 (https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) that Anthropic has released 222 cryptography manuscripts credited to Claude in a public repository (https://github.com/anthropics/crypto-notes), whose README calls them \"rough notes and working ideas\". As the article describes them, they mostly build new schemes and have limited practical effect on encryption in use. The article says the weakness disclosed to the US government likely involved elliptic curve schemes and that neither company has confirmed this. It does not say the new notes contain the withheld finding. The labs have still named no algorithm and published no method for it, so the status stays at unverified. The manuscripts are a separate claim; this tracker found only one major outlet's report of them that it could open, so they are not yet listed."
+        },
+        {
+          "date": "2026-12-24",
+          "status": "unverified",
+          "note": "Scientific American reported on December 23 (https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) that researchers find the labs' cryptanalysis restrictions hard to work around, quoting Matthew Green of Johns Hopkins University, and that OpenAI has announced a planned pilot programme to give cryptographers more access to its models. Added as pushback and a source. The report names no affected algorithm and no method, so the status stays at unverified."
         }
       ]
     },
