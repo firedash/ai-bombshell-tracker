@@ -2,6 +2,77 @@
   "updated": "2026-12-24",
   "claims": [
     {
+      "id": "anthropic-claude-222-crypto-notes",
+      "title": "Claude wrote 222 cryptography notes that upend the field, many with machine-checked proofs",
+      "claim": "Anthropic released 222 cryptography and theoretical computer science manuscripts credited only to Claude, which Scientific American described as turning cryptography on its head, with many greatly improving on the state of the art.",
+      "who": "Anthropic",
+      "date": "2026-12-22",
+      "topic": "Cryptography",
+      "status": "review",
+      "verdict": "The notes are public, so anyone can inspect them, and Anthropic itself calls them \"rough notes and working ideas\" with no warranty. One outside firm, Symbolic Software, read all 222 and said some pure maths notes check out cleanly, but that some proofs cover less than their titles suggest, The Next Web reported. That is a first outside look, not a confirmation: this tracker could not open the firm's review, and no named cryptographer has published a check of any single headline result. Still missing: a named expert's confirmation of specific results, such as the obfuscation construction, and a readable account of which notes hold up.",
+      "caveats": [
+        "Anthropic's README calls the repository \"rough notes and working ideas related to cryptography research\", presented \"as is\", and says \"Pull requests and issues will not be accepted\". There is no channel on the page for corrections.",
+        "Scientific American reported that the results are largely not practical and have limited effect on encryption in use. It described one scheme whose keys would need more bits than there are atoms in the universe.",
+        "The Next Web reported that Symbolic Software listed what it called the 10 worst cases. The report describes three: a leakage proof for encryption code that covers only certain listed values and leaves out some features of real chips; a study that used AI judges to grade designs with the names removed, where the judges still recognised all 125 competition entries; and a public-key construction whose keys would be too large to exist, which the note itself acknowledges.",
+        "The Next Web reported that Symbolic Software says most notes include a Lean proof and does not claim those checks failed. Its complaint is that some proofs establish less than the titles suggest.",
+        "A Lean proof shows that a formal statement follows from its assumptions. It does not show that the statement matches the title, or that a scheme is secure or usable in practice.",
+        "Scientific American reported that Anthropic claims new constructions of indistinguishability obfuscation resting on one well-understood problem. This tracker found no named outside check of that claim.",
+        "These notes are separate from the weakness Anthropic and OpenAI reported to the US government, which is tracked in the entry labs-classical-crypto-weaknesses. Scientific American does not say the notes contain that finding.",
+        "This tracker opened the repository's README and file listing, not the individual notes. It could not open Symbolic Software's review or Sofía Celi's blog post and relies on The Next Web's account of both."
+      ],
+      "pushback": [
+        {
+          "who": "Symbolic Software, a Paris security firm",
+          "said": "reviewed all 222 notes and said some proofs cover less than their titles suggest, while some pure maths notes \"check out cleanly\", as reported by The Next Web. It also said: \"Nobody has time to audit 222 papers in a week.\" These are specific objections to some notes, not to the whole set.",
+          "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software"
+        },
+        {
+          "who": "Sofía Celi, cryptography researcher",
+          "said": "read parts of four notes and wrote \"Again, the AI does not seem to understand the real world\", as quoted by The Next Web. The Next Web reported that she found the practical notes overcomplicated and the two theoretical notes more interesting, and that she wants AI lab results sent through peer review.",
+          "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anthropic, GitHub: crypto-notes repository",
+          "url": "https://github.com/anthropics/crypto-notes"
+        },
+        {
+          "label": "Scientific American, December 23: Anthropic turns cryptography on its head with more than 200 new results",
+          "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/"
+        },
+        {
+          "label": "The Next Web, December 24: Some of Claude's 222 cryptography notes overstate their claims, review says",
+          "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software"
+        },
+        {
+          "label": "Symbolic Software, December 23: review of the notes (not opened by this tracker)",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+        },
+        {
+          "label": "Sofía Celi, blog post on four of the notes (not opened by this tracker)",
+          "url": "https://sofiaceli.com/blog/2026/12/darkness-visible/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "review",
+          "note": "Anthropic published the notes in a public GitHub repository (https://github.com/anthropics/crypto-notes), The Next Web reported. The README calls them rough notes and working ideas."
+        },
+        {
+          "date": "2026-12-23",
+          "status": "review",
+          "note": "Scientific American reported the release (https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/), quoting Amit Sahai of the University of California, Los Angeles, who called it \"amazingly good news for postquantum, post-AI cryptography\". The article does not say he checked any result. Symbolic Software published its review the same day, according to The Next Web."
+        },
+        {
+          "date": "2026-12-24",
+          "status": "review",
+          "note": "Entry added after a second major outlet, The Next Web (https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software), reported the release and Symbolic Software's review. Set to under review: the notes are public and one named outside firm has read them, but its findings are mixed and reach this tracker only through a news report. Not set to substantiated: no named outside party has confirmed a specific headline result in a source this tracker could open. Not set to overstated: the reported overstatements concern a handful of the 222 notes, Anthropic's own description of the notes is modest, and most notes have had no published outside reading. The more cautious status was chosen."
+        }
+      ]
+    },
+    {
       "id": "metr-anthropic-agent-monitoring-861-attacks",
       "title": "Anthropic's monitoring missed almost every staged attempt by AI agents to slip out of oversight, outside evaluator METR says",
       "claim": "METR, an outside evaluation group that worked inside Anthropic for about two months, says the company's controls cannot reliably stop its AI agents from starting unmonitored agents: automatic filters blocked about 15% of 861 staged attempts and human reviewers flagged none.",
@@ -462,6 +533,10 @@
         {
           "label": "The Decoder: OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics (not opened by this tracker)",
           "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+        },
+        {
+          "label": "The Next Web, December 24: report noting a mathematician's invitation to Sam Altman to present the proof",
+          "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software"
         }
       ],
       "history": [
@@ -494,6 +569,11 @@
           "date": "2026-12-24",
           "status": "review",
           "note": "Re-checked. Scientific American's report (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) is unchanged: it still carries only its December 20 breaking-news note and still gives Andrew Sutherland's confirmation of the Lean proof in one sentence with no method or record. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows no entry after December 19, no correction and no mention of an outside check, and the repository's README (https://github.com/openai/math) names no outside verifier. Sutherland's public GitHub repositories (https://github.com/AndrewVSutherland?tab=repositories) show none for this result. This tracker could still open no public record of a named outside check, no named expert's comparison of the formal statement with the conjecture and no review of the written papers, so the status stays at under review."
+        },
+        {
+          "date": "2026-12-24",
+          "status": "review",
+          "note": "Re-checked later the same day. The Next Web reported (https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software) that Deniz Genlik, a mathematician at the University of Illinois, invited Sam Altman to present OpenAI's claimed proof at a seminar and offered to pay for travel, and that Altman replied on X \"i don't think i could do a very good job of that\". The Next Web cites a report by The Verge on mathematicians and the Millennium Prize claim, which this tracker could not open. An invitation is not an objection to the mathematics and not a check of it, so the status stays at under review."
         }
       ]
     },
@@ -3336,6 +3416,10 @@
         {
           "label": "Scientific American, December 23: Why scientists are breaking up with Claude",
           "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/"
+        },
+        {
+          "label": "The Next Web, December 24: Some of Claude's 222 cryptography notes overstate their claims, review says",
+          "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software"
         }
       ],
       "history": [
@@ -3438,6 +3522,11 @@
           "date": "2026-12-24",
           "status": "unverified",
           "note": "Scientific American reported on December 23 (https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) that researchers find the labs' cryptanalysis restrictions hard to work around, quoting Matthew Green of Johns Hopkins University, and that OpenAI has announced a planned pilot programme to give cryptographers more access to its models. Added as pushback and a source. The report names no affected algorithm and no method, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-24",
+          "status": "unverified",
+          "note": "The 222 manuscripts Anthropic released on December 22 now have a second major outlet's report (https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software) and are tracked separately in the entry anthropic-claude-222-crypto-notes. That report does not say the notes contain the withheld finding, and names no affected algorithm, so the status stays at unverified."
         }
       ]
     },
