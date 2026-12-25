@@ -2,6 +2,65 @@
   "updated": "2026-12-25",
   "claims": [
     {
+      "id": "anthropic-oss-scanner-21337-fixes",
+      "title": "Anthropic's AI scanner found 21,337 flaws that open-source developers have fixed in two months",
+      "claim": "Anthropic says its automated OSS Scanner sent 85,077 reports to open-source projects between October and December 15, and that maintainers patched 21,337 of them.",
+      "who": "Anthropic",
+      "date": "2026-12-22",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The totals are Anthropic's own counts. Its post publishes no list of reports or fixes that an outsider could count, and its quality check used unnamed outside experts who already work with it. The one independent account this tracker found described, from curl's lead developer, is mixed: The Next Web reported that his team confirmed five of 45 reports as security flaws, all low severity, and judged most of the rest to be ordinary bugs. Still missing: data others can inspect, and a named independent party's check of the totals or of how many reports are real security flaws.",
+      "caveats": [
+        "The 85,077 figure counts reports sent, not confirmed vulnerabilities. Anthropic says maintainers patched 25% of them, so about three in four had no patch as of December 15.",
+        "Anthropic rated 12,253 reports high or critical and says 4,378 of those were patched, which is 36%. Its post also gives this rate as 35% in another place.",
+        "Anthropic says patch rates may reflect self-selection, because projects that sign up are more likely to act. It also says its tracking changed in October, so its charts may slightly undercount.",
+        "Anthropic's sample review found that 99 of 100 high or critical findings and 39 of 51 low findings met its disclosure bar. The reviewers are not named, they already vet findings for Anthropic's disclosure programme, and they could see the scanner's own ratings. This is not an independent audit.",
+        "Anthropic says the most common complaint from maintainers was that severity ratings were higher than the project's own threat model supports, and that 3.5% of findings were not bugs.",
+        "The Next Web reported that no person reviews a report before it is sent. Anthropic's post describes an automated pipeline in which a second agent vets the suggested patches.",
+        "The post says the scanner uses Anthropic's \"most capable models\" and does not name the model behind each version. It says results vary by about 11% between runs on the same code.",
+        "The outlets differ on enrolment. Anthropic's post says 594 projects are enrolled. The Hacker News reported more than 1,800 enrolled or asked to enrol.",
+        "The favourable maintainer quotes, including Ulises Gascón's \"I did not find a single hallucinated vulnerability\" across roughly 120 reports, were collected and published by Anthropic.",
+        "This tracker could not open Daniel Stenberg's blog post and relies on The Next Web's account of it."
+      ],
+      "pushback": [
+        {
+          "who": "Daniel Stenberg, lead developer of curl",
+          "said": "wrote that curl received 45 security reports in one email, and that his team confirmed five as security flaws, all low severity, judged 36 to be ordinary bugs and three not to be bugs, and found one completely wrong, as reported by The Next Web. It quotes him: \"These reports have high quality, but are way too eager to call them vulnerabilities.\" It reported that he said curl may reconsider taking part if findings stay this minor.",
+          "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anthropic, December 22: OSS Scanner: Early results and updates",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+        },
+        {
+          "label": "The Hacker News, December 23: Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+          "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+        },
+        {
+          "label": "The Next Web, December 25: Anthropic's AI sent developers 85,077 bug reports, and a quarter are fixed",
+          "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl"
+        },
+        {
+          "label": "Daniel Stenberg, November 18: curl on OSS Scanner (not opened by this tracker)",
+          "url": "https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "unverified",
+          "note": "Anthropic's Frontier Red Team published early results for OSS Scanner (https://www.anthropic.com/research/oss-scanner-dec-2026), which launched on October 8. It reported 85,077 reports sent and 21,337 patched as of December 15."
+        },
+        {
+          "date": "2026-12-25",
+          "status": "unverified",
+          "note": "Entry added after reports by The Hacker News (https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html) and The Next Web (https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl). Set to unverified: the totals are Anthropic's own, no list of reports or fixes is published, and the sample review was arranged by Anthropic with unnamed experts. The Next Web's account of Daniel Stenberg's count for curl is an independent look at one project, and it does not confirm the headline totals."
+        }
+      ]
+    },
+    {
       "id": "anthropic-claude-222-crypto-notes",
       "title": "Claude wrote 222 cryptography notes that upend the field, many with machine-checked proofs",
       "claim": "Anthropic released 222 cryptography and theoretical computer science manuscripts credited only to Claude, which Scientific American described as turning cryptography on its head, with many greatly improving on the state of the art.",
