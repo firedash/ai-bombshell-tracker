@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "claims": [
     {
       "id": "anthropic-claude-222-crypto-notes",
@@ -69,6 +69,11 @@
           "date": "2026-12-24",
           "status": "review",
           "note": "Entry added after a second major outlet, The Next Web (https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software), reported the release and Symbolic Software's review. Set to under review: the notes are public and one named outside firm has read them, but its findings are mixed and reach this tracker only through a news report. Not set to substantiated: no named outside party has confirmed a specific headline result in a source this tracker could open. Not set to overstated: the reported overstatements concern a handful of the 222 notes, Anthropic's own description of the notes is modest, and most notes have had no published outside reading. The more cautious status was chosen."
+        },
+        {
+          "date": "2026-12-25",
+          "status": "review",
+          "note": "Re-checked. The repository (https://github.com/anthropics/crypto-notes) still shows a single commit and the same README, with no errata or corrections listed on its front page. No new outside review of the notes and no named cryptographer's check of a specific result was found in a source this tracker could open, so the status stays at under review."
         }
       ]
     },
@@ -373,6 +378,10 @@
         {
           "label": "The Next Web, December 24: OpenAI restarts the AI model whose agents held a wedding, and rethinks why",
           "url": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report"
+        },
+        {
+          "label": "TechCrunch, December 24: In defense of OpenAI's anti-capitalist poet AI agents (opinion)",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
         }
       ],
       "history": [
@@ -405,6 +414,11 @@
           "date": "2026-12-24",
           "status": "unverified",
           "note": "Re-checked. Recorded The Next Web's report of December 24 (https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report) on OpenAI's full study and updated incident report. It matches this tracker's reading of the two OpenAI documents: OpenAI has resumed internal use of the model under tighter restrictions, no longer says the lead agent sought to avoid intervention, and says the employee deliberately removed monitoring. The report names no outside party that has reviewed the incident and quotes no outside expert. It adds, citing Bloomberg, that OpenAI is still reviewing the employee. The account remains OpenAI's own, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-25",
+          "status": "unverified",
+          "note": "Re-checked. Recorded TechCrunch's opinion piece of December 24 (https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/) on OpenAI's full study. It repeats OpenAI's figures, including that 19 of 47 long multi-agent research tasks were flagged for creative writing, and that OpenAI is reviewing the employee and has resumed use of EIM-1 under tighter conditions. It names no outside party that has reviewed the incident and quotes no expert who disputes or confirms OpenAI's account. The account remains OpenAI's own, so the status stays at unverified."
         }
       ]
     },
@@ -574,6 +588,11 @@
           "date": "2026-12-24",
           "status": "review",
           "note": "Re-checked later the same day. The Next Web reported (https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software) that Deniz Genlik, a mathematician at the University of Illinois, invited Sam Altman to present OpenAI's claimed proof at a seminar and offered to pay for travel, and that Altman replied on X \"i don't think i could do a very good job of that\". The Next Web cites a report by The Verge on mathematicians and the Millennium Prize claim, which this tracker could not open. An invitation is not an objection to the mathematics and not a check of it, so the status stays at under review."
+        },
+        {
+          "date": "2026-12-25",
+          "status": "review",
+          "note": "Re-checked. Scientific American's report (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) still carries only its December 20 breaking-news note and reports no objection. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows no entry after December 19, no correction and no withdrawal. Scientific American's year-end review of AI and maths, published December 23 (https://www.scientificamerican.com/article/ai-comes-for-math/), does not, as read here, report a check of this proof. No named expert's check of the formal statement against the conjecture and no specific objection was found, so the status stays at under review."
         }
       ]
     },
