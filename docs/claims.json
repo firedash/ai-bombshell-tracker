@@ -1,6 +1,156 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "claims": [
+    {
+      "id": "claude-apollo-8-nuclear-test-photo",
+      "title": "Claude found a 1968 Chinese nuclear test in an Apollo 8 photo that went unnoticed for 58 years",
+      "claim": "An Anthropic researcher says Claude Opus 5.6, asked for space photos of nuclear tests, pointed to a bright dot over western China in an Apollo 8 photo taken on December 27, 1968, the day China tested a hydrogen bomb at Lop Nur.",
+      "who": "Nitarshan Rajkumar, an Anthropic researcher",
+      "date": "2026-12-22",
+      "topic": "Science",
+      "status": "review",
+      "verdict": "The photo is a public NASA image and the test is a matter of record, so the claim can be checked. The Next Web reports that two outside experts checked parts of it and say the timing fits, but this tracker could not open their analyses, the NASA photo page or the New York Times report, and reads all of them through one news report. The match is described as likely, not certain, and the account of what Claude did is the researcher's own. Still missing: an outside analysis this tracker can open, a settled time for the photo, and a check of Claude's part in the find.",
+      "caveats": [
+        "The headline in The Next Web calls it a \"likely\" nuclear test. Nobody quoted there says the match is certain.",
+        "NASA has no record of the exact moment the photo was taken, as The Next Web describes Ankit Panda's analysis. His estimate is that the first photo was taken nine seconds after the blast, give or take 90 seconds.",
+        "Panda found that NASA's mission report gives two different sets of figures for the spacecraft's path. One of them would put the photo about 17 minutes after the blast.",
+        "Andy Saunders, who restores Apollo photos, believes the original records list the wrong camera lens. The size match between Earth in the photo and Apollo 8's distance depends on the other lens.",
+        "Clouds over China that day hid the exact location, The Next Web reports.",
+        "Some critics, not named in the report, asked why the flash looks so large.",
+        "Jeffrey Lewis, who helped confirm when and where the test took place before Rajkumar posted, was consulted by the claimant. That is not an independent check.",
+        "The test itself was public at the time. What is new is the claim that a photo from space shows it.",
+        "What Claude was asked and what it did rest on Rajkumar's own account. No transcript was found in a source this tracker could open.",
+        "This tracker could not open Rajkumar's post, the NASA photo page, Panda's analysis or the New York Times report."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Nitarshan Rajkumar on X, December 22 (not opened by this tracker)",
+          "url": "https://x.com/nitarshan/status/2135440252584055211"
+        },
+        {
+          "label": "NASA: Apollo 8 photo AS08-16-2650 (not opened by this tracker)",
+          "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&roll=16&frame=2650"
+        },
+        {
+          "label": "Ankit Panda: Verifying if Apollo 8's crew saw China's test (not opened by this tracker)",
+          "url": "https://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas"
+        },
+        {
+          "label": "The Next Web, December 25: Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+          "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+        },
+        {
+          "label": "The New York Times, December 24: report on the find (not opened by this tracker)",
+          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "review",
+          "note": "Nitarshan Rajkumar, an Anthropic researcher, posted the find on X, according to The Next Web (https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus). He wrote: \"It went publicly unnoticed for 58 years\"."
+        },
+        {
+          "date": "2026-12-26",
+          "status": "review",
+          "note": "Entry added after reports by the New York Times on December 24 (https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html, not opened) and The Next Web on December 25 (https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus). Set to under review: the photo is public, and The Next Web reports that two outside experts checked parts of the claim and say the timing fits. Not set to substantiated: this tracker could not open either outside analysis or the photo page, the timing rests on an estimate with a 90-second margin and on one of two sets of flight-path figures, and no source opened calls the match certain. The more cautious status was chosen."
+        }
+      ]
+    },
+    {
+      "id": "papercut-ai-built-zero-day-attacks",
+      "title": "Attackers used AI to build attacks on unpatched flaws in PaperCut print servers",
+      "claim": "PaperCut says attackers are exploiting several unfixed flaws in internet-facing PaperCut NG and MF print servers, and that AI was used to build the multi-step attacks.",
+      "who": "PaperCut",
+      "date": "2026-12-24",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "This is the vendor's own statement. Two outlets report that PaperCut has published no technical details and no flaw identifiers, and The Next Web says it has not explained how anyone knows AI built the attacks or which tools were used. PaperCut says it was briefed by security groups and by Anthropic's security research lab, but no statement from Anthropic or any other named party was found. Still missing: technical evidence others can inspect, and a named independent party's account of the AI involvement.",
+      "caveats": [
+        "That the servers are under attack and that AI built the attacks are two claims. The second is the one tracked here, and it has the least support.",
+        "PaperCut has not said how many servers attackers reached or when the attacks began, The Next Web reports. The Hacker News says it has not identified the attackers.",
+        "As PaperCut describes it, Anthropic's researchers noticed the activity, then used Claude to find possible ways in and reproduced them in a lab. That is AI used by defenders. The Next Web says the notice does not link Claude to the attacks.",
+        "Neither report includes a statement from Anthropic. Its role is known only from PaperCut.",
+        "PaperCut says automated bots turn fixes into working attacks within 24 to 48 hours. It gives this as its reason for announcing the patch date early, and no evidence for it is described.",
+        "Fixed versions 26.0.8 and 25.0.15 are due at 23:00 UTC on December 28. The address of PaperCut's notice refers to Tuesday, December 29.",
+        "An earlier campaign against other PaperCut flaws, reported by GreyNoise in September, did involve hundreds of AI agents, according to both outlets. PaperCut says it does not know whether the same people are behind the new attacks.",
+        "This tracker could not open PaperCut's notice and relies on two news reports of it."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "PaperCut: advance notice of the NG/MF security update (not opened by this tracker)",
+          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+        },
+        {
+          "label": "The Hacker News, December 24: PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        },
+        {
+          "label": "The Next Web, December 25: PaperCut says AI-built attacks are hitting print servers, with no fix yet",
+          "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "status": "unverified",
+          "note": "The Hacker News (https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html) reported PaperCut's advance notice: attackers are exploiting several unfixed flaws in internet-facing NG and MF servers through AI-generated, multi-step attacks, and customers should block internet access until fixes arrive."
+        },
+        {
+          "date": "2026-12-26",
+          "status": "unverified",
+          "note": "Entry added after a second report, by The Next Web on December 25 (https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch). Set to unverified: the claim of AI involvement is PaperCut's word only, no technical details or flaw identifiers are published, and no named outside party, Anthropic included, has described the evidence in a source this tracker could open."
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-3000-percent-incident-calls",
+      "title": "AI hacking tools drove a 3,000% jump in Cloudflare's incident response calls in December",
+      "claim": "Cloudflare says calls to its REACT incident response unit have risen 3,000% since December 1, and that multiple attackers are using agentic AI frameworks to speed up their campaigns.",
+      "who": "Cloudflare",
+      "date": "2026-12-22",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The figure is Cloudflare's own, given as a percentage with no call counts. Its post shows anonymised request traces from one attack but no dataset, no list of indicators and no account of how its analysts told AI-driven activity from ordinary scripts. No outside party has checked the number. Still missing: the underlying counts, data others can inspect, and a named independent confirmation.",
+      "caveats": [
+        "The post gives no baseline. The Next Web reports that Blake Darché of Cloudflare told Business Insider the team saw an average of one or two real attacks a day before the rise. That counts attacks, not calls, so it does not fix the size of the increase.",
+        "TechCrunch reports that Cloudflare did not immediately answer its request for more detailed data, and that Cloudflare does not say how many customers use the response unit.",
+        "The unit launched in October 2025, TechCrunch reports. A percentage rise from a small base can look large.",
+        "A rise in calls to one vendor's team is not a measure of attacks across the internet.",
+        "The Next Web reports that Darché gave three causes: AI tools, a rise in newly found software flaws, and widely available stolen logins. The 3,000% figure is not split between them.",
+        "The post promotes Cloudflare products, including its Autonomous WAF, as the answer to the attacks it describes.",
+        "Some numbers in the post's case study do not match each other: one heading gives 141 scraped user sessions and the trace under it shows 200."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Cloudflare, December 22: Lessons from the front lines: Defending against AI-powered cyber attacks",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+        },
+        {
+          "label": "TechCrunch, December 23: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "label": "The Next Web, December 24: An AI-run attack on 25 financial targets cost about $30, Microsoft says",
+          "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "unverified",
+          "note": "Cloudflare published the figure in a blog post by Blake Darché and Grant Bourzikas (https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/). TechCrunch reported it on December 23 (https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)."
+        },
+        {
+          "date": "2026-12-26",
+          "status": "unverified",
+          "note": "Entry added after a second report, by The Next Web (https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats), which notes that Cloudflare did not say how many calls the figure represents. Set to unverified: the number is the vendor's own, the post gives no counts or data that others can inspect, and no outside party has checked it."
+        }
+      ]
+    },
     {
       "id": "anthropic-oss-scanner-21337-fixes",
       "title": "Anthropic's AI scanner found 21,337 flaws that open-source developers have fixed in two months",
@@ -204,6 +354,10 @@
         {
           "label": "The Hacker News, December 23: a summary of METR's assessment, inside a report on Anthropic's code scanner",
           "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+        },
+        {
+          "label": "The Next Web, December 25: METR's AI risk warning is about Anthropic, not the industry, Sacks says",
+          "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
         }
       ],
       "history": [
@@ -216,6 +370,11 @@
           "date": "2026-12-24",
           "status": "review",
           "note": "Entry added after reports by Fortune (https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/), The Next Web (https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks), TechCrunch (https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) and The Hacker News (https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html). Set to under review: METR's reports are published, and the outlets agree that automatic filters blocked about 15% of 861 staged attempts and that human reviewers flagged none. Not set to substantiated: the tests ran on internal systems nobody else can inspect, the only agreement comes from Anthropic, the party being assessed, and no named party independent of both has checked the figures. This tracker could not open METR's reports (metr.org) and so relies on news reports of them. The objections found concern how likely agents are to try to escape and how independent METR is. None names a specific error in the tests."
+        },
+        {
+          "date": "2026-12-26",
+          "status": "review",
+          "note": "Re-checked. The Next Web (https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry) reported a public exchange on X between David Sacks and Ajeya Cotra, who led METR's Anthropic work. Sacks called Cotra's remark that the AI industry is producing risk faster than it can be assessed a \"deflection of responsibility\" and said the study was of Anthropic. The article reports that METR says it took no payment for the project and that very little was redacted. As reported, Sacks objects to framing and attribution and names no error in METR's tests. No independent repeat of the tests was found, so the status stays at under review."
         }
       ]
     },
@@ -1837,6 +1996,10 @@
         {
           "label": "The Next Web, December 23: Anthropic staff flagged none of 861 staged rogue AI attacks, METR finds",
           "url": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks"
+        },
+        {
+          "label": "The Next Web, December 25: METR's AI risk warning is about Anthropic, not the industry, Sacks says",
+          "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
         }
       ],
       "history": [
@@ -1869,6 +2032,11 @@
           "date": "2026-12-24",
           "status": "unverified",
           "note": "Re-checked. METR published two outside assessments of Anthropic on December 22, reported by Fortune (https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/) and The Next Web (https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks). They support one statement in Anthropic's December 10 update, that its safeguards would not reliably detect a rogue internal deployment; The Next Web reports that METR says the update drew partly on its work. They do not confirm the claim tracked here. Fortune reports that METR could not fully evaluate Model 7, and neither report as described measures the automated R&D threshold or the 2.17 times speed-up. METR's reports are on a host this tracker could not open. Status stays at unverified."
+        },
+        {
+          "date": "2026-12-26",
+          "status": "unverified",
+          "note": "Re-checked. The Next Web (https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry) reported that Ajeya Cotra, who led METR's Anthropic work, called Model 7 a \"huge jump\" in what a model can work out without writing down its reasoning. The article says METR finished most of its testing by early November, before Anthropic began using Model 7 internally. This is an outside researcher's opinion of the model, not a test of the automated R&D threshold or of the speed-up estimate, so the status stays at unverified."
         }
       ]
     },
