@@ -2,6 +2,65 @@
   "updated": "2026-12-26",
   "claims": [
     {
+      "id": "anthropic-model-8-speed-limit-pilot",
+      "title": "Anthropic's 14-day \"speed limit\" kept its newest model almost entirely off work that makes future models more capable",
+      "claim": "Anthropic says that for 14 days after training its internal Model 8, only about 0.3% of the model's compute went to capabilities research, against about 12% for Model 7 in its first 14 days, and that the pilot \"largely worked\".",
+      "who": "Anthropic",
+      "date": "2026-12-21",
+      "topic": "Safety",
+      "status": "unverified",
+      "verdict": "The figures are Anthropic's own measurement of its own staff, made by an internal AI agent sorting a sample of transcripts and jobs. Anthropic published a redacted copy of the policy but not the usage data, and its post names no outside auditor. Axios reported that a dozen people close to the company call the wider slowdown pledge largely hollow, but they are unnamed and dispute what the pause covers, not the 0.3% figure. Still missing: usage data others can inspect, and a check by a named independent party.",
+      "caveats": [
+        "Anthropic's post gives a 95% range of 0.1% to 1.1% for Model 8 and 11% to 14% for Model 7.",
+        "The estimate leaves out tools outside Anthropic's main AI research platform, restricted-access projects, and compute for continued evaluation and training, which the policy allowed.",
+        "Anthropic lists violations it calls \"generally minor and unintentional\", including a researcher who began building an automated search for compute multipliers before learning the policy applied.",
+        "Anthropic dropped the rule keeping Model 8's maths and science results out of training, saying it could not enforce it reliably. Its check found no prohibited training data, but it says it \"may have missed some\".",
+        "Anthropic says: \"Our approach wasn't designed to stop someone determined to get around the rules.\"",
+        "Anthropic says: \"This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves.\"",
+        "Early tests rated Model 8 no better overall than Model 7, The Next Web reports from Anthropic's post, so the pilot did not test a large capability jump.",
+        "The claim covers one model's use for 14 days. It says nothing about whether Anthropic's overall research slowed.",
+        "This tracker could not open the Axios report and reads it through The Next Web."
+      ],
+      "pushback": [
+        {
+          "who": "Axios, citing a dozen unnamed people close to Anthropic",
+          "said": "reported that the sources call the wider pledge to slow down \"largely hollow\": experiments that decide how the next model is built continue and will speed up the delayed training run, and one insider called a six-week delay \"meaningless\", as described by The Next Web. The sources are anonymous, so this does not change the status.",
+          "url": "https://thenextweb.com/news/anthropic-ai-speed-limit-model-8-pilot-axios-hollow"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anthropic, December 21: Piloting a speed limit on AI self-improvement",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+          "label": "The Next Web, December 22: Anthropic says its AI speed limit worked, but Axios sources call it hollow",
+          "url": "https://thenextweb.com/news/anthropic-ai-speed-limit-model-8-pilot-axios-hollow"
+        },
+        {
+          "label": "Axios, December 22: Inside Anthropic's \"meaningless\" pause (not opened by this tracker)",
+          "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "status": "unverified",
+          "note": "Anthropic published the pilot results (https://www.anthropic.com/news/piloting-a-speed-limit): about 0.3% of Model 8's compute went to capabilities work in the 14 days after training ended on December 3, against about 12% for Model 7."
+        },
+        {
+          "date": "2026-12-22",
+          "status": "unverified",
+          "note": "The Next Web (https://thenextweb.com/news/anthropic-ai-speed-limit-model-8-pilot-axios-hollow) reported the results and an Axios report (https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research, not opened) in which a dozen unnamed people close to the company call the wider slowdown pledge largely hollow."
+        },
+        {
+          "date": "2026-12-26",
+          "status": "unverified",
+          "note": "Entry added. Set to unverified: the figures are Anthropic's own, measured by its own agent under rules it wrote, the usage data is not published, and the post names no outside auditor. The criticism reported by Axios comes from unnamed sources and concerns the scope of the pause, not the measurement."
+        }
+      ]
+    },
+    {
       "id": "claude-apollo-8-nuclear-test-photo",
       "title": "Claude found a 1968 Chinese nuclear test in an Apollo 8 photo that went unnoticed for 58 years",
       "claim": "An Anthropic researcher says Claude Opus 5.6, asked for space photos of nuclear tests, pointed to a bright dot over western China in an Apollo 8 photo taken on December 27, 1968, the day China tested a hydrogen bomb at Lop Nur.",
@@ -283,6 +342,11 @@
           "date": "2026-12-25",
           "status": "review",
           "note": "Re-checked. The repository (https://github.com/anthropics/crypto-notes) still shows a single commit and the same README, with no errata or corrections listed on its front page. No new outside review of the notes and no named cryptographer's check of a specific result was found in a source this tracker could open, so the status stays at under review."
+        },
+        {
+          "date": "2026-12-26",
+          "status": "review",
+          "note": "Re-checked. The repository (https://github.com/anthropics/crypto-notes) still shows a single commit and the same README, with no errata or corrections. Symbolic Software's review could still not be opened, and no named cryptographer's check of a specific result was found in a source this tracker could open, so the status stays at under review."
         }
       ]
     },
@@ -811,6 +875,11 @@
           "date": "2026-12-25",
           "status": "review",
           "note": "Re-checked. Scientific American's report (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) still carries only its December 20 breaking-news note and reports no objection. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows no entry after December 19, no correction and no withdrawal. Scientific American's year-end review of AI and maths, published December 23 (https://www.scientificamerican.com/article/ai-comes-for-math/), does not, as read here, report a check of this proof. No named expert's check of the formal statement against the conjecture and no specific objection was found, so the status stays at under review."
+        },
+        {
+          "date": "2026-12-26",
+          "status": "review",
+          "note": "Re-checked. Scientific American's report (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) still carries only its December 20 breaking-news note, with no correction and no objection by a named mathematician. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows no entry after December 19, no correction and no withdrawal. No public record of an outside check was found in a source this tracker could open, so the status stays at under review."
         }
       ]
     },
