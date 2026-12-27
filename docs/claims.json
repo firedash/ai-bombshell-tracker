@@ -1080,7 +1080,7 @@
       "caveats": [
         "The claim is the rank statement only. OpenAI's release notes say the result \"leaves the leading coefficient undetermined in general\", so the full Birch and Swinnerton-Dyer formula for curves over the rationals is not claimed.",
         "The Next Web reports that the paper presents the rank statement as the form in the Clay Mathematics Institute's official problem description, written by Andrew Wiles. This tracker did not open Clay's description.",
-        "Scientific American's headline says OpenAI \"solves\" the problem. Its own text says the result does not fully prove the formula, and the report is marked as breaking news that will be updated.",
+        "Scientific American's headline says OpenAI \"solves\" the problem. Its own text says the result \"doesn’t fully prove that formula\" but that the proof \"resolves the Clay problem as written\". The second statement is the magazine's own and is not attributed to a named expert. The report is marked as breaking news that will be updated.",
         "Sutherland finished confirming that the Lean proof is correct close to 1 AM Eastern time on December 20, Scientific American reported. It does not say what tools he used or where he recorded the check.",
         "The OpenAI staff member who opened the pull request wrote: \"I did not run Lean or Comparator locally.\" They compared the six main theorem statements with OpenAI's own reference versions and reported that all six match. That is an in-house comparison of text, not an outside check.",
         "The pull request adds 23,624 files, of which 23,600 are Lean files. The main manuscript runs to nearly 1,000 pages by Scientific American's account.",
@@ -1180,6 +1180,11 @@
           "date": "2026-12-27",
           "status": "review",
           "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 19 as its latest entry, with no correction, withdrawal or outside review of these papers. Search results point to reports that describe Andrew Sutherland's check of the Lean files in more detail, but every page carrying that account is on a host this tracker could not open, so nothing from them is recorded. No specific objection by a named mathematician was found, so the status stays at under review."
+        },
+        {
+          "date": "2026-12-27",
+          "status": "review",
+          "note": "Re-checked later the same day. Completed the caveat on Scientific American's report (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/): it says the result does not prove the full formula, and it also says the proof \"resolves the Clay problem as written\". This entry had recorded only the first point. The report is not new; its page data shows a last edit on December 21. It names no expert who compared the Lean statement with the conjecture, so the status stays at under review."
         }
       ]
     },
