@@ -2,6 +2,99 @@
   "updated": "2026-12-27",
   "claims": [
     {
+      "id": "caixin-ai-hack-chinese-payment-firms",
+      "title": "AI-assisted hackers hit more than 50 Chinese payment firms in Christmas week",
+      "claim": "The Chinese financial news outlet Caixin reports that AI-assisted cyberattacks hit more than 50 third-party payment firms in China during Christmas week.",
+      "who": "Caixin",
+      "date": "2026-12-26",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "This rests on one outlet's report, which others have repeated. TechCrunch's account names no AI tool and gives no technical evidence that AI was used. Still missing: a statement on the record from a regulator, a bank or an affected firm, and forensic details others can check.",
+      "caveats": [
+        "This tracker could not open Caixin's report or the Reuters story based on it. Its account comes from TechCrunch.",
+        "TechCrunch says it remains unclear which AI tools were used, and whether flaws in the business software itself played a role.",
+        "The attackers are believed to have broken into companies' internal business systems and used their direct links to banks to make unauthorised transactions, TechCrunch reports.",
+        "Many of the affected companies used business management software from providers such as Kingdee, along with services that connect company systems directly to banks, according to TechCrunch. That does not show the software was at fault.",
+        "At least one business lost hundreds of thousands of dollars, TechCrunch reports. It gives no total loss and names no victim.",
+        "Caixin calls these the first reported cases in China since AI-linked attacks on financial systems rose worldwide in late September, according to TechCrunch.",
+        "TechCrunch does not say who was behind the attacks."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Caixin, December 26: the original report, in Chinese (not opened by this tracker)",
+          "url": "https://finance.caixin.com/2026-12-26/102519369.html"
+        },
+        {
+          "label": "TechCrunch, December 27: Asia-Pacific ends 2026 on high cyber alert",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
+        {
+          "label": "Reuters, December 27: AI-powered hack hits over 50 Chinese payment firms, Caixin reports (not opened by this tracker)",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "status": "unverified",
+          "note": "Caixin published its report (https://finance.caixin.com/2026-12-26/102519369.html, not opened; the date is taken from its address)."
+        },
+        {
+          "date": "2026-12-27",
+          "status": "unverified",
+          "note": "TechCrunch reported Caixin's findings (https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/). Entry added the same day. Set to unverified: the claim traces back to a single outlet, the AI tools are not identified, and the report opened cites no named official, company or investigator confirming that AI was used. Repeat coverage of one report is not independent confirmation."
+        }
+      ]
+    },
+    {
+      "id": "korea-customs-suspected-ai-hack",
+      "title": "A suspected AI hack of South Korea's customs site exposed data on about 860,000 travellers",
+      "claim": "The Korea Customs Service says a suspected AI-powered hack of its traveller declaration site may have exposed the personal data of about 860,000 people.",
+      "who": "Korea Customs Service",
+      "date": "2026-12-25",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The agency itself disclosed the breach, but the AI link is its word only. It has not explained why it thinks AI was used, The Next Web reports, citing Reuters. Still missing: the technical basis for that judgement, and confirmation from a named independent investigator.",
+      "caveats": [
+        "The one clue reported is \"fast, automated access\" from outside, spotted at about 5pm on December 22, according to The Next Web, citing Digital Daily. Automated access alone does not show that AI was in control.",
+        "The 860,000 figure is an estimate. The agency is still working out the size of the breach and how the attackers got in, The Next Web reports.",
+        "The data that may have leaked includes names, dates of birth and some customs declarations. Only the first three characters of each passport number may have been exposed, The Next Web reports, citing Digital Daily.",
+        "The agency has asked South Korea's spy agency and the internet security agency KISA to help inspect the system, according to The Next Web. No findings from either are reported.",
+        "No suspects have been named. The Next Web mentions the hacking tool Artex only in connection with other attacks, not this one.",
+        "A separate breach of South Korea's K-ETA travel permit site took place on December 13. The customs agency has not said whether the two are linked, The Next Web reports.",
+        "This tracker could not find an agency statement it could open. Its account comes from The Next Web and TechCrunch."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "The Next Web, December 25: Suspected AI hack of South Korea customs site may expose 860,000 travellers",
+          "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+        },
+        {
+          "label": "TechCrunch, December 27: Asia-Pacific ends 2026 on high cyber alert",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "status": "unverified",
+          "note": "The body that runs the site for the agency spotted fast, automated access from outside, and the agency blocked it, as reported by The Next Web (https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers)."
+        },
+        {
+          "date": "2026-12-25",
+          "status": "unverified",
+          "note": "The Korea Customs Service disclosed the breach and said AI was suspected, The Next Web reported (https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers). It did not explain the basis for that view."
+        },
+        {
+          "date": "2026-12-27",
+          "status": "unverified",
+          "note": "Entry added, with the earlier dates above taken from the sources. TechCrunch (https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) also describes the attack as suspected to be AI-linked. Set to unverified: the AI attribution is the agency's own suspicion, with no published evidence and no named outside confirmation. No specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
       "id": "ivanti-itsm-cloud-artex-attack",
       "title": "An AI-driven attack using ARTEX forced Ivanti to shut down its IT helpdesk cloud",
       "claim": "Ivanti says the attack that led it to suspend all its cloud-hosted IT service management environments was automated with AI tooling, \"including at least ARTEX\".",
