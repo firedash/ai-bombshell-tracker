@@ -2,6 +2,61 @@
   "updated": "2026-12-27",
   "claims": [
     {
+      "id": "ivanti-itsm-cloud-artex-attack",
+      "title": "An AI-driven attack using ARTEX forced Ivanti to shut down its IT helpdesk cloud",
+      "claim": "Ivanti says the attack that led it to suspend all its cloud-hosted IT service management environments was automated with AI tooling, \"including at least ARTEX\".",
+      "who": "Ivanti",
+      "date": "2026-12-21",
+      "topic": "Security",
+      "status": "review",
+      "verdict": "The breach and shutdown are well documented, and Microsoft has published addresses, a timeline and search queries that defenders can check. Microsoft separately assesses that the attacker used an AI agent framework for hacking, but it infers this from the pattern of activity and does not name ARTEX as the tool. Still missing: evidence for the ARTEX link itself, and confirmation of the AI tooling by a named party that rests on more than inference.",
+      "caveats": [
+        "Microsoft's wording is \"we assess that the actor used an agentic offensive framework (AOF) to automate it\". Its post does not say which framework.",
+        "Microsoft's reasons are indirect. It describes sign-ins spread over 23 rotating internet addresses and a sequence of broad search, selection and retrieval that it calls \"consistent with an automated workflow\". Automation alone does not prove that AI agents were in control.",
+        "The reports opened do not say what evidence Ivanti has for naming ARTEX. This tracker could not open Ivanti's advisory.",
+        "Microsoft says a database of credentials that customers had shared with Ivanti's product was accessed. It does not say how the attacker got in. Ivanti says there is no evidence of a zero-day flaw, The Hacker News reported.",
+        "Ivanti said it knew of only \"a handful of customers whose data may have been impacted\", and that hundreds of customers had reported attempted exploitation, The Hacker News reported.",
+        "Microsoft says the attacker used the stolen credentials to sign in to customers' own Microsoft accounts and search mailboxes. It gives no total number of affected organisations.",
+        "Microsoft tracks the attacker as Storm-3429. The reports opened do not identify who is behind it."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Microsoft Security Blog, December 22: Storm-3429 uses AOFs and targets Ivanti integration credentials",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        },
+        {
+          "label": "Ivanti: security incident advisory (not opened by this tracker)",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident"
+        },
+        {
+          "label": "The Next Web, December 22: Ivanti pulls its helpdesk cloud offline after an AI-driven ARTEX attack",
+          "url": "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms"
+        },
+        {
+          "label": "The Hacker News, December 22: Microsoft links Ivanti credential abuse to suspected AI-assisted Storm-3429 campaign",
+          "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "status": "review",
+          "note": "Ivanti publishes an advisory saying all its ITSM cloud environments are suspended, according to Microsoft's timeline (https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/). The advisory blames automated AI tooling, \"including at least ARTEX\", The Next Web reported (https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms)."
+        },
+        {
+          "date": "2026-12-22",
+          "status": "review",
+          "note": "Microsoft publishes its analysis (https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) and says it assesses that an agentic offensive framework automated the activity. Ivanti tells customers to treat the credentials they stored in the platform as compromised, The Next Web reported (https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms)."
+        },
+        {
+          "date": "2026-12-27",
+          "status": "review",
+          "note": "Entry added, with the earlier dates above taken from the sources. Set to under review: Microsoft's indicators and reasoning are public (https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/), so there is evidence others can inspect. Not set to substantiated: Microsoft's view that an AI framework was used is an inference, its post does not name ARTEX as the tool, and the reports opened (https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms, https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) describe no evidence for that link. No specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
       "id": "science-study-chatbots-abandon-medical-advice",
       "title": "AI chatbots drop safe medical advice in most conversations once the user pushes back",
       "claim": "A study in Science says 13 AI models gave minimally safe medical advice at first 95.6% of the time, but 82.6% of those conversations ended in a safety failure after the user pushed back.",
@@ -1076,9 +1131,11 @@
       "date": "2026-12-19",
       "topic": "Maths",
       "status": "review",
-      "verdict": "The four manuscripts and a Lean proof are public, so the evidence can be inspected. Scientific American reports that Andrew Sutherland of MIT independently confirmed the Lean proof, but it gives no detail of the check, this tracker found no public record of it, and The Next Web reported the same day that OpenAI names no outside checker. A compile check also does not show that the formal statement is the conjecture as number theorists pose it, so this tracker chose under review, the more cautious status. Still missing: a public record of a named outside check, a named expert's confirmation that the Lean statement matches the conjecture, and expert review of the written papers.",
+      "verdict": "The manuscripts and a Lean proof are public, so the evidence can be inspected. OpenAI has since gone further and claims the full formula too, in eight papers dated December 25, with no outside check of those found. Scientific American reports that Andrew Sutherland of MIT independently confirmed the Lean proof of the first, rank-only result, but it gives no detail of the check, this tracker found no public record of it, and The Next Web reported the same day that OpenAI names no outside checker. A compile check also does not show that the formal statement is the conjecture as number theorists pose it, so this tracker chose under review, the more cautious status. Still missing: a public record of a named outside check, a named expert's confirmation that the Lean statement matches the conjecture, and expert review of the written papers.",
       "caveats": [
-        "The claim is the rank statement only. OpenAI's release notes say the result \"leaves the leading coefficient undetermined in general\", so the full Birch and Swinnerton-Dyer formula for curves over the rationals is not claimed.",
+        "The claim tracked here is the rank statement. OpenAI's December 19 release notes say that result \"leaves the leading coefficient undetermined in general\". Its December 25 papers claim the rest of the formula as well, for every abelian variety over a number field, a wider class that includes elliptic curves.",
+        "Andrew Sutherland's reported check was finished on December 20. It predates the December 25 papers and cannot cover them.",
+        "OpenAI's Lean notes for the December 25 papers say Lean proves the full formula. The notes report no build result and name no outside checker. For twisted versions, they say Lean gives only the order of vanishing, not the leading coefficient.",
         "The Next Web reports that the paper presents the rank statement as the form in the Clay Mathematics Institute's official problem description, written by Andrew Wiles. This tracker did not open Clay's description.",
         "Scientific American's headline says OpenAI \"solves\" the problem. Its own text says the result \"doesn’t fully prove that formula\" but that the proof \"resolves the Clay problem as written\". The second statement is the magazine's own and is not attributed to a named expert. The report is marked as breaking news that will be updated.",
         "Sutherland finished confirming that the Lean proof is correct close to 1 AM Eastern time on December 20, Scientific American reported. It does not say what tools he used or where he recorded the check.",
@@ -1089,7 +1146,7 @@
         "The proof's tools appear to come from \"arithmetic tensor geometry\", Scientific American reported. That framework underlies OpenAI's earlier papers tracked as openai-abc-schanuel-extended-rh and openai-beal-conjecture, which are themselves still under review.",
         "Clay requires publication and at least two years of scrutiny before a prize, and has not publicly accepted the result, The Next Web reported, citing The Verge.",
         "The model is not named. OpenAI's repository describes its manuscripts as raw research data, according to The Next Web.",
-        "This tracker opened the release notes, the Lean notes and the pull request, not the PDFs or the Lean files. It could not open reports by The Verge and The Decoder."
+        "This tracker opened the release notes, the Lean notes and the pull requests, not the PDFs or the Lean files. It could not open reports by The Verge and The Decoder."
       ],
       "pushback": [],
       "sources": [
@@ -1104,6 +1161,14 @@
         {
           "label": "OpenAI math repository: pull request adding the December 19 papers and Lean files",
           "url": "https://github.com/openai/math/pull/10"
+        },
+        {
+          "label": "OpenAI math repository: Lean notes for the December 25 papers on the full formula",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/387.md"
+        },
+        {
+          "label": "OpenAI math repository: pull request adding the December 25 papers, merged December 27",
+          "url": "https://github.com/openai/math/pull/11"
         },
         {
           "label": "OpenAI math repository",
@@ -1185,6 +1250,11 @@
           "date": "2026-12-27",
           "status": "review",
           "note": "Re-checked later the same day. Completed the caveat on Scientific American's report (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/): it says the result does not prove the full formula, and it also says the proof \"resolves the Clay problem as written\". This entry had recorded only the first point. The report is not new; its page data shows a last edit on December 21. It names no expert who compared the Lean statement with the conjecture, so the status stays at under review."
+        },
+        {
+          "date": "2026-12-27",
+          "status": "review",
+          "note": "OpenAI added eight more manuscripts, dated December 25, to its repository (https://github.com/openai/math/pull/11). Its history file (https://github.com/openai/math/blob/main/history.md) says they prove that the leading coefficient of the L-function has exactly the value Birch and Swinnerton-Dyer predicted, for every abelian variety over a number field. That is the full formula, which the December 19 papers left open. The same update makes a one-sentence correction to a proof in the December 19 finiteness paper and says the theorem is unchanged. The Lean notes (https://github.com/openai/math/blob/main/lean/docs/387.md) name no outside checker. The new claim is recorded here and not as its own entry, because no report on it by a major outlet could be opened. A wider claim from the same lab does not confirm the first one, so the status stays at under review."
         }
       ]
     },
