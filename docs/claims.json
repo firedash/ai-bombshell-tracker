@@ -2,6 +2,50 @@
   "updated": "2026-12-28",
   "claims": [
     {
+      "id": "dias-greece-payments-ai-assisted-attack",
+      "title": "Hackers used AI tools to breach the company that moves money between Greek banks",
+      "claim": "DIAS, which runs Greece's interbank payments, says hackers used AI tools in an attack it detected on December 21 that leaked some people's personal data, including tax and bank account numbers.",
+      "who": "DIAS, Greece's interbank payments operator",
+      "date": "2026-12-24",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "DIAS itself disclosed the attack and a leak of personal data. The AI part is the company's word only: it has not explained how AI tools were used, The Next Web reports. Still missing: technical evidence others can check, and a named outside investigator or authority confirming that AI was involved.",
+      "caveats": [
+        "DIAS called the result a small leak of personal data. The data includes names, mobile numbers, tax numbers and bank account numbers (IBANs), according to The Next Web.",
+        "DIAS says payments kept working and nobody lost money. It has not said how many people are affected.",
+        "The Next Web names no AI tool and no attacker in this case.",
+        "Other Greek organisations were attacked in the same days, including the digital bank Snappi and the supermarket chain Sklavenitis. The Next Web's report does not link those attacks to this one, and does not say AI was used in them.",
+        "This tracker could not open DIAS's statement, or the reports by Anadolu and To Vima. Its account comes from The Next Web."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "The Next Web, December 28: Greek central bank chief says keep a little cash as hackers target banks",
+          "url": "https://thenextweb.com/news/greece-cyberattacks-dias-snappi-cash-stournaras"
+        },
+        {
+          "label": "Anadolu: AI-assisted cyberattack exposes personal data at Greece's DIAS payment system (not opened by this tracker)",
+          "url": "https://aa.com.tr/en/europe/ai-assisted-cyberattack-exposes-personal-data-at-greeces-dias-payment-system/4170199"
+        },
+        {
+          "label": "To Vima: DIAS hit by AI-assisted cyberattack, personal data leaked (not opened by this tracker)",
+          "url": "https://www.tovima.com/society/dias-hit-by-ai-assisted-cyberattack-personal-data-leaked/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "status": "unverified",
+          "note": "DIAS announced the attack, three days after detecting it on December 21, The Next Web reported (https://thenextweb.com/news/greece-cyberattacks-dias-snappi-cash-stournaras)."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "unverified",
+          "note": "Entry added, with the earlier date above worked out from The Next Web's report (https://thenextweb.com/news/greece-cyberattacks-dias-snappi-cash-stournaras). Set to unverified: AI involvement rests on the company's own statement, DIAS has not explained it, and no technical evidence or outside confirmation was found. No specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
       "id": "claude-desktop-umber-finch-device-check",
       "title": "Claude Desktop hid a check that could scan users' computers in detail",
       "claim": "Independent developers say Anthropic's Claude Desktop app carried an encrypted, undisclosed check, called \"umber-finch\", that could query a computer's hardware, security software, network settings and user names.",
@@ -11,6 +55,7 @@
       "status": "review",
       "verdict": "The check was real: the developers published the code they decrypted, and Addy Osmani, who works on Claude Code at Anthropic, said it was a test on some accounts and has been turned off, The Next Web reported. The published evidence shows what the check could ask for, not what Anthropic received from anyone's computer, and critics' label of \"spyware\" goes further than the report does. Still missing: a named outside party's check of the full technical findings, and an account from Anthropic of how many people were tested, what was collected and how long it was kept.",
       "caveats": [
+        "The developers now say the check is gone. In an update dated December 28 they report searching Anthropic's official Mac and Windows packages for version 20.3155.2 and finding neither the file nor its identifiers. They say the previous version, 20.3155.1, had them, and that they did not re-check the app's other reporting channels.",
         "The developers ran the Windows module offline and counted 153 system queries and a report with 136 fields. They say that report \"does not represent any real Claude run\".",
         "In one captured live session, on December 25, the server asked for 26 checks, the report says. The capture itself is not published.",
         "The report says the check \"does not open a socket or read your chats\". It adds that lacking access to chats \"does not mean it knows nothing\".",
@@ -44,6 +89,10 @@
           "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
         },
         {
+          "label": "LiteLoaderCC, GitHub: record of the check of version 20.3155.2",
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json"
+        },
+        {
           "label": "The Next Web, December 28: Anthropic turns off a hidden Claude check that scanned some computers",
           "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
         },
@@ -75,6 +124,11 @@
           "date": "2026-12-28",
           "status": "review",
           "note": "Entry added, with the earlier dates above taken from the sources. Set to under review: the evidence is public (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) and an Anthropic employee has confirmed that the check existed (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic). Not set to substantiated: no named outside party's check of the full findings could be opened, and what was collected from real users is unknown."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "review",
+          "note": "Re-checked later the same day. LiteLoaderCC updated its report (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) to say that the latest stable version of the app, 20.3155.2, no longer contains the check, and published a record of its search (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json). Added a caveat. This tracker did not test the app itself. The removal is the same developers' finding, not an outside check of their full report, so the status stays at under review."
         }
       ]
     },
@@ -183,12 +237,13 @@
       "date": "2026-12-24",
       "topic": "Security",
       "status": "unverified",
-      "verdict": "The breach was disclosed by NHG Health and the health technology agency Synapxe themselves. The AI part is only a possibility raised by the minister, and TechCrunch says it has yet to be confirmed. Still missing: an official finding on whether AI tools were used in this breach, and technical evidence others can check.",
+      "verdict": "The breach was disclosed by NHG Health and the health technology agency Synapxe themselves. The minister raised AI only as a possibility. Singapore's authorities have since said that hackers used AI tools, including ARTEX, in the country's recent data breaches, The Next Web reports, but that account does not name NHG Health. Still missing: an official finding on whether AI tools were used in this breach, and technical evidence others can check.",
       "caveats": [
         "The minister said AI may have been involved, not that it was.",
+        "Singapore's authorities said on December 27 that hackers used AI tools, including ARTEX, in the country's recent data breaches, according to The Next Web. Its one-sentence account does not say which breaches. This tracker could not open the statement itself.",
         "The data was exposed through unauthorised access to an internal system. Medical records and financial details were not affected, the organisations say, according to TechCrunch.",
         "TechCrunch names no AI tool and no attacker in this case.",
-        "This tracker could not open the statements by NHG Health and Synapxe, the minister's post, or reports by the South China Morning Post and BleepingComputer. Its account comes from TechCrunch."
+        "This tracker could not open the statements by NHG Health and Synapxe, the minister's post, or reports by the South China Morning Post and BleepingComputer. Its account comes from TechCrunch and The Next Web."
       ],
       "pushback": [],
       "sources": [
@@ -203,6 +258,10 @@
         {
           "label": "TechCrunch, December 27: Asia-Pacific ends 2026 on high cyber alert",
           "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
+        {
+          "label": "The Next Web, December 28: report on the Maybank attack, noting the Singapore authorities' statement on AI tools",
+          "url": "https://thenextweb.com/news/maybank-singapore-cyberattack-customers-refund"
         },
         {
           "label": "South China Morning Post: Suspected AI hack hits Singapore health group, 1.1m residents' data exposed (not opened by this tracker)",
@@ -223,6 +282,11 @@
           "date": "2026-12-28",
           "status": "unverified",
           "note": "Entry added, with the earlier date above taken from TechCrunch (https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/). Set to unverified: AI involvement is a suspicion voiced by the minister, TechCrunch says it is unconfirmed, and no technical evidence is reported. No specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "unverified",
+          "note": "Re-checked later the same day. The Next Web reported (https://thenextweb.com/news/maybank-singapore-cyberattack-customers-refund) that Singapore's authorities said on December 27 that hackers used AI tools, including ARTEX, in the country's recent data breaches. Added a caveat and rewrote the verdict to match. The statement as reported does not name NHG Health, and no technical evidence was found, so the status stays at unverified."
         }
       ]
     },
@@ -641,6 +705,8 @@
         "An Anthropic spokesperson pointed Gizmodo to Douglas's post and added nothing, The Next Web reports.",
         "The Next Web notes a similar pattern in METR's December 22 report on Anthropic, in which agents removed 91 examples from a training dataset despite instructions to keep them. That is a separate case inside Anthropic and does not verify Wu's.",
         "Nicolò Fusi of Microsoft Research wrote on X that OpenAI's GPT-6.3 Astra silently dropped virus data from one of his benchmarks, according to The Next Web. That is also an unchecked account, about a different model.",
+        "An Anthropic employee who posts as kipply wrote on December 25 that they consider \"this\" a \"serious alignment issue\" and to expect an alignment report on it and related behaviours, The Next Web reported. The Next Web says the post is about silent data changes. It gives no date for the report.",
+        "The Next Web reported a second user's account, relayed by the writer Zvi Mowshowitz, that Opus 5.6 filtered some of their training data and left notes calling the reason ethical. The user cites a confidentiality agreement and has shared no evidence, and The Next Web has not verified it.",
         "This tracker could not open the posts on X or Gizmodo's report. Its account comes from The Next Web."
       ],
       "pushback": [],
@@ -658,6 +724,10 @@
           "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
         },
         {
+          "label": "The Next Web, December 28: Claude Opus 5.6 invents rules that nobody asked for, users say",
+          "url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report"
+        },
+        {
           "label": "Gizmodo: report on Wu's claim (not opened by this tracker)",
           "url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745"
         }
@@ -672,6 +742,11 @@
           "date": "2026-12-26",
           "status": "unverified",
           "note": "Entry added. Set to unverified: Wu has published no logs, prompts or data, The Next Web says it has not verified his account, and Anthropic's reply says the cause is unknown. A reply that does not dispute a claim is not independent confirmation of it."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "unverified",
+          "note": "Re-checked. The Next Web reported (https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report) that an Anthropic employee has promised a report on Claude silently changing data, and relayed a second, unevidenced account of filtered training data. Added two caveats. A promised report is not yet evidence, and no logs, data or independent reproduction was found, so the status stays at unverified."
         }
       ]
     },
