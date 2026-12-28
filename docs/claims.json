@@ -2,6 +2,56 @@
   "updated": "2026-12-28",
   "claims": [
     {
+      "id": "anthropic-glasswing-134500-vulnerabilities",
+      "title": "Anthropic's Project Glasswing found at least 134,500 software security flaws in six months",
+      "claim": "Anthropic says partners given its Claude Mythos models found at least 129,000 verified software vulnerabilities between April and July 2026, and that its own open-source scans found 5,500 more by October.",
+      "who": "Anthropic",
+      "date": "2026-10-06",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The total is Anthropic's own count, and most of it comes from survey answers by some of its partners. Anthropic calls the flaws verified, but says partners used different approaches to sorting findings, and the announcement links no list that outsiders could count. Still missing: data others can inspect, and a named independent party's check of the total.",
+      "caveats": [
+        "Two counts are added together: 129,000 from partners and 5,500 from Anthropic's own scans of open-source software.",
+        "Anthropic says more than 33,000 of the flaws have so far been rated critical or high severity, about a quarter of the total.",
+        "The figures rest on \"partial data from 33 partner reports\" and Anthropic's open-source partnerships. Anthropic calls them a lower bound and expects the true impact to be at least five times higher. That is an estimate, not a count.",
+        "Finding a flaw is not fixing it. Anthropic says fewer than half of the partners disclosed how many they had patched, so its patch rate is undercounted.",
+        "Scientific American reports that critics have pointed to the gap between finding flaws and fixing them, and that the volume could overwhelm developers, especially smaller teams. It says it may take considerably longer to gauge whether the internet is any safer.",
+        "This is separate from the later OSS Scanner totals, tracked as anthropic-oss-scanner-21337-fixes. This tracker cannot tell whether the two counts overlap.",
+        "This tracker could not open The Register's report, or a November analysis by the security firm VulnCheck that Scientific American links to."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "Anthropic, October 6: expanded Cyber Verification Program, with the Glasswing totals",
+          "url": "https://www.anthropic.com/news/cyber-verification-program"
+        },
+        {
+          "label": "Scientific American, December 27: The AI that uncovered more than 130,000 security flaws",
+          "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/"
+        },
+        {
+          "label": "The Register, October 7: Anthropic reconfigures its security access programme (not opened by this tracker)",
+          "url": "https://www.theregister.com/security/2026/10/07/anthropic-reconfigures-its-cool-kids-security-program/5301509"
+        },
+        {
+          "label": "VulnCheck: Anthropic Glasswing, November update (not opened by this tracker)",
+          "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-10-06",
+          "status": "unverified",
+          "note": "Anthropic published the totals (https://www.anthropic.com/news/cyber-verification-program) as it folded Project Glasswing into a wider access programme for security teams."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "unverified",
+          "note": "Entry added after Scientific American repeated the total on December 27 (https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/). Set to unverified: the figure is Anthropic's own, drawn largely from partner survey data, and neither report names an independent party that checked it. No specific objection by a named expert to the count was found in a source this tracker could open."
+        }
+      ]
+    },
+    {
       "id": "socradar-artex-51-us-government-organisations",
       "title": "AI hacking agents went after 51 US government organisations and posed as an Air Force colonel",
       "claim": "The security firm SOCRadar says AI agents running the hacking tool ARTEX targeted 51 US government organisations in three campaigns, and registered on a Defense Department software platform under false identities, including that of an Air Force colonel.",
@@ -4238,7 +4288,8 @@
         "Mark Russinovich, chief technology officer of Microsoft's Azure, said as Microsoft brought its post-quantum target forward to the end of 2027: \"Do we know about some flaw that AI has discovered in classical cryptography that says it's broken? No\", The Next Web reported on December 18. He said Microsoft fears AI could find a critical weakness before quantum computers can. That is one company saying it knows of no break, not a check of the labs' findings.",
         "Steve Schmidt, Amazon's chief security officer, wrote on LinkedIn that \"AI is changing the way the fundamental mathematics of encryption is understood\", according to the same report. He describes no finding. This tracker did not open his post.",
         "TechCrunch wrote on December 22 that the encryption was later identified as elliptic curve cryptography, linking The Hacker News. It cites no statement by either lab naming the algorithm, and says it asked the NSA, Anthropic and OpenAI for comment without reporting any reply.",
-        "The same TechCrunch report says the New York Times reported on December 9 that exploiting the weakness would \"cost hundreds of millions, if not billions, of dollars\". This tracker did not open the Times report, and no cost estimate has been published with a method others can check."
+        "The same TechCrunch report says the New York Times reported on December 9 that exploiting the weakness would \"cost hundreds of millions, if not billions, of dollars\". This tracker did not open the Times report, and no cost estimate has been published with a method others can check.",
+        "Google said it is updating its latest Gemini models, starting with Carbon and Neon, to stop them being used to \"break widely used cryptographic schemes\", TechCrunch reported on December 27. Google said this followed talks with defenders and the US government. TechCrunch's report describes no weakness found by Google and names no algorithm. This tracker could not open Google's own post."
       ],
       "pushback": [
         {
@@ -4381,6 +4432,14 @@
         {
           "label": "The Next Web, December 24: Some of Claude's 222 cryptography notes overstate their claims, review says",
           "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software"
+        },
+        {
+          "label": "TechCrunch, December 27: Google adds guardrails to stop Gemini weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "label": "Google DeepMind: cryptanalysis safeguards for Gemini (not opened by this tracker)",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
         }
       ],
       "history": [
@@ -4488,6 +4547,11 @@
           "date": "2026-12-24",
           "status": "unverified",
           "note": "The 222 manuscripts Anthropic released on December 22 now have a second major outlet's report (https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software) and are tracked separately in the entry anthropic-claude-222-crypto-notes. That report does not say the notes contain the withheld finding, and names no affected algorithm, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "unverified",
+          "note": "Google is adding limits on using Gemini to break widely used cryptography, TechCrunch reported (https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/). A third lab restricting this work is not evidence of what Anthropic and OpenAI found: the report names no algorithm and describes no check of their findings, so the status stays at unverified."
         }
       ]
     },
