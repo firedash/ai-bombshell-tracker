@@ -2,6 +2,83 @@
   "updated": "2026-12-28",
   "claims": [
     {
+      "id": "claude-desktop-umber-finch-device-check",
+      "title": "Claude Desktop hid a check that could scan users' computers in detail",
+      "claim": "Independent developers say Anthropic's Claude Desktop app carried an encrypted, undisclosed check, called \"umber-finch\", that could query a computer's hardware, security software, network settings and user names.",
+      "who": "LiteLoaderCC, an unofficial plugin-tool project",
+      "date": "2026-12-26",
+      "topic": "Safety",
+      "status": "review",
+      "verdict": "The check was real: the developers published the code they decrypted, and Addy Osmani, who works on Claude Code at Anthropic, said it was a test on some accounts and has been turned off, The Next Web reported. The published evidence shows what the check could ask for, not what Anthropic received from anyone's computer, and critics' label of \"spyware\" goes further than the report does. Still missing: a named outside party's check of the full technical findings, and an account from Anthropic of how many people were tested, what was collected and how long it was kept.",
+      "caveats": [
+        "The developers ran the Windows module offline and counted 153 system queries and a report with 136 fields. They say that report \"does not represent any real Claude run\".",
+        "In one captured live session, on December 25, the server asked for 26 checks, the report says. The capture itself is not published.",
+        "The report says the check \"does not open a socket or read your chats\". It adds that lacking access to chats \"does not mean it knows nothing\".",
+        "It counted key presses and mouse events over five seconds, but did not read which keys were pressed or where the mouse was, according to the report.",
+        "The report found no personal setting to turn the check off. It says the check ran only when Anthropic switched it on remotely.",
+        "Osmani's reason, as quoted by The Next Web, is that the test was meant to help catch \"account farms\" and resellers. He said Anthropic may share more if it makes the check part of its defences against abuse.",
+        "The report says its analysis of the code \"proves capability, not that any specific check caused any specific decision\". It does not show that the check led to any account being banned.",
+        "The Next Web reported that another outlet, Sulat, found the file in some official versions of the app and not in others. This tracker could not open Sulat's report.",
+        "In July Anthropic removed hidden tracking code from Claude Code that looked for users in China, according to The Next Web.",
+        "This tracker read the developers' report and file list. It did not run or decrypt the code, and could not open Osmani's posts. It relies on The Next Web for what he said."
+      ],
+      "pushback": [
+        {
+          "who": "Addy Osmani, who works on Claude Code at Anthropic",
+          "said": "described the check as a test on some accounts to catch account farms and resellers, and said it did not read chats, as reported by The Next Web. He also said he was not involved in the change and pushed for it to be turned off when he learned of it.",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+        },
+        {
+          "who": "Nadim Kobeissi of Symbolic Software",
+          "said": "called the check spyware and wrote \"Claude is malware. Uninstall it now and switch to alternatives\", as quoted by The Next Web. This is criticism of Anthropic, not of the developers' findings.",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LiteLoaderCC, GitHub: report on Claude's device checks and telemetry",
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"
+        },
+        {
+          "label": "LiteLoaderCC, GitHub: repository, listing the published evidence files",
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
+        },
+        {
+          "label": "The Next Web, December 28: Anthropic turns off a hidden Claude check that scanned some computers",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+        },
+        {
+          "label": "Addy Osmani on X (not opened by this tracker)",
+          "url": "https://x.com/addyosmani/status/2137276318526148657"
+        },
+        {
+          "label": "Cybernews: Claude Desktop device-scanning module sparks spyware claims (not opened by this tracker)",
+          "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/"
+        },
+        {
+          "label": "Sulat, December 28: report on the device check (not opened by this tracker)",
+          "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "status": "review",
+          "note": "LiteLoaderCC published its report and evidence files on GitHub (https://github.com/LiteLoaderCC/claude-risk-control-report). The date is taken from the repository's commit history."
+        },
+        {
+          "date": "2026-12-27",
+          "status": "review",
+          "note": "Osmani confirmed the check on X and said it had been turned off, The Next Web reported (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic)."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "review",
+          "note": "Entry added, with the earlier dates above taken from the sources. Set to under review: the evidence is public (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) and an Anthropic employee has confirmed that the check existed (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic). Not set to substantiated: no named outside party's check of the full findings could be opened, and what was collected from real users is unknown."
+        }
+      ]
+    },
+    {
       "id": "anthropic-glasswing-134500-vulnerabilities",
       "title": "Anthropic's Project Glasswing found at least 134,500 software security flaws in six months",
       "claim": "Anthropic says partners given its Claude Mythos models found at least 129,000 verified software vulnerabilities between April and July 2026, and that its own open-source scans found 5,500 more by October.",
@@ -212,15 +289,18 @@
       "date": "2026-12-26",
       "topic": "Security",
       "status": "unverified",
-      "verdict": "This rests on one outlet's report, which others have repeated. TechCrunch's account names no AI tool and gives no technical evidence that AI was used. Still missing: a statement on the record from a regulator, a bank or an affected firm, and forensic details others can check.",
+      "verdict": "The count of more than 50 firms still rests on one outlet's report, which others have repeated. Several payment firms have since told another Chinese newspaper that they were attacked, The Next Web reported, but that account does not have them saying AI was used. Still missing: a statement on the record from a regulator, a bank or a named affected firm that AI was involved, and forensic details others can check.",
       "caveats": [
-        "This tracker could not open Caixin's report or the Reuters story based on it. Its account comes from TechCrunch.",
+        "This tracker could not open Caixin's report or the Reuters story based on it. Its account comes from TechCrunch and The Next Web.",
         "TechCrunch says it remains unclear which AI tools were used, and whether flaws in the business software itself played a role.",
         "The attackers are believed to have broken into companies' internal business systems and used their direct links to banks to make unauthorised transactions, TechCrunch reports.",
         "Many of the affected companies used business management software from providers such as Kingdee, along with services that connect company systems directly to banks, according to TechCrunch. That does not show the software was at fault.",
         "At least one business lost hundreds of thousands of dollars, TechCrunch reports. It gives no total loss and names no victim.",
         "Caixin calls these the first reported cases in China since AI-linked attacks on financial systems rose worldwide in late September, according to TechCrunch.",
-        "TechCrunch does not say who was behind the attacks."
+        "TechCrunch does not say who was behind the attacks.",
+        "Several payment firms told the National Business Daily that they had been attacked, and one said its defences held, The Next Web reported on December 28. It does not name them. This tracker could not open the newspaper's report.",
+        "A person inside Kingdee told the Chinese outlet Yicai that several large customers had lost between millions and tens of millions of yuan. Neither Kingdee nor Yonyou, another maker of software used by affected firms, has confirmed those sums, according to The Next Web.",
+        "The security company 360 told Yicai it had caught an attack platform built on ARTEX in a decoy system, and Li Jihui of the security firm Qi An Xin told Yicai that AI helped the attackers find flaws and write code while people confirmed the targets and moved the money. The Next Web, which relayed both, does not say outright that either was describing the attacks on these 50 firms."
       ],
       "pushback": [],
       "sources": [
@@ -231,6 +311,10 @@
         {
           "label": "TechCrunch, December 27: Asia-Pacific ends 2026 on high cyber alert",
           "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
+        {
+          "label": "The Next Web, December 28: China's state banks plan up to 15% more for cybersecurity, Reuters reports",
+          "url": "https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms"
         },
         {
           "label": "Reuters, December 27: AI-powered hack hits over 50 Chinese payment firms, Caixin reports (not opened by this tracker)",
@@ -247,6 +331,11 @@
           "date": "2026-12-27",
           "status": "unverified",
           "note": "TechCrunch reported Caixin's findings (https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/). Entry added the same day. Set to unverified: the claim traces back to a single outlet, the AI tools are not identified, and the report opened cites no named official, company or investigator confirming that AI was used. Repeat coverage of one report is not independent confirmation."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "unverified",
+          "note": "Re-checked. The Next Web (https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms) relayed further Chinese reports: payment firms telling the National Business Daily they were attacked, and comments to Yicai by the security companies 360 and Qi An Xin on the use of AI. Added three caveats and rewrote the verdict to match. No named victim or regulator has said AI was used and no forensic detail on these attacks was found, so the status stays at unverified."
         }
       ]
     },
@@ -4289,7 +4378,8 @@
         "Steve Schmidt, Amazon's chief security officer, wrote on LinkedIn that \"AI is changing the way the fundamental mathematics of encryption is understood\", according to the same report. He describes no finding. This tracker did not open his post.",
         "TechCrunch wrote on December 22 that the encryption was later identified as elliptic curve cryptography, linking The Hacker News. It cites no statement by either lab naming the algorithm, and says it asked the NSA, Anthropic and OpenAI for comment without reporting any reply.",
         "The same TechCrunch report says the New York Times reported on December 9 that exploiting the weakness would \"cost hundreds of millions, if not billions, of dollars\". This tracker did not open the Times report, and no cost estimate has been published with a method others can check.",
-        "Google said it is updating its latest Gemini models, starting with Carbon and Neon, to stop them being used to \"break widely used cryptographic schemes\", TechCrunch reported on December 27. Google said this followed talks with defenders and the US government. TechCrunch's report describes no weakness found by Google and names no algorithm. This tracker could not open Google's own post."
+        "Google said it is updating its latest Gemini models, starting with Carbon and Neon, to stop them being used to \"break widely used cryptographic schemes\", TechCrunch reported on December 27. Google said this followed talks with defenders and the US government. TechCrunch's report describes no weakness found by Google and names no algorithm. This tracker could not open Google's own post.",
+        "Google DeepMind's AI agents helped find cheaper attacks on 1,024-bit RSA keys, an old and retired size, about seven weeks before its December 27 announcement, The Next Web reported. Pushmeet Kohli of DeepMind said RSA-2048 was not affected, according to the same report. That is separate from what Anthropic and OpenAI reported to the government. This tracker did not open his post."
       ],
       "pushback": [
         {
@@ -4440,6 +4530,10 @@
         {
           "label": "Google DeepMind: cryptanalysis safeguards for Gemini (not opened by this tracker)",
           "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "label": "The Next Web, December 28: Google bars Gemini from helping to break widely used encryption",
+          "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon"
         }
       ],
       "history": [
@@ -4552,6 +4646,11 @@
           "date": "2026-12-28",
           "status": "unverified",
           "note": "Google is adding limits on using Gemini to break widely used cryptography, TechCrunch reported (https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/). A third lab restricting this work is not evidence of what Anthropic and OpenAI found: the report names no algorithm and describes no check of their findings, so the status stays at unverified."
+        },
+        {
+          "date": "2026-12-28",
+          "status": "unverified",
+          "note": "Re-checked later the same day. Added a caveat from The Next Web's report on Google's limits (https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon), on DeepMind's earlier work against retired 1,024-bit RSA keys. The report describes no method, algorithm or outside check for the Anthropic and OpenAI findings, so the status stays at unverified."
         }
       ]
     },
