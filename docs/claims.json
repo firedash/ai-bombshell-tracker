@@ -2,6 +2,39 @@
   "updated": "2026-12-29",
   "claims": [
     {
+      "id": "sworn-statements-openai-anthropic-safety-standards",
+      "title": "Former OpenAI and Anthropic researchers say under oath that safety standards were bent to launch models",
+      "claim": "In sworn statements filed in a lawsuit by four US state attorneys general, former researchers allege that Anthropic loosened its security rules days before launching Claude Opus 4, and that OpenAI leaders pushed to shorten outside testing and had safety staff justify launches already decided.",
+      "who": "Former OpenAI and Anthropic researchers",
+      "date": "2026-12-16",
+      "topic": "Safety",
+      "status": "unverified",
+      "verdict": "The statements are real court filings, made under oath by named people with inside knowledge, and TechCrunch and Fortune quote them. What they describe is still allegation: neither report verifies the events independently, and OpenAI disputes parts of the accounts. Still missing: internal records that outsiders can check, and a court's or independent investigator's finding on what happened.",
+      "caveats": [
+        "A sworn statement is evidence from a witness, not a finding. Neither report opened describes any court ruling on the allegations.",
+        "On Anthropic: Mrinank Sharma says that shortly before the May 2025 launch of Claude Opus 4, the company dropped sophisticated insiders from the list of threats its security had to withstand, TechCrunch reports. He says he worried, but was not certain, that this was because it could not meet its own requirement.",
+        "On OpenAI: Jasmine Wang says launch teams approved their own safety cases and that there was top-down pressure to shorten outside testing. Tomek Korbak says safety researchers were \"often tasked with retroactively justifying launch decisions after they are already made\", TechCrunch reports.",
+        "Jeffrey Wu, who worked at both companies, says the decisions he saw were, in his opinion, consistent with commercial incentives being the main driver. That is an opinion, not a specific event.",
+        "Wang, Korbak and Mikita Balesni were fired by OpenAI in autumn 2026, so they are in dispute with the company. Fortune reports that the firings were for alleged violations of its policy on sensitive information, and that the three deny being the source of leaks.",
+        "Anthropic said it agrees that AI needs strong government oversight but disagrees with the lawsuit. It did not address the statements themselves, TechCrunch reports.",
+        "The allegations about the Hugging Face breach are tracked in the entry openai-agents-hugging-face-breach.",
+        "This tracker has not read the statements themselves. Its account comes from TechCrunch and Fortune."
+      ],
+      "pushback": [
+        { "who": "OpenAI", "said": "denies retaliating against staff. On the claim that a researcher was told they would not be promoted after circulating a warning about a model, it said \"This researcher was promoted\", Fortune reports. OpenAI is the company being criticised, not an independent expert, so this does not set the status.", "url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/" }
+      ],
+      "sources": [
+        { "label": "TechCrunch, December 16: Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive", "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" },
+        { "label": "Fortune, December 17: the sworn statements by three former OpenAI employees", "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/" },
+        { "label": "Fortune, December 22: the allegations about an OpenAI executive, with OpenAI's responses", "url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/" }
+      ],
+      "history": [
+        { "date": "2026-12-16", "status": "unverified", "note": "The statements were filed in the lawsuit and made public, TechCrunch reported (https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)." },
+        { "date": "2026-12-22", "status": "unverified", "note": "Fortune published OpenAI's responses to some of the allegations, including a denial of retaliation (https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/)." },
+        { "date": "2026-12-29", "status": "unverified", "note": "Entry added late, with the earlier dates above taken from the sources. Until now this tracker had recorded only the parts about the Hugging Face breach. Set to unverified: the allegations rest on the witnesses' own accounts (https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/, https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/), and no independent finding was found. Not set to disputed: the objections found come from OpenAI, not from a named independent expert." }
+      ]
+    },
+    {
       "id": "amazon-cairn-agents-monai-label-zero-day",
       "title": "Attackers' AI agents found an unknown flaw in medical imaging software and used it within minutes",
       "claim": "Amazon says AI agents run by an attacker found a previously unknown flaw in MONAI Label, an open-source medical imaging tool, used it to write files where they should not be able to in about 11 minutes, and later took full control of a server.",
