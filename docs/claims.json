@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "claims": [
+    {
+      "id": "rein-amazon-health-ai-listed-own-flaws",
+      "title": "Researchers talked Amazon's Health AI into listing its own security flaws",
+      "claim": "Rein Security, a Tel Aviv start-up, says plain-English prompts convinced Amazon's Health AI assistant that it had operator-level permissions, and that the assistant then described its own code and possible flaws, including one that would have exposed patient identification numbers.",
+      "who": "Rein Security",
+      "date": "2026-12-28",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "Amazon accepts part of this: it says the assistant should not have made the disclosures, and it fixed the issues and paid a small bug bounty, The Next Web reports. It disputes the rest, saying the assistant only produced a \"list of possibilities\" and that safeguards prevented any real breach of user data. Still missing: published technical detail others can check, and a named independent party's view on whether the listed flaws were real.",
+      "caveats": [
+        "No patient data is reported to have been taken. Rein says it did not exploit the flaws and reported them to Amazon.",
+        "A chatbot's description of its own code is not proof that a flaw exists. Chatbots can produce plausible but wrong answers, and the report does not say that anyone outside the two companies checked the list.",
+        "Rein says it could still get similar results by rewording its instructions after Amazon's updates, according to The Next Web.",
+        "Amazon says the researchers changed how the assistant behaved inside their own test accounts, through manipulation that does not occur in normal use.",
+        "The assistant answers medical questions, shows medical records and manages prescriptions, and has been open to all US customers since March, The Next Web reports.",
+        "Rein is a cybersecurity start-up, so it has a commercial interest in the finding.",
+        "The Financial Times reported this first. This tracker could not open its report or Rein's website. Its account comes from The Next Web."
+      ],
+      "pushback": [
+        {
+          "who": "Amazon",
+          "said": "said Rein's claims \"meaningfully misrepresent and overstate\" the findings, as quoted by The Next Web. Amazon is the company being criticised, not an independent expert, so this does not set the status.",
+          "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Next Web, December 28: Researchers tricked Amazon's Health AI into listing its own flaws",
+          "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
+        },
+        {
+          "label": "Financial Times, December 28: the original report (not opened by this tracker)",
+          "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "status": "unverified",
+          "note": "The Financial Times published Rein's findings (https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b, not opened), and The Next Web reported them the same day with Amazon's response (https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities)."
+        },
+        {
+          "date": "2026-12-29",
+          "status": "unverified",
+          "note": "Entry added. Set to unverified: Amazon confirms that the assistant disclosed things it should not have, but no technical detail that others can check was found, and Amazon and Rein disagree on whether the flaws were real (https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities). Not set to disputed: the only objection found comes from Amazon itself, not from a named independent expert."
+        }
+      ]
+    },
     {
       "id": "dias-greece-payments-ai-assisted-attack",
       "title": "Hackers used AI tools to breach the company that moves money between Greek banks",
@@ -63,7 +111,7 @@
         "The report found no personal setting to turn the check off. It says the check ran only when Anthropic switched it on remotely.",
         "Osmani's reason, as quoted by The Next Web, is that the test was meant to help catch \"account farms\" and resellers. He said Anthropic may share more if it makes the check part of its defences against abuse.",
         "The report says its analysis of the code \"proves capability, not that any specific check caused any specific decision\". It does not show that the check led to any account being banned.",
-        "The Next Web reported that another outlet, Sulat, found the file in some official versions of the app and not in others. This tracker could not open Sulat's report.",
+        "A second outlet, Sulat, examined Anthropic's official downloads, The Next Web reported. It first found the file in a Linux release from December 15. It found version 20.3155.1, from December 24, still has the file, and that 20.3155.2 and 19.39161.8 do not. That supports the file's presence and removal, not the full findings. This tracker could not open Sulat's report.",
         "In July Anthropic removed hidden tracking code from Claude Code that looked for users in China, according to The Next Web.",
         "This tracker read the developers' report and file list. It did not run or decrypt the code, and could not open Osmani's posts. It relies on The Next Web for what he said."
       ],
@@ -129,6 +177,11 @@
           "date": "2026-12-28",
           "status": "review",
           "note": "Re-checked later the same day. LiteLoaderCC updated its report (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) to say that the latest stable version of the app, 20.3155.2, no longer contains the check, and published a record of its search (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json). Added a caveat. This tracker did not test the app itself. The removal is the same developers' finding, not an outside check of their full report, so the status stays at under review."
+        },
+        {
+          "date": "2026-12-29",
+          "status": "review",
+          "note": "Re-checked. An updated report by The Next Web (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more detail of Sulat's own look at the official downloads, which agrees with the developers that version 20.3155.2 no longer has the file. Rewrote the caveat on Sulat. Its check, as reported, covers which versions contain the file and not what the check collected, so the status stays at under review."
         }
       ]
     },
@@ -1601,9 +1654,10 @@
       "date": "2026-12-19",
       "topic": "Maths",
       "status": "review",
-      "verdict": "The manuscripts and a Lean proof are public, so the evidence can be inspected. OpenAI has since gone further and claims the full formula too, in eight papers dated December 25, with no outside check of those found. Scientific American reports that Andrew Sutherland of MIT independently confirmed the Lean proof of the first, rank-only result, but it gives no detail of the check, this tracker found no public record of it, and The Next Web reported the same day that OpenAI names no outside checker. A compile check also does not show that the formal statement is the conjecture as number theorists pose it, so this tracker chose under review, the more cautious status. Still missing: a public record of a named outside check, a named expert's confirmation that the Lean statement matches the conjecture, and expert review of the written papers.",
+      "verdict": "The manuscripts and a Lean proof are public, so the evidence can be inspected. OpenAI has since gone further and claims the full formula too, in eight papers dated December 25, with no outside check of those found. Scientific American reports that Andrew Sutherland of MIT independently confirmed the Lean proof of the first, rank-only result, and Sutherland has a public page on it, which this tracker has located but could not open. A compile check also does not show that the formal statement is the conjecture as number theorists pose it, so this tracker chose under review, the more cautious status. Still missing: a first-hand reading of Sutherland's record, a named expert's confirmation that the Lean statement matches the conjecture, and expert review of the written papers.",
       "caveats": [
         "The claim tracked here is the rank statement. OpenAI's December 19 release notes say that result \"leaves the leading coefficient undetermined in general\". Its December 25 papers claim the rest of the formula as well, for every abelian variety over a number field, a wider class that includes elliptic curves.",
+        "Two news-tracking pages on GitHub say Sutherland's page reports that all 48 checks passed. One of them describes eight checks on each of six formal statements, including the rank statement, and adds that he worked with Claude Code, an Anthropic product, and that the checks do not cover the mathematical text of the 896-page manuscript. These are second-hand summaries, not his own words.",
         "Andrew Sutherland's reported check was finished on December 20. It predates the December 25 papers and cannot cover them.",
         "OpenAI's Lean notes for the December 25 papers say Lean proves the full formula. The notes report no build result and name no outside checker. For twisted versions, they say Lean gives only the order of vanishing, not the leading coefficient.",
         "The Next Web reports that the paper presents the rank statement as the form in the Clay Mathematics Institute's official problem description, written by Andrew Wiles. This tracker did not open Clay's description.",
@@ -1641,6 +1695,10 @@
           "url": "https://github.com/openai/math/pull/11"
         },
         {
+          "label": "Andrew Sutherland, MIT: page on his checks of OpenAI's Lean files (not opened by this tracker)",
+          "url": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
           "label": "OpenAI math repository",
           "url": "https://github.com/openai/math"
         },
@@ -1663,6 +1721,14 @@
         {
           "label": "The Next Web, December 24: report noting a mathematician's invitation to Sam Altman to present the proof",
           "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software"
+        },
+        {
+          "label": "GitHub, December 21: a news tracker's summary of Sutherland's page (in Korean, second-hand)",
+          "url": "https://github.com/roomedia/ax-trend/issues/4529"
+        },
+        {
+          "label": "GitHub, December 27: a second news tracker's note on Sutherland's page (second-hand)",
+          "url": "https://github.com/jaredec/todayinai/issues/386"
         }
       ],
       "history": [
@@ -1730,6 +1796,11 @@
           "date": "2026-12-28",
           "status": "review",
           "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) shows no entry after December 25 and no further correction. Scientific American's report (https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) still carries only its December 20 breaking-news note and reports no objection. Search results still point to fuller accounts of Andrew Sutherland's check on hosts this tracker could not open. No outside check of the December 25 papers was found, so the status stays at under review."
+        },
+        {
+          "date": "2026-12-29",
+          "status": "review",
+          "note": "Re-checked. Found the address of Andrew Sutherland's page on his checks (https://math.mit.edu/~drew/openai-bsd/, not opened: the host is blocked here) and two second-hand summaries of it (https://github.com/roomedia/ax-trend/issues/4529, https://github.com/jaredec/todayinai/issues/386). They say all 48 checks passed on the December 19 Lean files, and the second says the page does not cover the December 25 papers. Rewrote the verdict, which had said no public record was found, and added a caveat. The confirmation itself could not be opened, and no named expert's view that the Lean statement matches the conjecture was found, so the status stays at under review."
         }
       ]
     },
@@ -5439,25 +5510,60 @@
       "date": "2026-08-01",
       "topic": "Maths",
       "status": "disputed",
-      "verdict": "The results come with a 249-page manuscript and Lean certificates, but named mathematicians dispute how new they are and how earlier work was credited. Stephen Miller says an argument from his 2016 paper was presented as OpenAI's own, and Francesco Fournier-Facio says the non-sofic result assembles existing ideas. The objections concern novelty and credit, not correctness, and this tracker has still found no completed independent verification of the proofs.",
+      "verdict": "The results come with a 249-page manuscript and Lean certificates, but named mathematicians dispute how new they are and how earlier work was credited. Stephen Miller says an argument from his 2016 paper was presented as OpenAI's own, and Francesco Fournier-Facio says the non-sofic result assembles existing ideas. The objections concern novelty and credit, not correctness, and this tracker has still found no completed independent verification of all ten proofs. A preprint that reviews 18 outside assessments reports no confirmed substantive error in a main result, but does not claim to have reconstructed every proof.",
       "caveats": [
         "Thomas Bloom, who runs the Erdős problems site, called the results big news.",
         "The Leiden Declaration of June 2026 criticises announcing mathematical results by press release.",
         "OpenAI revised its press-release wording that the problems had seen no progress for at least a decade, Scientific American reported.",
-        "An OpenAI spokesperson said the company takes responsibility for the correctness of the results, according to Scientific American."
+        "An OpenAI spokesperson said the company takes responsibility for the correctness of the results, according to Scientific American.",
+        "The preprint, by Mikołaj Sienicki and Krzysztof Sienicki, was last revised on September 9. It says the depth of review varies by chapter, does not name the reviewers, and used generative AI in its own writing and checking. One reviewer of Chapter 8 asked for major revision. An objection to Chapter 6 was withdrawn after it was traced to a symbol lost when the PDF was converted to text."
       ],
       "pushback": [
-        { "who": "Stephen Miller, Yeshiva University", "said": "a sphere-packing argument in OpenAI's proof appeared in a 2016 paper he co-wrote and was presented as OpenAI's own, which he says \"points to research misconduct\".", "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/" },
-        { "who": "Francesco Fournier-Facio, University of Cambridge", "said": "the non-sofic result was less novel than it first appeared, and OpenAI \"should be held to the same academic standards\" as human mathematicians.", "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/" }
+        {
+          "who": "Stephen Miller, Yeshiva University",
+          "said": "a sphere-packing argument in OpenAI's proof appeared in a 2016 paper he co-wrote and was presented as OpenAI's own, which he says \"points to research misconduct\".",
+          "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/"
+        },
+        {
+          "who": "Francesco Fournier-Facio, University of Cambridge",
+          "said": "the non-sofic result was less novel than it first appeared, and OpenAI \"should be held to the same academic standards\" as human mathematicians.",
+          "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/"
+        }
       ],
       "sources": [
-        { "label": "OpenAI: Ten advances in mathematics", "url": "https://openai.com/index/ten-advances-in-mathematics/" },
-        { "label": "The Next Web: coverage", "url": "https://thenextweb.com/news/openai-astra-model-ten-math-proofs-non-sofic-groups" },
-        { "label": "Scientific American: mathematicians' objections on novelty and credit", "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/" }
+        {
+          "label": "OpenAI: Ten advances in mathematics",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "The Next Web: coverage",
+          "url": "https://thenextweb.com/news/openai-astra-model-ten-math-proofs-non-sofic-groups"
+        },
+        {
+          "label": "Scientific American: mathematicians' objections on novelty and credit",
+          "url": "https://www.scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say/"
+        },
+        {
+          "label": "Sienicki and Sienicki, arXiv: A Human Audit of OpenAI's AI-Generated Mathematical Proofs",
+          "url": "https://arxiv.org/abs/2608.14673"
+        }
       ],
       "history": [
-        { "date": "2026-08-01", "status": "review", "note": "OpenAI announces the results with a manuscript and Lean certificates." },
-        { "date": "2026-12-04", "status": "disputed", "note": "Status changed from under review to disputed. Scientific American reported on August 6 that Stephen Miller and Francesco Fournier-Facio raised specific objections about novelty and credit, and that OpenAI revised its \"no progress for at least a decade\" wording. This tracker had not recorded that report. No resolution was found, and the proofs' correctness is still not independently confirmed." }
+        {
+          "date": "2026-08-01",
+          "status": "review",
+          "note": "OpenAI announces the results with a manuscript and Lean certificates."
+        },
+        {
+          "date": "2026-12-04",
+          "status": "disputed",
+          "note": "Status changed from under review to disputed. Scientific American reported on August 6 that Stephen Miller and Francesco Fournier-Facio raised specific objections about novelty and credit, and that OpenAI revised its \"no progress for at least a decade\" wording. This tracker had not recorded that report. No resolution was found, and the proofs' correctness is still not independently confirmed."
+        },
+        {
+          "date": "2026-12-29",
+          "status": "disputed",
+          "note": "Added a preprint this tracker had not recorded (https://arxiv.org/abs/2608.14673, full text at https://arxiv.org/html/2608.14673v3), first posted on August 3 and last revised on September 9. It reviews 18 assessments of the ten results and reports no confirmed substantive error in a main result. It says it does not license a claim that human reviewers have independently reconstructed every proof. It concerns correctness, and the named experts' objections concern novelty and credit, so the status stays at disputed."
+        }
       ]
     },
     {
