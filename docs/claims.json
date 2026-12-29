@@ -2,6 +2,34 @@
   "updated": "2026-12-29",
   "claims": [
     {
+      "id": "google-gemini-4-code-stolen",
+      "title": "Google says an attacker stole code from two Gemini 4 models",
+      "claim": "Google says an attacker broke into a cloud testing environment on December 24 and 25 and copied code from versions of two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "who": "Google",
+      "date": "2026-12-29",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "Google disclosed the theft itself, and its parent company Alphabet reported it to US securities regulators as a material cybersecurity incident, The Next Web reports. That is a formal admission, but the details are Google's word only. Still missing: how much was taken, whether it included the model weights, who did it, and any outside party's account of the breach.",
+      "caveats": [
+        "Code is not the same as weights. Weights are the numbers a model learns in training, and with them someone could run a copy of the model. Google's statement speaks of \"copies of code\" and does not mention weights, The Next Web reports. It is wrong to say the models themselves are known to have been stolen.",
+        "Google says the attacker used \"a vulnerability involving an employee credential\". It has not explained the flaw, both reports say.",
+        "Google says it found no sign of model tampering, insider involvement, or access to customer, user or training data, and no sign that other models were reached, including unreleased ones. These are its own findings while the investigation continues.",
+        "Neither report says that the attacker used AI, and Google has not named a suspect.",
+        "Google replaced Gemini 4 Hydrogen with a newer model on December 18, before the theft, according to The Next Web. It has not said which versions of the two models were reached.",
+        "This tracker could not open Google's blog post or Alphabet's filing. Its account comes from The Next Web and The Hacker News."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Google: statement on the theft from a testing environment (not opened by this tracker)", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" },
+        { "label": "Alphabet: Form 8-K filed with the US Securities and Exchange Commission (not opened by this tracker)", "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm" },
+        { "label": "The Next Web, December 29: Google says a hacker stole Gemini 4 Carbon and Hydrogen code", "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach" },
+        { "label": "The Hacker News, December 29: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack", "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" }
+      ],
+      "history": [
+        { "date": "2026-12-29", "status": "unverified", "note": "Google disclosed the theft, and The Next Web (https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach) and The Hacker News (https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) reported it. Entry added the same day. Set to unverified: the account is Google's own, no technical evidence is published, and no outside party has described the breach in a source this tracker could open." }
+      ]
+    },
+    {
       "id": "sworn-statements-openai-anthropic-safety-standards",
       "title": "Former OpenAI and Anthropic researchers say under oath that safety standards were bent to launch models",
       "claim": "In sworn statements filed in a lawsuit by four US state attorneys general, former researchers allege that Anthropic loosened its security rules days before launching Claude Opus 4, and that OpenAI leaders pushed to shorten outside testing and had safety staff justify launches already decided.",
@@ -202,8 +230,13 @@
       "date": "2026-12-26",
       "topic": "Safety",
       "status": "review",
-      "verdict": "The check was real: the developers published the code they decrypted, and Addy Osmani, who works on Claude Code at Anthropic, said it was a test on some accounts and has been turned off, The Next Web reported. The published evidence shows what the check could ask for, not what Anthropic received from anyone's computer, and critics' label of \"spyware\" goes further than the report does. Still missing: a named outside party's check of the full technical findings, and an account from Anthropic of how many people were tested, what was collected and how long it was kept.",
+      "verdict": "The check was real. The developers published the code they decrypted, and Anthropic now says on its help page that it ran the check on fewer than 10% of Free, Pro, Max and Ultra accounts from December 15 to 27, that the code \"was broader than the test required\", and that it is now off. The Hacker News reports that security researcher Patrick Wardle also found the component in the macOS app and verified some of what it collects. Still missing before this can be marked substantiated: a first-hand reading of Wardle's analysis, which this tracker could not open, and confirmation of the user-name queries, which neither Anthropic's page nor the report on Wardle mentions.",
       "caveats": [
+        "Anthropic lists what it says the test collected: device identifiers (hashed on the computer), hardware, system and security settings, network settings such as VPN or proxy use, region settings, whether a computer is managed or remotely accessed, and whether certain tools are present. It says the test \"did not read your chats, documents, or anything you typed\". No outside party is known to have checked what reached its servers.",
+        "Anthropic says the code \"could have allowed for access to data that we did not collect\". So the gap between what the code could do and what was gathered rests on Anthropic's word.",
+        "Anthropic says its mobile apps had a similar test, which is also off, and that the code will be removed in later updates. The page does not say what that test collected or how many people it reached, The Next Web reports.",
+        "Anthropic says it is deleting the data, except where the law requires it to keep some. It says that having the \"Umber Finch\" file on a computer does not mean the check ran there.",
+        "Anthropic's list does not mention the count of keyboard and mouse events that the developers found, The Next Web reports.",
         "The developers now say the check is gone. In an update dated December 28 they report searching Anthropic's official Mac and Windows packages for version 20.3155.2 and finding neither the file nor its identifiers. They say the previous version, 20.3155.1, had them, and that they did not re-check the app's other reporting channels.",
         "The developers ran the Windows module offline and counted 153 system queries and a report with 136 fields. They say that report \"does not represent any real Claude run\".",
         "In one captured live session, on December 25, the server asked for 26 checks, the report says. The capture itself is not published.",
@@ -217,73 +250,29 @@
         "This tracker read the developers' report and file list. It did not run or decrypt the code, and could not open Osmani's posts. It relies on The Next Web for what he said."
       ],
       "pushback": [
-        {
-          "who": "Addy Osmani, who works on Claude Code at Anthropic",
-          "said": "described the check as a test on some accounts to catch account farms and resellers, and said it did not read chats, as reported by The Next Web. He also said he was not involved in the change and pushed for it to be turned off when he learned of it.",
-          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
-        },
-        {
-          "who": "Nadim Kobeissi of Symbolic Software",
-          "said": "called the check spyware and wrote \"Claude is malware. Uninstall it now and switch to alternatives\", as quoted by The Next Web. This is criticism of Anthropic, not of the developers' findings.",
-          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
-        }
+        { "who": "Addy Osmani, who works on Claude Code at Anthropic", "said": "described the check as a test on some accounts to catch account farms and resellers, and said it did not read chats, as reported by The Next Web. He also said he was not involved in the change and pushed for it to be turned off when he learned of it.", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
+        { "who": "Nadim Kobeissi of Symbolic Software", "said": "called the check spyware and wrote \"Claude is malware. Uninstall it now and switch to alternatives\", as quoted by The Next Web. This is criticism of Anthropic, not of the developers' findings.", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
+        { "who": "Patrick Wardle, security researcher at Objective-See", "said": "would not call it spyware \"in the traditional sense of the word\", \"based on what I could verify on macOS\", and finds Anthropic's explanation \"quite plausible\", as quoted by The Hacker News. This disputes the spyware label, not that the check existed.", "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html" }
       ],
       "sources": [
-        {
-          "label": "LiteLoaderCC, GitHub: report on Claude's device checks and telemetry",
-          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"
-        },
-        {
-          "label": "LiteLoaderCC, GitHub: repository, listing the published evidence files",
-          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
-        },
-        {
-          "label": "LiteLoaderCC, GitHub: record of the check of version 20.3155.2",
-          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json"
-        },
-        {
-          "label": "The Next Web, December 28: Anthropic turns off a hidden Claude check that scanned some computers",
-          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
-        },
-        {
-          "label": "Addy Osmani on X (not opened by this tracker)",
-          "url": "https://x.com/addyosmani/status/2137276318526148657"
-        },
-        {
-          "label": "Cybernews: Claude Desktop device-scanning module sparks spyware claims (not opened by this tracker)",
-          "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/"
-        },
-        {
-          "label": "Sulat, December 28: report on the device check (not opened by this tracker)",
-          "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/"
-        }
+        { "label": "LiteLoaderCC, GitHub: report on Claude's device checks and telemetry", "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md" },
+        { "label": "LiteLoaderCC, GitHub: repository, listing the published evidence files", "url": "https://github.com/LiteLoaderCC/claude-risk-control-report" },
+        { "label": "LiteLoaderCC, GitHub: record of the check of version 20.3155.2", "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json" },
+        { "label": "Anthropic help page: Removing a fraud prevention test from Claude", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" },
+        { "label": "Patrick Wardle, Objective-See: analysis of the macOS version (not opened by this tracker)", "url": "https://objective-see.org/blog/blog_0x8B.html" },
+        { "label": "The Next Web, updated December 29: Anthropic's hidden device check in the Claude apps", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
+        { "label": "The Hacker News, December 29: Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code", "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html" },
+        { "label": "Addy Osmani on X (not opened by this tracker)", "url": "https://x.com/addyosmani/status/2137276318526148657" },
+        { "label": "Cybernews: Claude Desktop device-scanning module sparks spyware claims (not opened by this tracker)", "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/" },
+        { "label": "Sulat, December 28: report on the device check (not opened by this tracker)", "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/" }
       ],
       "history": [
-        {
-          "date": "2026-12-26",
-          "status": "review",
-          "note": "LiteLoaderCC published its report and evidence files on GitHub (https://github.com/LiteLoaderCC/claude-risk-control-report). The date is taken from the repository's commit history."
-        },
-        {
-          "date": "2026-12-27",
-          "status": "review",
-          "note": "Osmani confirmed the check on X and said it had been turned off, The Next Web reported (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic)."
-        },
-        {
-          "date": "2026-12-28",
-          "status": "review",
-          "note": "Entry added, with the earlier dates above taken from the sources. Set to under review: the evidence is public (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) and an Anthropic employee has confirmed that the check existed (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic). Not set to substantiated: no named outside party's check of the full findings could be opened, and what was collected from real users is unknown."
-        },
-        {
-          "date": "2026-12-28",
-          "status": "review",
-          "note": "Re-checked later the same day. LiteLoaderCC updated its report (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) to say that the latest stable version of the app, 20.3155.2, no longer contains the check, and published a record of its search (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json). Added a caveat. This tracker did not test the app itself. The removal is the same developers' finding, not an outside check of their full report, so the status stays at under review."
-        },
-        {
-          "date": "2026-12-29",
-          "status": "review",
-          "note": "Re-checked. An updated report by The Next Web (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more detail of Sulat's own look at the official downloads, which agrees with the developers that version 20.3155.2 no longer has the file. Rewrote the caveat on Sulat. Its check, as reported, covers which versions contain the file and not what the check collected, so the status stays at under review."
-        }
+        { "date": "2026-12-26", "status": "review", "note": "LiteLoaderCC published its report and evidence files on GitHub (https://github.com/LiteLoaderCC/claude-risk-control-report). The date is taken from the repository's commit history." },
+        { "date": "2026-12-27", "status": "review", "note": "Osmani confirmed the check on X and said it had been turned off, The Next Web reported (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic)." },
+        { "date": "2026-12-28", "status": "review", "note": "Entry added, with the earlier dates above taken from the sources. Set to under review: the evidence is public (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) and an Anthropic employee has confirmed that the check existed (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic). Not set to substantiated: no named outside party's check of the full findings could be opened, and what was collected from real users is unknown." },
+        { "date": "2026-12-28", "status": "review", "note": "Re-checked later the same day. LiteLoaderCC updated its report (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) to say that the latest stable version of the app, 20.3155.2, no longer contains the check, and published a record of its search (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json). Added a caveat. This tracker did not test the app itself. The removal is the same developers' finding, not an outside check of their full report, so the status stays at under review." },
+        { "date": "2026-12-29", "status": "review", "note": "Re-checked. An updated report by The Next Web (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more detail of Sulat's own look at the official downloads, which agrees with the developers that version 20.3155.2 no longer has the file. Rewrote the caveat on Sulat. Its check, as reported, covers which versions contain the file and not what the check collected, so the status stays at under review." },
+        { "date": "2026-12-29", "status": "review", "note": "Re-checked later the same day. Anthropic published its own account (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), which gives the dates, the share of accounts and the data collected, and says the code was broader than needed and that its mobile apps had a similar test. The Hacker News reported (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) that Patrick Wardle found the component in the macOS app. Rewrote the verdict and added caveats. Kept at under review: Wardle's own post (https://objective-see.org/blog/blog_0x8B.html) could not be opened, Anthropic is the subject of the claim and not an independent party, and the user-name queries are not confirmed by either." }
       ]
     },
     {
