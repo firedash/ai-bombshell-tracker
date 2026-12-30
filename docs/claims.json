@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "claims": [
+    {
+      "id": "wyoming-ai-assisted-cyberattacks",
+      "title": "AI-assisted hackers stole personal data from Wyoming, which declared a state of emergency",
+      "claim": "Wyoming's chief information officer, Jeff Clines, says AI helped attackers who hit the state's computer systems on December 20 and 25, when personal data was stolen.",
+      "who": "Jeff Clines, chief information officer of Wyoming",
+      "date": "2026-12-28",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The attacks are on the official record: Governor Mark Gordon signed an emergency order on December 28 and says personal data was taken, The Next Web reports. The AI part is the assessment of the state's own technology chief, who pointed to the attacks' speed and sophistication. Still missing: technical evidence others can check, and a named outside investigator confirming that AI was used.",
+      "caveats": [
+        "Speed and sophistication are signs that can fit AI use. They do not prove it.",
+        "The order lists four incidents between December 8 and 25. As reported, Clines tied AI only to those of December 20 and 25. The first involved CGI, the company that runs the state's financial system, and the second was a mass attack that CrowdStrike warned the state about.",
+        "The theft is linked mainly to the attack on Christmas Day. The data belongs to state employees and members of the public, and the number of people affected is not known.",
+        "No attacker has been named. Greg Porter, who leads the Wyoming National Guard, said it is too early to identify them.",
+        "Gordon said the investigation is \"still in the discovery phase\", so the account may change.",
+        "The Next Web names no AI tool in this case.",
+        "This tracker could not open the emergency order, or the reports by Wyoming Public Media, The Washington Post and BleepingComputer. Its account comes from The Next Web."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "State of Wyoming: the governor's executive order (not opened by this tracker)", "url": "https://drive.google.com/file/d/1-USaqCjHEHvn0XQV80s5YldtUjahpDMp/view" },
+        { "label": "The Next Web, December 29: Wyoming declares a state of emergency after AI-assisted cyberattacks", "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard" },
+        { "label": "Wyoming Public Media, December 28: Gordon declares state of emergency over cyberattacks (not opened by this tracker)", "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks" },
+        { "label": "The Washington Post, December 29: Wyoming declares emergency, deploys National Guard over cyber attacks (not opened by this tracker)", "url": "https://www.washingtonpost.com/nation/2026/12/29/wyoming-declares-emergency-deploys-national-guard-over-cyber-attacks/" },
+        { "label": "BleepingComputer: Wyoming declares state of emergency after flood of cyberattacks (not opened by this tracker)", "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/" }
+      ],
+      "history": [
+        { "date": "2026-12-28", "status": "unverified", "note": "Governor Gordon signed the emergency order, and Clines's view that AI helped the attackers was reported the same day, according to The Next Web (https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard)." },
+        { "date": "2026-12-30", "status": "unverified", "note": "Entry added, with the earlier date above taken from The Next Web's report (https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard). Set to unverified: AI use rests on the state's own assessment, and no technical evidence or outside confirmation was found in a source this tracker could open. No specific objection by a named expert was found." }
+      ]
+    },
     {
       "id": "google-gemini-4-code-stolen",
       "title": "Google says an attacker stole code from two Gemini 4 models",
@@ -250,9 +281,10 @@
         "This tracker read the developers' report and file list. It did not run or decrypt the code, and could not open Osmani's posts. It relies on The Next Web for what he said."
       ],
       "pushback": [
-        { "who": "Addy Osmani, who works on Claude Code at Anthropic", "said": "described the check as a test on some accounts to catch account farms and resellers, and said it did not read chats, as reported by The Next Web. He also said he was not involved in the change and pushed for it to be turned off when he learned of it.", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
+        { "who": "Addy Osmani, who works on Claude Code at Anthropic", "said": "described the check as a test on some accounts to catch account farms and resellers, and said it did not read chats, as reported by The Next Web. He also said he was not involved in the change and pushed for it to be turned off when he learned of it. On December 29 he apologised, writing that the check was \"something we should have been way more transparent about\" and that the code \"was broader than it needed to be\".", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
         { "who": "Nadim Kobeissi of Symbolic Software", "said": "called the check spyware and wrote \"Claude is malware. Uninstall it now and switch to alternatives\", as quoted by The Next Web. This is criticism of Anthropic, not of the developers' findings.", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
-        { "who": "Patrick Wardle, security researcher at Objective-See", "said": "would not call it spyware \"in the traditional sense of the word\", \"based on what I could verify on macOS\", and finds Anthropic's explanation \"quite plausible\", as quoted by The Hacker News. This disputes the spyware label, not that the check existed.", "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html" }
+        { "who": "Patrick Wardle, security researcher at Objective-See", "said": "would not call it spyware \"in the traditional sense of the word\", \"based on what I could verify on macOS\", and finds Anthropic's explanation \"quite plausible\", as quoted by The Hacker News. This disputes the spyware label, not that the check existed.", "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html" },
+        { "who": "George Kurtz, chief executive of CrowdStrike", "said": "criticised Anthropic on X, writing \"Trust. Earned in drips. Lost in buckets\", as quoted by The Next Web. This is criticism of Anthropic, not of the developers' findings.", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" }
       ],
       "sources": [
         { "label": "LiteLoaderCC, GitHub: report on Claude's device checks and telemetry", "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md" },
@@ -272,7 +304,8 @@
         { "date": "2026-12-28", "status": "review", "note": "Entry added, with the earlier dates above taken from the sources. Set to under review: the evidence is public (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) and an Anthropic employee has confirmed that the check existed (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic). Not set to substantiated: no named outside party's check of the full findings could be opened, and what was collected from real users is unknown." },
         { "date": "2026-12-28", "status": "review", "note": "Re-checked later the same day. LiteLoaderCC updated its report (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) to say that the latest stable version of the app, 20.3155.2, no longer contains the check, and published a record of its search (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json). Added a caveat. This tracker did not test the app itself. The removal is the same developers' finding, not an outside check of their full report, so the status stays at under review." },
         { "date": "2026-12-29", "status": "review", "note": "Re-checked. An updated report by The Next Web (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more detail of Sulat's own look at the official downloads, which agrees with the developers that version 20.3155.2 no longer has the file. Rewrote the caveat on Sulat. Its check, as reported, covers which versions contain the file and not what the check collected, so the status stays at under review." },
-        { "date": "2026-12-29", "status": "review", "note": "Re-checked later the same day. Anthropic published its own account (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), which gives the dates, the share of accounts and the data collected, and says the code was broader than needed and that its mobile apps had a similar test. The Hacker News reported (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) that Patrick Wardle found the component in the macOS app. Rewrote the verdict and added caveats. Kept at under review: Wardle's own post (https://objective-see.org/blog/blog_0x8B.html) could not be opened, Anthropic is the subject of the claim and not an independent party, and the user-name queries are not confirmed by either." }
+        { "date": "2026-12-29", "status": "review", "note": "Re-checked later the same day. Anthropic published its own account (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), which gives the dates, the share of accounts and the data collected, and says the code was broader than needed and that its mobile apps had a similar test. The Hacker News reported (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) that Patrick Wardle found the component in the macOS app. Rewrote the verdict and added caveats. Kept at under review: Wardle's own post (https://objective-see.org/blog/blog_0x8B.html) could not be opened, Anthropic is the subject of the claim and not an independent party, and the user-name queries are not confirmed by either." },
+        { "date": "2026-12-30", "status": "review", "note": "Re-checked. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) says Addy Osmani of Anthropic apologised on December 29 and that the company is tightening how it reviews changes before release. Added his apology and George Kurtz's criticism. Neither adds evidence about what the check collected, and Patrick Wardle's post still could not be opened, so the status stays at under review." }
       ]
     },
     {
@@ -3581,7 +3614,7 @@
       "date": "2026-12-09",
       "topic": "Security",
       "status": "unverified",
-      "verdict": "The outages are real, but the AI part rests on one unnamed official. Texas and Maryland have confirmed cyber incidents on the record, and neither statement, as reported, mentions AI. The two reports opened give no technical evidence that AI was used, and no state or federal agency is reported saying so by name. Still missing: an on-record attribution, and evidence others can inspect that AI tools carried out the attacks.",
+      "verdict": "The attacks are real, and one state now blames AI on the record: Kansas confirmed that an AI agent took personal information from its system, The Next Web reports. The wider claim, that AI drove the attacks across at least 17 states, still rests on one unnamed official. Texas and Maryland have confirmed cyber incidents, and neither statement, as reported, mentions AI. Still missing: technical evidence others can inspect, and an outside or federal finding that AI was used.",
       "caveats": [
         "The official was not authorised to speak publicly and described spikes in claims filed in dead people's names and unusual changes to claimants' email and bank details, The Next Web reported. Those are signs of fraud. The reports do not say how they show that AI was used.",
         "The figure of at least 17 states comes from a slide described by The Washington Post, according to The Next Web. The Associated Press found sites down in at least nine states on December 9 and said it could not tie every outage to the attacks.",
@@ -3595,7 +3628,9 @@
         "An analysis by Ahmed M. Hamza of the University of Colorado Boulder, republished by Fortune on December 12, repeats the 17-state figure from the Associated Press and adds no evidence about these attacks. He writes: \"It's difficult to know with certainty whether AI agents or tools were used in any given attack.\"",
         "TechCrunch reported on December 14 that the attacks forced at least seven states to take portals offline, that Maryland declared a state of emergency, that New Jersey confirmed a data breach affecting some residents, and that the Social Security Administration said it was cutting some computer connections. The article does not say these attacks used AI. It was corrected to remove Pennsylvania from the states confirming breaches.",
         "Fortune reported on December 18 that the Labor Department and its inspector general's office confirmed the attacks, and that the department said it was coordinating with state agencies and federal law enforcement. As reported, neither said AI was used. The article attributes the AI link only to unnamed \"reports\".",
-        "The same article says economists think the outages are distorting jobless data. Matthew Martin of Oxford Economics found claims fell 35% in a week in nine states with outages, against 18% elsewhere, and said \"the latest decline likely overstates the improvement\". That concerns the outages' effect, not whether AI was used."
+        "The same article says economists think the outages are distorting jobless data. Matthew Martin of Oxford Economics found claims fell 35% in a week in nine states with outages, against 18% elsewhere, and said \"the latest decline likely overstates the improvement\". That concerns the outages' effect, not whether AI was used.",
+        "Kansas's confirmation covers its own system. The Next Web's one-sentence account does not say how the state knows that an AI agent was involved. This tracker could not open the Kansas Department of Labor's page on the attack.",
+        "The count has grown. By December 21 Kansas put the number of affected states at more than 30, The Next Web reported, citing Government Technology."
       ],
       "pushback": [],
       "sources": [
@@ -3630,7 +3665,9 @@
         {
           "label": "Fortune, December 18: federal confirmation of the attacks and their effect on jobless claims data",
           "url": "https://fortune.com/2026/12/18/unemployment-data-cyberattacks-jobless-claims-report"
-        }
+        },
+        { "label": "The Next Web, December 29: Wyoming's emergency, with later figures and Kansas's confirmation", "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard" },
+        { "label": "Kansas Department of Labor: questions and answers on the unemployment system outage (not opened by this tracker)", "url": "https://www.dol.ks.gov/unemployment/faq" }
       ],
       "history": [
         {
@@ -3657,7 +3694,8 @@
           "date": "2026-12-18",
           "status": "unverified",
           "note": "Re-checked. Fortune's report of December 18 (https://fortune.com/2026/12/18/unemployment-data-cyberattacks-jobless-claims-report) says the Labor Department and its inspector general's office confirmed the attacks. As reported, they did not say AI was used, and the article gives no source for the AI link beyond earlier reports. That puts the attacks on the federal record but not the claim tracked here. No on-record attribution of AI use and no technical evidence was found, so the status stays at unverified."
-        }
+        },
+        { "date": "2026-12-30", "status": "unverified", "note": "Kansas has confirmed that an AI agent took personal information from its system, and put the number of affected states at more than 30 by December 21, The Next Web reported (https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard). Rewrote the verdict, which had said no state agency blamed AI by name. This is one state's word about its own system, with no technical evidence published in a source this tracker could open, so the status stays at unverified." }
       ]
     },
     {
