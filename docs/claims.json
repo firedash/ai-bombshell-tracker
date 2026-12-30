@@ -2,6 +2,73 @@
   "updated": "2026-12-30",
   "claims": [
     {
+      "id": "anonymous-langlands-reciprocity-gln",
+      "title": "An anonymous, AI-assisted proof settles a large part of the Langlands program, maths' \"grand unified theory\"",
+      "claim": "An anonymous GitHub user has posted Lean code said to prove Langlands reciprocity for general linear groups over number fields, along with a grand Riemann hypothesis and other results.",
+      "who": "Anonymous GitHub user \"constantterm\"",
+      "date": "2026-12-29",
+      "topic": "Maths",
+      "status": "review",
+      "verdict": "The Lean code is public, so the evidence can be inspected. Andrew Sutherland of MIT is running an independent, AI-assisted audit that had found no errors when Scientific American reported on December 29, but it was not finished. Still missing: a completed audit, a named expert confirming that the formal statements mean what their names suggest, and a written proof that people can read.",
+      "caveats": [
+        "This is not the whole Langlands program. The claim covers the general linear groups, which Scientific American describes as a massive set of the program's conjectured links between number theory and automorphic forms.",
+        "A Lean check shows that a proof follows from its formal statements. It does not show that those statements are the famous conjectures as mathematicians pose them.",
+        "The statements file, Challenge.lean, runs to 37,779 lines, so checking what the statements mean is a large job in itself.",
+        "The author is unknown. Scientific American reports widespread speculation on social media that it is Levent Alpöge, a mathematician at Anthropic, and says the note's style resembles his. That is not confirmed, and the article carries no comment on it from him or from Anthropic.",
+        "The AI part is also not documented. Scientific American says the author used AI and probably had access to an internal model at OpenAI or Anthropic. The repository's front page, as read here, names no AI tool.",
+        "The drop is nearly 100 gigabytes and about 18 million lines of code, with a description of only a few lines, Scientific American reported.",
+        "Users have begun to question and test the definitions in the repository's public issue list. One says a helper function does not guarantee that a matrix is invertible. Another replies that this does not seem to affect the places where it is used. These are account names, not named experts, and none is reported to have found an error in a main result.",
+        "This tracker did not run the code. It could not open Sutherland's own page or the reports by SiliconANGLE and The Decoder, so its account of the audit comes from Scientific American."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "GitHub: the anonymous repository",
+          "url": "https://github.com/constantterm/gln"
+        },
+        {
+          "label": "GitHub: the file of formal statements, Challenge.lean (size read, contents not opened by this tracker)",
+          "url": "https://github.com/constantterm/gln/blob/main/Challenge.lean"
+        },
+        {
+          "label": "Andrew Sutherland, MIT: page on his checks of the repository (not opened by this tracker)",
+          "url": "https://math.mit.edu/~drew/gln/"
+        },
+        {
+          "label": "Scientific American, December 29: Was math's 'grand unified theory' just solved by AI?",
+          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+        },
+        {
+          "label": "GitHub, December 30: a user's question about a matrix definition",
+          "url": "https://github.com/constantterm/gln/issues/137"
+        },
+        {
+          "label": "GitHub, December 30: a user's notes on the formal statements",
+          "url": "https://github.com/constantterm/gln/issues/155"
+        },
+        {
+          "label": "SiliconANGLE, December 29: AI-assisted proof claims to settle part of math's grand unified theory (not opened by this tracker)",
+          "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+        },
+        {
+          "label": "The Decoder: Someone may have proved part of the \"grand unified theory of mathematics\" with AI (not opened by this tracker)",
+          "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "status": "review",
+          "note": "The repository's two commits are dated December 29 (https://github.com/constantterm/gln/commits/main/). Its note carries the dates \"12/25/66–12/25/26\", which Scientific American links to the 60th anniversary of Robert Langlands's first ideas (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). The magazine reported the claim the same day."
+        },
+        {
+          "date": "2026-12-30",
+          "status": "review",
+          "note": "Entry added, with the earlier date above taken from the sources. Set to under review: the code is public (https://github.com/constantterm/gln), and the one named outside check, by Andrew Sutherland, was still under way when Scientific American reported on it (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). Not set to substantiated: an unfinished audit is not a confirmation. Not set to disputed: no specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
       "id": "wyoming-ai-assisted-cyberattacks",
       "title": "AI-assisted hackers stole personal data from Wyoming, which declared a state of emergency",
       "claim": "Wyoming's chief information officer, Jeff Clines, says AI helped attackers who hit the state's computer systems on December 20 and 25, when personal data was stolen.",
