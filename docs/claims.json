@@ -2,6 +2,33 @@
   "updated": "2026-12-30",
   "claims": [
     {
+      "id": "spacex-grok-trained-on-claude",
+      "title": "SpaceX secretly used Anthropic's Claude to train Grok",
+      "claim": "The New York Times reports that SpaceX engineers secretly used Anthropic's Claude models for more than a year to improve their own chatbot, Grok.",
+      "who": "The New York Times, citing current and former SpaceX employees",
+      "date": "2026-12-30",
+      "topic": "Models",
+      "status": "unverified",
+      "verdict": "The report rests on more than a dozen current and former SpaceX employees who spoke to The New York Times, according to The Next Web. SpaceX did not answer the newspaper's questions, and Anthropic declined to comment. Still missing: an on-record account from either company, or documents or data that others can check.",
+      "caveats": [
+        "Training one AI model on the answers of another is called distillation. The Next Web describes it as common, though most AI companies forbid it. Anthropic's terms bar customers from using Claude to train competing models without its approval.",
+        "Anthropic cut off xAI, the maker of Grok that is now part of SpaceX, in January. Some engineers then used personal accounts and later outside services that offer other companies' models, people with knowledge of the work told the newspaper, as relayed by The Next Web.",
+        "One project aimed to collect a million examples of Claude solving coding tasks and stopped at 100,000, according to the same report. It does not say how much any of this improved Grok.",
+        "Access ended last month after Anthropic complained, the report says. Tesla's engineers lost Claude too and got it back a few days later.",
+        "Elon Musk said in court in April that his AI company had \"partly\" used distillation on OpenAI's models to train Grok, The Next Web reports. That concerns OpenAI, not Claude, and does not confirm this claim.",
+        "The parties have business and legal ties. Anthropic rents computing power from SpaceX, and The New York Times is suing SpaceX's AI unit over the articles used to train Grok.",
+        "The Next Web says it has not independently verified the report. This tracker could not open the New York Times article and relies on The Next Web's account of it."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "The New York Times, December 30: report on SpaceX, Anthropic and OpenAI (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" },
+        { "label": "The Next Web, December 30: SpaceX reportedly used Claude to improve Grok for more than a year", "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation" }
+      ],
+      "history": [
+        { "date": "2026-12-30", "status": "unverified", "note": "The New York Times published its report, and The Next Web covered it the same day (https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation). Entry added. Set to unverified: the sources are unnamed, neither company has confirmed the account on the record, and nothing is published that others can check." }
+      ]
+    },
+    {
       "id": "anonymous-langlands-reciprocity-gln",
       "title": "An anonymous, AI-assisted proof settles a large part of the Langlands program, maths' \"grand unified theory\"",
       "claim": "An anonymous GitHub user has posted Lean code said to prove Langlands reciprocity for general linear groups over number fields, along with a grand Riemann hypothesis and other results.",
@@ -9,77 +36,38 @@
       "date": "2026-12-29",
       "topic": "Maths",
       "status": "review",
-      "verdict": "The Lean code is public, so the evidence can be inspected. Andrew Sutherland of MIT is running an independent, AI-assisted audit that had found no errors when Scientific American reported on December 29, but it was not finished. Still missing: a completed audit, a named expert confirming that the formal statements mean what their names suggest, and a written proof that people can read.",
+      "verdict": "The Lean code is public, so the evidence can be inspected. Andrew Sutherland of MIT is running eight checks on it: by the afternoon of December 29 five had passed, one was still running and two gave no verdict because the file was too big for the tool, The Next Web reports. Still missing: a completed audit, a named expert confirming that the formal statements mean what their names suggest, and a written proof that people can read.",
       "caveats": [
         "This is not the whole Langlands program. The claim covers the general linear groups, which Scientific American describes as a massive set of the program's conjectured links between number theory and automorphic forms.",
-        "A Lean check shows that a proof follows from its formal statements. It does not show that those statements are the famous conjectures as mathematicians pose them.",
+        "A Lean check shows that a proof follows from its formal statements. It does not show that those statements are the famous conjectures as mathematicians pose them. Sutherland makes the same point: \"Whether they say what their names suggest is a separate question, which these checks do not answer\", as quoted by The Next Web.",
         "The statements file, Challenge.lean, runs to 37,779 lines, so checking what the statements mean is a large job in itself.",
         "The author is unknown. Scientific American reports widespread speculation on social media that it is Levent Alpöge, a mathematician at Anthropic, and says the note's style resembles his. That is not confirmed, and the article carries no comment on it from him or from Anthropic.",
+        "The code shares about 5,150 files, roughly 4% of the upload, with number theory proofs that Alpöge released in December, apart from the names inside them, according to an analysis by OfficeChai that The Next Web describes. That does not show who posted it: the December code had been public for about two weeks, so anyone could have reused it. The Next Web says Alpöge has not claimed the work.",
         "The AI part is also not documented. Scientific American says the author used AI and probably had access to an internal model at OpenAI or Anthropic. The repository's front page, as read here, names no AI tool.",
         "The drop is nearly 100 gigabytes and about 18 million lines of code, with a description of only a few lines, Scientific American reported.",
         "Users have begun to question and test the definitions in the repository's public issue list. One says a helper function does not guarantee that a matrix is invertible. Another replies that this does not seem to affect the places where it is used. These are account names, not named experts, and none is reported to have found an error in a main result.",
         "Two more users posted their own checks on December 30. One audited 15 of 29 headline theorems and marked most as faithful to the classical statements, but said the definition of shtukas, a geometric object used in the program, is non-standard and needs expert review. The other listed places where the wording of definitions could be made more explicit, and said none of them refutes a main result. These are account names, not named experts, and this tracker did not check their work.",
-        "This tracker did not run the code. It could not open Sutherland's own page or the reports by SiliconANGLE and The Decoder, so its account of the audit comes from Scientific American."
+        "This tracker did not run the code. It could not open Sutherland's own page, OfficeChai's analysis, or the reports by SiliconANGLE and The Decoder, so its account of the audit comes from Scientific American and The Next Web."
       ],
       "pushback": [],
       "sources": [
-        {
-          "label": "GitHub: the anonymous repository",
-          "url": "https://github.com/constantterm/gln"
-        },
-        {
-          "label": "GitHub: the file of formal statements, Challenge.lean (size read, contents not opened by this tracker)",
-          "url": "https://github.com/constantterm/gln/blob/main/Challenge.lean"
-        },
-        {
-          "label": "Andrew Sutherland, MIT: page on his checks of the repository (not opened by this tracker)",
-          "url": "https://math.mit.edu/~drew/gln/"
-        },
-        {
-          "label": "Scientific American, December 29: Was math's 'grand unified theory' just solved by AI?",
-          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
-        },
-        {
-          "label": "GitHub, December 30: a user's question about a matrix definition",
-          "url": "https://github.com/constantterm/gln/issues/137"
-        },
-        {
-          "label": "GitHub, December 30: a user's notes on the formal statements",
-          "url": "https://github.com/constantterm/gln/issues/155"
-        },
-        {
-          "label": "GitHub, December 30: a user's audit of 15 headline theorems",
-          "url": "https://github.com/constantterm/gln/issues/179"
-        },
-        {
-          "label": "GitHub, December 30: a second user's notes on the formal statements",
-          "url": "https://github.com/constantterm/gln/issues/186"
-        },
-        {
-          "label": "SiliconANGLE, December 29: AI-assisted proof claims to settle part of math's grand unified theory (not opened by this tracker)",
-          "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
-        },
-        {
-          "label": "The Decoder: Someone may have proved part of the \"grand unified theory of mathematics\" with AI (not opened by this tracker)",
-          "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
-        }
+        { "label": "GitHub: the anonymous repository", "url": "https://github.com/constantterm/gln" },
+        { "label": "GitHub: the file of formal statements, Challenge.lean (size read, contents not opened by this tracker)", "url": "https://github.com/constantterm/gln/blob/main/Challenge.lean" },
+        { "label": "Andrew Sutherland, MIT: page on his checks of the repository (not opened by this tracker)", "url": "https://math.mit.edu/~drew/gln/" },
+        { "label": "Scientific American, December 29: Was math's 'grand unified theory' just solved by AI?", "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/" },
+        { "label": "The Next Web, December 30: Anonymous coder claims proof of part of maths' 'grand unified theory'", "url": "https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean" },
+        { "label": "GitHub, December 30: a user's question about a matrix definition", "url": "https://github.com/constantterm/gln/issues/137" },
+        { "label": "GitHub, December 30: a user's notes on the formal statements", "url": "https://github.com/constantterm/gln/issues/155" },
+        { "label": "GitHub, December 30: a user's audit of 15 headline theorems", "url": "https://github.com/constantterm/gln/issues/179" },
+        { "label": "GitHub, December 30: a second user's notes on the formal statements", "url": "https://github.com/constantterm/gln/issues/186" },
+        { "label": "SiliconANGLE, December 29: AI-assisted proof claims to settle part of math's grand unified theory (not opened by this tracker)", "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/" },
+        { "label": "The Decoder: Someone may have proved part of the \"grand unified theory of mathematics\" with AI (not opened by this tracker)", "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/" }
       ],
       "history": [
-        {
-          "date": "2026-12-29",
-          "status": "review",
-          "note": "The repository's two commits are dated December 29 (https://github.com/constantterm/gln/commits/main/). Its note carries the dates \"12/25/66–12/25/26\", which Scientific American links to the 60th anniversary of Robert Langlands's first ideas (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). The magazine reported the claim the same day."
-        },
-        {
-          "date": "2026-12-30",
-          "status": "review",
-          "note": "Entry added, with the earlier date above taken from the sources. Set to under review: the code is public (https://github.com/constantterm/gln), and the one named outside check, by Andrew Sutherland, was still under way when Scientific American reported on it (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). Not set to substantiated: an unfinished audit is not a confirmation. Not set to disputed: no specific objection by a named expert was found."
-        },
-        {
-          "date": "2026-12-30",
-          "status": "review",
-          "note": "Re-checked later the same day. Two users posted checks of the formal statements (https://github.com/constantterm/gln/issues/179, https://github.com/constantterm/gln/issues/186). One flags the definition of shtukas for expert review, and neither reports an error in a main result. Scientific American still describes Andrew Sutherland's audit as ongoing (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/), so the status stays at under review."
-        }
+        { "date": "2026-12-29", "status": "review", "note": "The repository's two commits are dated December 29 (https://github.com/constantterm/gln/commits/main/). Its note carries the dates \"12/25/66–12/25/26\", which Scientific American links to the 60th anniversary of Robert Langlands's first ideas (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). The magazine reported the claim the same day." },
+        { "date": "2026-12-30", "status": "review", "note": "Entry added, with the earlier date above taken from the sources. Set to under review: the code is public (https://github.com/constantterm/gln), and the one named outside check, by Andrew Sutherland, was still under way when Scientific American reported on it (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). Not set to substantiated: an unfinished audit is not a confirmation. Not set to disputed: no specific objection by a named expert was found." },
+        { "date": "2026-12-30", "status": "review", "note": "Re-checked later the same day. Two users posted checks of the formal statements (https://github.com/constantterm/gln/issues/179, https://github.com/constantterm/gln/issues/186). One flags the definition of shtukas for expert review, and neither reports an error in a main result. Scientific American still describes Andrew Sutherland's audit as ongoing (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/), so the status stays at under review." },
+        { "date": "2026-12-30", "status": "review", "note": "Re-checked in the evening. The Next Web (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) gave a count for Andrew Sutherland's checks as of December 29: five of eight passed, one was running, two gave no verdict and none rejected the proof. Rewrote the verdict and added a caveat on the shared files. The audit is unfinished and does not cover what the definitions mean, so the status stays at under review." }
       ]
     },
     {
@@ -123,22 +111,29 @@
       "status": "unverified",
       "verdict": "Google disclosed the theft itself, and its parent company Alphabet reported it to US securities regulators as a material cybersecurity incident, The Next Web reports. That is a formal admission, but the details are Google's word only. Still missing: how much was taken, whether it included the model weights, who did it, and any outside party's account of the breach.",
       "caveats": [
-        "Code is not the same as weights. Weights are the numbers a model learns in training, and with them someone could run a copy of the model. Google's statement speaks of \"copies of code\" and does not mention weights, The Next Web reports. It is wrong to say the models themselves are known to have been stolen.",
+        "Code is not the same as weights. Weights are the numbers a model learns in training, and with them someone could run a copy of the model. Neither Google's blog post nor Alphabet's filing mentions weights, The Next Web reports. Fortune says there is widespread speculation on social media that they were taken. That is not confirmed, and it is wrong to say the models themselves are known to have been stolen.",
         "Google says the attacker used \"a vulnerability involving an employee credential\". It has not explained the flaw, both reports say.",
         "Google says it found no sign of model tampering, insider involvement, or access to customer, user or training data, and no sign that other models were reached, including unreleased ones. These are its own findings while the investigation continues.",
-        "Neither report says that the attacker used AI, and Google has not named a suspect.",
+        "None of the reports opened says that the attacker used AI, and Google has not named a suspect.",
+        "The Financial Times reported that the FBI is investigating, according to The Next Web. The FBI would neither confirm nor deny it. Google has said only that it is working with law enforcement.",
+        "Rebuilding either model from the stolen code would be \"hard\", an unnamed person familiar with the investigation told the Financial Times, as quoted by The Next Web.",
         "Google replaced Gemini 4 Hydrogen with a newer model on December 18, before the theft, according to The Next Web. It has not said which versions of the two models were reached.",
-        "This tracker could not open Google's blog post or Alphabet's filing. Its account comes from The Next Web and The Hacker News."
+        "This tracker could not open Google's blog post, Alphabet's filing or the Financial Times report. Its account comes from The Next Web, The Hacker News and Fortune."
       ],
-      "pushback": [],
+      "pushback": [
+        { "who": "Bill Howe, co-founder of the University of Washington's Center for Responsible AI Systems and Experiences", "said": "told Al Jazeera that \"the 'code' itself is probably not all that special\", and wants Google to say what was taken and how much, as reported by The Next Web. This questions how much the theft matters, not that it happened.", "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft" }
+      ],
       "sources": [
         { "label": "Google: statement on the theft from a testing environment (not opened by this tracker)", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" },
         { "label": "Alphabet: Form 8-K filed with the US Securities and Exchange Commission (not opened by this tracker)", "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm" },
         { "label": "The Next Web, December 29: Google says a hacker stole Gemini 4 Carbon and Hydrogen code", "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach" },
-        { "label": "The Hacker News, December 29: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack", "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" }
+        { "label": "The Hacker News, December 29: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack", "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" },
+        { "label": "The Next Web: FBI investigates theft of Google's Gemini code, Financial Times reports", "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft" },
+        { "label": "Fortune, December 30: 'Code' for powerful Google Gemini AI models stolen in Christmas cyberattack", "url": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/" }
       ],
       "history": [
-        { "date": "2026-12-29", "status": "unverified", "note": "Google disclosed the theft, and The Next Web (https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach) and The Hacker News (https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) reported it. Entry added the same day. Set to unverified: the account is Google's own, no technical evidence is published, and no outside party has described the breach in a source this tracker could open." }
+        { "date": "2026-12-29", "status": "unverified", "note": "Google disclosed the theft, and The Next Web (https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach) and The Hacker News (https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) reported it. Entry added the same day. Set to unverified: the account is Google's own, no technical evidence is published, and no outside party has described the breach in a source this tracker could open." },
+        { "date": "2026-12-30", "status": "unverified", "note": "Re-checked. The Next Web (https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft) relayed a Financial Times report that the FBI is investigating, which the bureau would neither confirm nor deny. Fortune (https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/) says Google has not made clear whether the model weights were copied. Added caveats and Bill Howe's comment. No outside party has described the breach on the record, so the status stays at unverified." }
       ]
     },
     {
