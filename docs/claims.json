@@ -18,6 +18,7 @@
         "The AI part is also not documented. Scientific American says the author used AI and probably had access to an internal model at OpenAI or Anthropic. The repository's front page, as read here, names no AI tool.",
         "The drop is nearly 100 gigabytes and about 18 million lines of code, with a description of only a few lines, Scientific American reported.",
         "Users have begun to question and test the definitions in the repository's public issue list. One says a helper function does not guarantee that a matrix is invertible. Another replies that this does not seem to affect the places where it is used. These are account names, not named experts, and none is reported to have found an error in a main result.",
+        "Two more users posted their own checks on December 30. One audited 15 of 29 headline theorems and marked most as faithful to the classical statements, but said the definition of shtukas, a geometric object used in the program, is non-standard and needs expert review. The other listed places where the wording of definitions could be made more explicit, and said none of them refutes a main result. These are account names, not named experts, and this tracker did not check their work.",
         "This tracker did not run the code. It could not open Sutherland's own page or the reports by SiliconANGLE and The Decoder, so its account of the audit comes from Scientific American."
       ],
       "pushback": [],
@@ -47,6 +48,14 @@
           "url": "https://github.com/constantterm/gln/issues/155"
         },
         {
+          "label": "GitHub, December 30: a user's audit of 15 headline theorems",
+          "url": "https://github.com/constantterm/gln/issues/179"
+        },
+        {
+          "label": "GitHub, December 30: a second user's notes on the formal statements",
+          "url": "https://github.com/constantterm/gln/issues/186"
+        },
+        {
           "label": "SiliconANGLE, December 29: AI-assisted proof claims to settle part of math's grand unified theory (not opened by this tracker)",
           "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
         },
@@ -65,6 +74,11 @@
           "date": "2026-12-30",
           "status": "review",
           "note": "Entry added, with the earlier date above taken from the sources. Set to under review: the code is public (https://github.com/constantterm/gln), and the one named outside check, by Andrew Sutherland, was still under way when Scientific American reported on it (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). Not set to substantiated: an unfinished audit is not a confirmation. Not set to disputed: no specific objection by a named expert was found."
+        },
+        {
+          "date": "2026-12-30",
+          "status": "review",
+          "note": "Re-checked later the same day. Two users posted checks of the formal statements (https://github.com/constantterm/gln/issues/179, https://github.com/constantterm/gln/issues/186). One flags the definition of shtukas for expert review, and neither reports an error in a main result. Scientific American still describes Andrew Sutherland's audit as ongoing (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/), so the status stays at under review."
         }
       ]
     },
@@ -144,20 +158,58 @@
         "Wang, Korbak and Mikita Balesni were fired by OpenAI in autumn 2026, so they are in dispute with the company. Fortune reports that the firings were for alleged violations of its policy on sensitive information, and that the three deny being the source of leaks.",
         "Anthropic said it agrees that AI needs strong government oversight but disagrees with the lawsuit. It did not address the statements themselves, TechCrunch reports.",
         "The allegations about the Hugging Face breach are tracked in the entry openai-agents-hugging-face-breach.",
-        "This tracker has not read the statements themselves. Its account comes from TechCrunch and Fortune."
+        "The Next Web, citing Reuters, counts seven sworn declarations from current and former researchers at OpenAI, Anthropic and Meta. They support a lawsuit by the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico, who want advanced AI releases paused until an independent review finds them safe.",
+        "Also on Anthropic: Sharma says Claude Opus 4 was released despite staff concerns that it could be pushed into dangerous tasks. Another former employee quotes chief executive Dario Amodei as writing that an internal standard against weapons-related misuse was \"held together with bobby pins and duct tape\". Anthropic denied rushing development and declined to comment on that remark, The Next Web reports.",
+        "Also on OpenAI: the filings say an unnamed safety researcher called GPT-5.6 Sol, then upcoming, \"The most misaligned model OpenAI has ever released\" in an internal post, and was allegedly told the post was one reason they would not be promoted. OpenAI denies this and says the researcher was promoted in October, The Next Web reports.",
+        "Reuters said it could not independently verify the claims or establish how the states picked the witnesses, according to The Next Web.",
+        "This tracker has not read the statements themselves, and could not open the Reuters report. Its account comes from TechCrunch, Fortune and The Next Web."
       ],
       "pushback": [
-        { "who": "OpenAI", "said": "denies retaliating against staff. On the claim that a researcher was told they would not be promoted after circulating a warning about a model, it said \"This researcher was promoted\", Fortune reports. OpenAI is the company being criticised, not an independent expert, so this does not set the status.", "url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/" }
+        {
+          "who": "OpenAI",
+          "said": "denies retaliating against staff. On the claim that a researcher was told they would not be promoted after circulating a warning about a model, it said \"This researcher was promoted\", Fortune reports. OpenAI is the company being criticised, not an independent expert, so this does not set the status.",
+          "url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/"
+        }
       ],
       "sources": [
-        { "label": "TechCrunch, December 16: Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive", "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" },
-        { "label": "Fortune, December 17: the sworn statements by three former OpenAI employees", "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/" },
-        { "label": "Fortune, December 22: the allegations about an OpenAI executive, with OpenAI's responses", "url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/" }
+        {
+          "label": "TechCrunch, December 16: Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        },
+        {
+          "label": "Fortune, December 17: the sworn statements by three former OpenAI employees",
+          "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/"
+        },
+        {
+          "label": "Fortune, December 22: the allegations about an OpenAI executive, with OpenAI's responses",
+          "url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/"
+        },
+        {
+          "label": "The Next Web, December 29: Researchers say OpenAI and Anthropic lowered safety standards, filings show",
+          "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations"
+        }
       ],
       "history": [
-        { "date": "2026-12-16", "status": "unverified", "note": "The statements were filed in the lawsuit and made public, TechCrunch reported (https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)." },
-        { "date": "2026-12-22", "status": "unverified", "note": "Fortune published OpenAI's responses to some of the allegations, including a denial of retaliation (https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/)." },
-        { "date": "2026-12-29", "status": "unverified", "note": "Entry added late, with the earlier dates above taken from the sources. Until now this tracker had recorded only the parts about the Hugging Face breach. Set to unverified: the allegations rest on the witnesses' own accounts (https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/, https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/), and no independent finding was found. Not set to disputed: the objections found come from OpenAI, not from a named independent expert." }
+        {
+          "date": "2026-12-16",
+          "status": "unverified",
+          "note": "The statements were filed in the lawsuit and made public, TechCrunch reported (https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)."
+        },
+        {
+          "date": "2026-12-22",
+          "status": "unverified",
+          "note": "Fortune published OpenAI's responses to some of the allegations, including a denial of retaliation (https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/)."
+        },
+        {
+          "date": "2026-12-29",
+          "status": "unverified",
+          "note": "Entry added late, with the earlier dates above taken from the sources. Until now this tracker had recorded only the parts about the Hugging Face breach. Set to unverified: the allegations rest on the witnesses' own accounts (https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/, https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/), and no independent finding was found. Not set to disputed: the objections found come from OpenAI, not from a named independent expert."
+        },
+        {
+          "date": "2026-12-30",
+          "status": "unverified",
+          "note": "Re-checked. The Next Web (https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations) relayed a Reuters report on seven declarations, with further allegations about both companies and their denials. Added caveats. Reuters said it could not independently verify the claims, and no court or independent finding was reported, so the status stays at unverified."
+        }
       ]
     },
     {
