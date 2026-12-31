@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "claims": [
+    {
+      "id": "spain-dgt-ai-tool-cyberattack",
+      "title": "A 21-year-old used an AI hacking tool to attack Spain's traffic authority",
+      "claim": "Spain's Guardia Civil says it found signs that a man arrested in Barcelona used an AI hacking tool to automate the December attack on the traffic authority, the DGT.",
+      "who": "Guardia Civil, Spain",
+      "date": "2026-12-30",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The attack and the arrest are on the record, and a Barcelona court has ordered the suspect held without bail, The Next Web reports. The AI part is the police's account of an early-stage case, and no court has found the man guilty. Still missing: the name of the tool, technical evidence others can check, and an outside party confirming how AI was used.",
+      "caveats": [
+        "The Guardia Civil says the tool can automate several stages of an attack and allows \"a speed and a volume of operations far greater than human intervention alone could achieve\", as quoted by The Next Web. That describes what the tool can do, not what it is shown to have done here.",
+        "Police did not name the tool. The BBC has linked much of December's rise in attacks to one called ARTEX, but nobody has publicly tied it to this case, according to The Next Web.",
+        "The DGT detected the attack on December 18 and told the public three days later. Its website and app were still down when The Next Web reported.",
+        "Officers found data from the DGT's databases during the search, elDiario.es reported, according to The Next Web. What kind of data, and how many people it concerns, has not been said.",
+        "Investigators are looking at possible links to attacks on the rail operator Renfe, the airport operator Aena and the tax agency. There is no conclusive evidence so far.",
+        "This tracker could not open the Guardia Civil's statement, or the reports by elDiario.es, Euronews and COPE. Its account comes from The Next Web."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Guardia Civil: statement on the arrest, in Spanish (not opened by this tracker)", "url": "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT" },
+        { "label": "The Next Web, December 30: Spain holds suspect over traffic authority hack linked to AI tool", "url": "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil" },
+        { "label": "elDiario.es: report on the arrest, in Spanish (not opened by this tracker)", "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html" },
+        { "label": "Euronews, December 30: report on the arrest, in Spanish (not opened by this tracker)", "url": "https://es.euronews.com/2026/12/30/detenido-barcelona-presunto-autor-ciberataque-dgt-espana" },
+        { "label": "COPE, December 30: report on the arrest and the AI tool, in Spanish (not opened by this tracker)", "url": "https://www.cope.es/emisoras/catalunya/barcelona-provincia/barcelona/noticias/detienen-barcelona-presunto-autor-ciberataque-dgt-ia-automatizarlo-20261230_3501556.html" }
+      ],
+      "history": [
+        { "date": "2026-12-30", "status": "unverified", "note": "The Next Web reported the arrest, made on December 29, and the police account of an AI tool (https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil)." },
+        { "date": "2026-12-31", "status": "unverified", "note": "Entry added, with the earlier dates taken from The Next Web's report (https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil). Set to unverified: the use of AI rests on the police's own account, the tool is unnamed, and no technical evidence is published. No specific objection by a named expert was found." }
+      ]
+    },
     {
       "id": "spacex-grok-trained-on-claude",
       "title": "SpaceX secretly used Anthropic's Claude to train Grok",
@@ -9,23 +39,27 @@
       "date": "2026-12-30",
       "topic": "Models",
       "status": "unverified",
-      "verdict": "The report rests on more than a dozen current and former SpaceX employees who spoke to The New York Times, according to The Next Web. SpaceX did not answer the newspaper's questions, and Anthropic declined to comment. Still missing: an on-record account from either company, or documents or data that others can check.",
+      "verdict": "The report rests on more than a dozen current and former SpaceX employees who spoke to The New York Times, according to The Next Web. Elon Musk replied on X that \"Some microscopic number of Anthropic coding examples is irrelevant\". That disputes the scale and, as The Next Web notes, does not deny the use. Anthropic declined to comment. Still missing: documents or data others can check, and a clear account of how much Claude output was used and what it did for Grok.",
       "caveats": [
         "Training one AI model on the answers of another is called distillation. The Next Web describes it as common, though most AI companies forbid it. Anthropic's terms bar customers from using Claude to train competing models without its approval.",
         "Anthropic cut off xAI, the maker of Grok that is now part of SpaceX, in January. Some engineers then used personal accounts and later outside services that offer other companies' models, people with knowledge of the work told the newspaper, as relayed by The Next Web.",
         "One project aimed to collect a million examples of Claude solving coding tasks and stopped at 100,000, according to the same report. It does not say how much any of this improved Grok.",
-        "Access ended last month after Anthropic complained, the report says. Tesla's engineers lost Claude too and got it back a few days later.",
+        "The two sides differ on how access ended. The New York Times says SpaceX switched Claude off last month after Anthropic complained. Musk says he cut it off himself, in a dispute over \"tainted data\", and restored it within days. The newspaper says staff who train Grok remain cut off.",
         "Elon Musk said in court in April that his AI company had \"partly\" used distillation on OpenAI's models to train Grok, The Next Web reports. That concerns OpenAI, not Claude, and does not confirm this claim.",
         "The parties have business and legal ties. Anthropic rents computing power from SpaceX, and The New York Times is suing SpaceX's AI unit over the articles used to train Grok.",
         "The Next Web says it has not independently verified the report. This tracker could not open the New York Times article and relies on The Next Web's account of it."
       ],
-      "pushback": [],
+      "pushback": [
+        { "who": "Elon Musk, chief executive of SpaceX", "said": "wrote on X that \"they did not cut us off, I cut them off\", and that Grok is trained on about 130 trillion tokens, so \"Some microscopic number of Anthropic coding examples is irrelevant\", as quoted by The Next Web. He did not deny that Claude's answers were used. This tracker did not open his post.", "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation" }
+      ],
       "sources": [
         { "label": "The New York Times, December 30: report on SpaceX, Anthropic and OpenAI (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" },
-        { "label": "The Next Web, December 30: SpaceX reportedly used Claude to improve Grok for more than a year", "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation" }
+        { "label": "The Next Web, December 30, since updated: Musk disputes report on SpaceX's use of Claude to train Grok", "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation" },
+        { "label": "Elon Musk on X, December 30: his reply (not opened by this tracker)", "url": "https://x.com/elonmusk/status/2138338069463912780" }
       ],
       "history": [
-        { "date": "2026-12-30", "status": "unverified", "note": "The New York Times published its report, and The Next Web covered it the same day (https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation). Entry added. Set to unverified: the sources are unnamed, neither company has confirmed the account on the record, and nothing is published that others can check." }
+        { "date": "2026-12-30", "status": "unverified", "note": "The New York Times published its report, and The Next Web covered it the same day (https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation). Entry added. Set to unverified: the sources are unnamed, neither company has confirmed the account on the record, and nothing is published that others can check." },
+        { "date": "2026-12-31", "status": "unverified", "note": "Musk disputed the report on X, and The Next Web updated its article (https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation). He calls the amount of Claude data microscopic and says he ended the access himself. Rewrote the verdict and added his reply as pushback. His post concedes some use but gives nothing others can check on the scale, so the status stays at unverified." }
       ]
     },
     {
@@ -47,6 +81,7 @@
         "The drop is nearly 100 gigabytes and about 18 million lines of code, with a description of only a few lines, Scientific American reported.",
         "Users have begun to question and test the definitions in the repository's public issue list. One says a helper function does not guarantee that a matrix is invertible. Another replies that this does not seem to affect the places where it is used. These are account names, not named experts, and none is reported to have found an error in a main result.",
         "Two more users posted their own checks on December 30. One audited 15 of 29 headline theorems and marked most as faithful to the classical statements, but said the definition of shtukas, a geometric object used in the program, is non-standard and needs expert review. The other listed places where the wording of definitions could be made more explicit, and said none of them refutes a main result. These are account names, not named experts, and this tracker did not check their work.",
+        "Two further user audits, also from December 30, say most of the headline statements hold up. One asks whether a result on the Hasse-Weil conjecture covers as many shapes as its name suggests, and another user disputes that concern. The second says the project's default checks leave out two folders, on the abc and Zilber-Pink conjectures. These are account names, not named experts. The first audit discloses AI help, and this tracker did not check either.",
         "This tracker did not run the code. It could not open Sutherland's own page, OfficeChai's analysis, or the reports by SiliconANGLE and The Decoder, so its account of the audit comes from Scientific American and The Next Web."
       ],
       "pushback": [],
@@ -61,13 +96,16 @@
         { "label": "GitHub, December 30: a user's audit of 15 headline theorems", "url": "https://github.com/constantterm/gln/issues/179" },
         { "label": "GitHub, December 30: a second user's notes on the formal statements", "url": "https://github.com/constantterm/gln/issues/186" },
         { "label": "SiliconANGLE, December 29: AI-assisted proof claims to settle part of math's grand unified theory (not opened by this tracker)", "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/" },
-        { "label": "The Decoder: Someone may have proved part of the \"grand unified theory of mathematics\" with AI (not opened by this tracker)", "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/" }
+        { "label": "The Decoder: Someone may have proved part of the \"grand unified theory of mathematics\" with AI (not opened by this tracker)", "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/" },
+        { "label": "GitHub, December 30: a user's five questions about the headline statements", "url": "https://github.com/constantterm/gln/issues/235" },
+        { "label": "GitHub, December 30: a user's audit of what the checks cover", "url": "https://github.com/constantterm/gln/issues/236" }
       ],
       "history": [
         { "date": "2026-12-29", "status": "review", "note": "The repository's two commits are dated December 29 (https://github.com/constantterm/gln/commits/main/). Its note carries the dates \"12/25/66–12/25/26\", which Scientific American links to the 60th anniversary of Robert Langlands's first ideas (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). The magazine reported the claim the same day." },
         { "date": "2026-12-30", "status": "review", "note": "Entry added, with the earlier date above taken from the sources. Set to under review: the code is public (https://github.com/constantterm/gln), and the one named outside check, by Andrew Sutherland, was still under way when Scientific American reported on it (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). Not set to substantiated: an unfinished audit is not a confirmation. Not set to disputed: no specific objection by a named expert was found." },
         { "date": "2026-12-30", "status": "review", "note": "Re-checked later the same day. Two users posted checks of the formal statements (https://github.com/constantterm/gln/issues/179, https://github.com/constantterm/gln/issues/186). One flags the definition of shtukas for expert review, and neither reports an error in a main result. Scientific American still describes Andrew Sutherland's audit as ongoing (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/), so the status stays at under review." },
-        { "date": "2026-12-30", "status": "review", "note": "Re-checked in the evening. The Next Web (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) gave a count for Andrew Sutherland's checks as of December 29: five of eight passed, one was running, two gave no verdict and none rejected the proof. Rewrote the verdict and added a caveat on the shared files. The audit is unfinished and does not cover what the definitions mean, so the status stays at under review." }
+        { "date": "2026-12-30", "status": "review", "note": "Re-checked in the evening. The Next Web (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) gave a count for Andrew Sutherland's checks as of December 29: five of eight passed, one was running, two gave no verdict and none rejected the proof. Rewrote the verdict and added a caveat on the shared files. The audit is unfinished and does not cover what the definitions mean, so the status stays at under review." },
+        { "date": "2026-12-31", "status": "review", "note": "Re-checked. Two more user audits were posted (https://github.com/constantterm/gln/issues/235, https://github.com/constantterm/gln/issues/236). Neither reports an error in a main result. Scientific American (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) still describes Andrew Sutherland's audit as ongoing, and his own page could not be opened, so the status stays at under review." }
       ]
     },
     {
@@ -118,7 +156,8 @@
         "The Financial Times reported that the FBI is investigating, according to The Next Web. The FBI would neither confirm nor deny it. Google has said only that it is working with law enforcement.",
         "Rebuilding either model from the stolen code would be \"hard\", an unnamed person familiar with the investigation told the Financial Times, as quoted by The Next Web.",
         "Google replaced Gemini 4 Hydrogen with a newer model on December 18, before the theft, according to The Next Web. It has not said which versions of the two models were reached.",
-        "This tracker could not open Google's blog post, Alphabet's filing or the Financial Times report. Its account comes from The Next Web, The Hacker News and Fortune."
+        "This tracker could not open Google's blog post, Alphabet's filing or the Financial Times report. Its account comes from The Next Web, The Hacker News and Fortune.",
+        "Hackers also tried to break into Anthropic at around the same time and failed, Reuters reported, citing one unnamed source, according to The Next Web. Reuters could not establish whether it was the same attacker. The Next Web has not verified the report."
       ],
       "pushback": [
         { "who": "Bill Howe, co-founder of the University of Washington's Center for Responsible AI Systems and Experiences", "said": "told Al Jazeera that \"the 'code' itself is probably not all that special\", and wants Google to say what was taken and how much, as reported by The Next Web. This questions how much the theft matters, not that it happened.", "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft" }
@@ -129,11 +168,13 @@
         { "label": "The Next Web, December 29: Google says a hacker stole Gemini 4 Carbon and Hydrogen code", "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach" },
         { "label": "The Hacker News, December 29: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack", "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" },
         { "label": "The Next Web: FBI investigates theft of Google's Gemini code, Financial Times reports", "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft" },
-        { "label": "Fortune, December 30: 'Code' for powerful Google Gemini AI models stolen in Christmas cyberattack", "url": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/" }
+        { "label": "Fortune, December 30: 'Code' for powerful Google Gemini AI models stolen in Christmas cyberattack", "url": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/" },
+        { "label": "The Next Web, December 30: Hackers also tried to break into Anthropic and failed, Reuters reports", "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters" }
       ],
       "history": [
         { "date": "2026-12-29", "status": "unverified", "note": "Google disclosed the theft, and The Next Web (https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach) and The Hacker News (https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) reported it. Entry added the same day. Set to unverified: the account is Google's own, no technical evidence is published, and no outside party has described the breach in a source this tracker could open." },
-        { "date": "2026-12-30", "status": "unverified", "note": "Re-checked. The Next Web (https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft) relayed a Financial Times report that the FBI is investigating, which the bureau would neither confirm nor deny. Fortune (https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/) says Google has not made clear whether the model weights were copied. Added caveats and Bill Howe's comment. No outside party has described the breach on the record, so the status stays at unverified." }
+        { "date": "2026-12-30", "status": "unverified", "note": "Re-checked. The Next Web (https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft) relayed a Financial Times report that the FBI is investigating, which the bureau would neither confirm nor deny. Fortune (https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/) says Google has not made clear whether the model weights were copied. Added caveats and Bill Howe's comment. No outside party has described the breach on the record, so the status stays at unverified." },
+        { "date": "2026-12-31", "status": "unverified", "note": "Added a caveat on reported attempts against Anthropic (https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters). The report does not link them to the Google theft and adds nothing on what was taken, so the status stays at unverified." }
       ]
     },
     {
@@ -4756,7 +4797,7 @@
       "date": "2026-12-05",
       "topic": "Cryptography",
       "status": "unverified",
-      "verdict": "The companies' word only. They name no algorithm, publish no method and say they have restricted access to the findings, so nobody outside can check what was found or how serious it is. The New York Times reported on December 7, citing unnamed sources, that the finding is an attack on elliptic curve cryptography, according to TechCrunch and BleepingComputer; the companies did not confirm that. Three US agencies said on December 2 that disclosures by AI companies affect some cryptography in use, and a UK cyber security official has called the discovery new and valid, without details. Still missing: the affected algorithms on the record, the mathematics, and a check by named outside cryptographers.",
+      "verdict": "US agencies have now named the types of cryptography that the labs' discoveries put at risk. Their December 30 statement lists DSA, some outdated Diffie-Hellman groups and pairing-based cryptography as the most vulnerable, then elliptic curves over prime fields other than P-384 and P-521, such as P-256 and Ed25519. That is an official account of what is affected, not evidence others can check: neither the labs nor the agencies have published the mathematics. Still missing: the method, how much weaker each algorithm is, and a check by named outside cryptographers.",
       "caveats": [
         "The statement says the weaknesses \"are in the underlying mathematics and have always existed\", and that the findings \"aren't an immediate threat to the public\".",
         "It says the findings do not affect NIST's post-quantum standards, and that they are unrelated to Anthropic's lattice papers of November 30.",
@@ -4764,7 +4805,7 @@
         "BleepingComputer reported that the companies did not identify the affected algorithms.",
         "The Office of the National Cyber Director, the NSA and CISA wrote on December 2 that the advances \"do not present an immediate and widespread threat\" to cryptography in use. Their statement names no company and no algorithm.",
         "Both companies say they are bringing their own move to post-quantum cryptography forward to the first half of 2027.",
-        "Whether the findings concern RSA, elliptic curves or something else is not stated. The rumours about each are tracked in separate entries.",
+        "The labs' joint statement does not say whether the findings concern RSA, elliptic curves or something else. The US agencies' list of December 30 names elliptic curves and does not name RSA. The rumours about each are tracked in separate entries.",
         "Cloudflare's chief executive, Matthew Prince, wrote that \"we were briefed on something\" and that he could not give all the details yet, Fortune reported on December 5. A briefing others cannot see is not a check of the findings.",
         "Ollie Whitehouse, chief technical officer of the UK's National Cyber Security Centre, which the NSA briefed, told the Financial Times: \"There has been a discovery, and that discovery is new, and that discovery is valid.\" He said it posed no immediate threat, The Next Web reported on December 6. He gave no technical details, and this tracker did not open the Financial Times report.",
         "Axios reported on December 6 that Anthropic, OpenAI and, to a lesser extent, Google told the US government their models were advancing faster than expected on mathematics that could help break encryption, that the labs have not broken encryption but believe they plausibly could with enough computing power, and that the administration asked them to pause the work. The Next Web, which relayed the report, says its sources are not named and that it has not verified it.",
@@ -4783,279 +4824,83 @@
         "TechCrunch wrote on December 22 that the encryption was later identified as elliptic curve cryptography, linking The Hacker News. It cites no statement by either lab naming the algorithm, and says it asked the NSA, Anthropic and OpenAI for comment without reporting any reply.",
         "The same TechCrunch report says the New York Times reported on December 9 that exploiting the weakness would \"cost hundreds of millions, if not billions, of dollars\". This tracker did not open the Times report, and no cost estimate has been published with a method others can check.",
         "Google said it is updating its latest Gemini models, starting with Carbon and Neon, to stop them being used to \"break widely used cryptographic schemes\", TechCrunch reported on December 27. Google said this followed talks with defenders and the US government. TechCrunch's report describes no weakness found by Google and names no algorithm. This tracker could not open Google's own post.",
-        "Google DeepMind's AI agents helped find cheaper attacks on 1,024-bit RSA keys, an old and retired size, about seven weeks before its December 27 announcement, The Next Web reported. Pushmeet Kohli of DeepMind said RSA-2048 was not affected, according to the same report. That is separate from what Anthropic and OpenAI reported to the government. This tracker did not open his post."
+        "Google DeepMind's AI agents helped find cheaper attacks on 1,024-bit RSA keys, an old and retired size, about seven weeks before its December 27 announcement, The Next Web reported. Pushmeet Kohli of DeepMind said RSA-2048 was not affected, according to the same report. That is separate from what Anthropic and OpenAI reported to the government. This tracker did not open his post.",
+        "The December 30 statement does not say that any listed algorithm has been broken in practice. Officials would not say how practical an attack is, The Next Web reported.",
+        "A senior administration official, not named, called it \"a fairly low-resource attack comparatively\", referring to the three most vulnerable groups, according to The Next Web's account of a Nextgov/FCW report. This tracker could not open that report.",
+        "NIST's page, updated December 30, gives cryptanalytic advances disclosed by US frontier labs as one reason for its new schedule, alongside progress on quantum computers. Elliptic curves smaller than 384 bits are deprecated now and disallowed after December 31, 2027, with an exception for legacy use."
       ],
       "pushback": [
-        {
-          "who": "Zeynep Tufekci",
-          "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        },
-        {
-          "who": "Bruce Schneier, Harvard and University of Toronto",
-          "said": "signed the letter and told Scientific American: \"Do you think if Anthropic blocks it, then the Chinese will stop doing cryptographic research on there with their models?\" His objection is to the restrictions; he does not dispute or confirm the finding.",
-          "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
-        },
-        {
-          "who": "Nicky Mouha, founder of KeyCryptic",
-          "said": "said: \"The real responsibility here is on OpenAI and Anthropic to make their results public\", as quoted by The Next Web. He calls for publication; he does not dispute or confirm the finding.",
-          "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits"
-        },
-        {
-          "who": "Paul Grubbs, associate professor of computer science, University of Michigan",
-          "said": "signed the open letter and wrote in a December 8 essay that the NSA \"could win the next Crypto War without firing a shot\", as quoted by TechCrunch. He told TechCrunch that the labs' restrictions would slow public cryptography research. His objection is to the restrictions; he does not dispute or confirm the finding. This tracker could not open his essay.",
-          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-        },
-        {
-          "who": "Christopher Soghoian, security researcher",
-          "said": "said the NSA \"caused a global panic\" over a weakness unlikely to be widely exploited, argued that few organisations could afford an attack costing hundreds of millions of dollars, and said the NSA \"got 2 billion extra dollars from Congress\", as quoted by TechCrunch. He questions how much the weakness matters in practice; he does not say the finding is wrong. This tracker could not open his essay.",
-          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-        },
-        {
-          "who": "Matthew Green, cryptographer, Johns Hopkins University",
-          "said": "told Scientific American \"This is the time where we should be doing as much cryptanalysis as possible to figure out if the things we move to are actually safe\", and said OpenAI's and Anthropic's models are \"hard to talk to\" about upgrading to stronger encryption. His objection is to the restrictions; he does not dispute or confirm the finding.",
-          "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/"
-        }
+        { "who": "Zeynep Tufekci", "said": "called the alarm a \"fake\" freakout built on \"a maybe of a maybe of a maybe squared\", as quoted by TechCrunch.", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
+        { "who": "Bruce Schneier, Harvard and University of Toronto", "said": "signed the letter and told Scientific American: \"Do you think if Anthropic blocks it, then the Chinese will stop doing cryptographic research on there with their models?\" His objection is to the restrictions; he does not dispute or confirm the finding.", "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/" },
+        { "who": "Nicky Mouha, founder of KeyCryptic", "said": "said: \"The real responsibility here is on OpenAI and Anthropic to make their results public\", as quoted by The Next Web. He calls for publication; he does not dispute or confirm the finding.", "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits" },
+        { "who": "Paul Grubbs, associate professor of computer science, University of Michigan", "said": "signed the open letter and wrote in a December 8 essay that the NSA \"could win the next Crypto War without firing a shot\", as quoted by TechCrunch. He told TechCrunch that the labs' restrictions would slow public cryptography research. His objection is to the restrictions; he does not dispute or confirm the finding. This tracker could not open his essay.", "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/" },
+        { "who": "Christopher Soghoian, security researcher", "said": "said the NSA \"caused a global panic\" over a weakness unlikely to be widely exploited, argued that few organisations could afford an attack costing hundreds of millions of dollars, and said the NSA \"got 2 billion extra dollars from Congress\", as quoted by TechCrunch. He questions how much the weakness matters in practice; he does not say the finding is wrong. This tracker could not open his essay.", "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/" },
+        { "who": "Matthew Green, cryptographer, Johns Hopkins University", "said": "told Scientific American \"This is the time where we should be doing as much cryptanalysis as possible to figure out if the things we move to are actually safe\", and said OpenAI's and Anthropic's models are \"hard to talk to\" about upgrading to stronger encryption. His objection is to the restrictions; he does not dispute or confirm the finding.", "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/" }
       ],
       "sources": [
         { "label": "Anthropic: joint statement with OpenAI on cryptography", "url": "https://www.anthropic.com/news/joint-statement-cryptography" },
-        {
-          "label": "OpenAI: the same joint statement",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-        },
-        {
-          "label": "ONCD, NSA and CISA: joint statement of December 2",
-          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
-        },
-        {
-          "label": "TechCrunch: the statement and reactions",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        },
-        {
-          "label": "BleepingComputer: the statement and what it leaves out",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-        },
-        {
-          "label": "Fortune: the statement, the restrictions and Cloudflare's remarks",
-          "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
-        },
-        {
-          "label": "The Next Web: the statement, the NCSC's comment and other reactions",
-          "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement"
-        },
+        { "label": "OpenAI: the same joint statement", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/" },
+        { "label": "ONCD, NSA and CISA: joint statement of December 2", "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" },
+        { "label": "TechCrunch: the statement and reactions", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
+        { "label": "BleepingComputer: the statement and what it leaves out", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" },
+        { "label": "Fortune: the statement, the restrictions and Cloudflare's remarks", "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/" },
+        { "label": "The Next Web: the statement, the NCSC's comment and other reactions", "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement" },
         { "label": "The Next Web: Axios's report on the labs' talks with the NSA", "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios" },
-        {
-          "label": "The Next Web: OpenAI's reported instruction to staff on cryptography",
-          "url": "https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet"
-        },
-        {
-          "label": "The Next Web: Reuters's report on NSA plans for AI cryptography research",
-          "url": "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters"
-        },
-        {
-          "label": "Fortune, December 7: the reported NSA plans for AI cryptography research",
-          "url": "https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/"
-        },
-        {
-          "label": "Anthropic: notice of December 8 on cryptanalysis safeguards and the usage policy",
-          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-        },
-        {
-          "label": "BleepingComputer, December 8: Anthropic's ban and the New York Times report on an elliptic curve weakness",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
-        },
+        { "label": "The Next Web: OpenAI's reported instruction to staff on cryptography", "url": "https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet" },
+        { "label": "The Next Web: Reuters's report on NSA plans for AI cryptography research", "url": "https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters" },
+        { "label": "Fortune, December 7: the reported NSA plans for AI cryptography research", "url": "https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/" },
+        { "label": "Anthropic: notice of December 8 on cryptanalysis safeguards and the usage policy", "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis" },
+        { "label": "BleepingComputer, December 8: Anthropic's ban and the New York Times report on an elliptic curve weakness", "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/" },
         { "label": "TechCrunch, December 8: Anthropic's ban and the New York Times report", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" },
-        {
-          "label": "The Next Web, December 8: what Anthropic's ban covers",
-          "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
-        },
+        { "label": "The Next Web, December 8: what Anthropic's ban covers", "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy" },
         { "label": "The New York Times, December 7: report on the labs' finding (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" },
-        {
-          "label": "The Next Web, December 9: the NSA's statement on AI labs and the reported pause",
-          "url": "https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown"
-        },
-        {
-          "label": "Scientific American, December 9: how elliptic curve cryptography works, and what is still unknown about the finding",
-          "url": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/"
-        },
-        {
-          "label": "Scientific American, December 11: experts' letter against the labs' limits on cryptography research",
-          "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
-        },
-        {
-          "label": "Scientific American, December 11: questions and answers on encryption, with no new detail on the finding",
-          "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/"
-        },
-        {
-          "label": "Open letter of December 11 on AI and cryptography research (not opened by this tracker)",
-          "url": "https://cryptography-letter.ai/"
-        },
-        {
-          "label": "Fortune, December 13: NATO's response and outside experts on what has and has not been shown",
-          "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/"
-        },
-        {
-          "label": "The Next Web, December 14: more than 280 cryptographers sign the letter against the labs' research limits",
-          "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits"
-        },
-        {
-          "label": "The Hacker News, December 17: a public AI-written elliptic curve algorithm, and how it relates to the labs' findings",
-          "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
-        },
+        { "label": "The Next Web, December 9: the NSA's statement on AI labs and the reported pause", "url": "https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown" },
+        { "label": "Scientific American, December 9: how elliptic curve cryptography works, and what is still unknown about the finding", "url": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/" },
+        { "label": "Scientific American, December 11: experts' letter against the labs' limits on cryptography research", "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/" },
+        { "label": "Scientific American, December 11: questions and answers on encryption, with no new detail on the finding", "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/" },
+        { "label": "Open letter of December 11 on AI and cryptography research (not opened by this tracker)", "url": "https://cryptography-letter.ai/" },
+        { "label": "Fortune, December 13: NATO's response and outside experts on what has and has not been shown", "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/" },
+        { "label": "The Next Web, December 14: more than 280 cryptographers sign the letter against the labs' research limits", "url": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits" },
+        { "label": "The Hacker News, December 17: a public AI-written elliptic curve algorithm, and how it relates to the labs' findings", "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html" },
         { "label": "The Next Web, December 18: Microsoft moves its post-quantum encryption deadline forward to 2027", "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking" },
-        {
-          "label": "Anthropic, December 21: Claude Opus 5.6 and Sonnet 5.6",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-        },
-        {
-          "label": "OpenAI, December 21: Introducing GPT-6.2 Cyber",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
-        },
-        {
-          "label": "TechCrunch, December 22: critics of the labs' cryptography restrictions and of the NSA's role",
-          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-        },
-        {
-          "label": "Scientific American, December 23: Anthropic turns cryptography on its head with more than 200 new results",
-          "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/"
-        },
-        {
-          "label": "Scientific American, December 23: Why scientists are breaking up with Claude",
-          "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/"
-        },
-        {
-          "label": "The Next Web, December 24: Some of Claude's 222 cryptography notes overstate their claims, review says",
-          "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software"
-        },
-        {
-          "label": "TechCrunch, December 27: Google adds guardrails to stop Gemini weakening cryptography",
-          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-        },
-        {
-          "label": "Google DeepMind: cryptanalysis safeguards for Gemini (not opened by this tracker)",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-        },
-        {
-          "label": "The Next Web, December 28: Google bars Gemini from helping to break widely used encryption",
-          "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon"
-        }
+        { "label": "Anthropic, December 21: Claude Opus 5.6 and Sonnet 5.6", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
+        { "label": "OpenAI, December 21: Introducing GPT-6.2 Cyber", "url": "https://openai.com/index/introducing-gpt-6-2-cyber/" },
+        { "label": "TechCrunch, December 22: critics of the labs' cryptography restrictions and of the NSA's role", "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/" },
+        { "label": "Scientific American, December 23: Anthropic turns cryptography on its head with more than 200 new results", "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/" },
+        { "label": "Scientific American, December 23: Why scientists are breaking up with Claude", "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/" },
+        { "label": "The Next Web, December 24: Some of Claude's 222 cryptography notes overstate their claims, review says", "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software" },
+        { "label": "TechCrunch, December 27: Google adds guardrails to stop Gemini weakening cryptography", "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" },
+        { "label": "Google DeepMind: cryptanalysis safeguards for Gemini (not opened by this tracker)", "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" },
+        { "label": "The Next Web, December 28: Google bars Gemini from helping to break widely used encryption", "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon" },
+        { "label": "CISA, December 30: US government follow-up joint statement on post-quantum cryptography", "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography" },
+        { "label": "NIST: revised schedule for retiring older cryptography, updated December 30", "url": "https://csrc.nist.gov/projects/crypto-transitions" },
+        { "label": "The Next Web, December 30: NSA names encryption at risk from AI, and much of the web relies on it", "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027" }
       ],
       "history": [
-        {
-          "date": "2026-12-02",
-          "status": "unverified",
-          "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms."
-        },
-        {
-          "date": "2026-12-05",
-          "status": "unverified",
-          "note": "Anthropic and OpenAI publish a joint statement saying their researchers separately found weaknesses in some internet cryptography. They give no technical details."
-        },
-        {
-          "date": "2026-12-06",
-          "status": "unverified",
-          "note": "Entry added. Kept at unverified because the claim rests on the companies' own statement and a government statement with no details; nothing has been published that others can check. No independent confirmation and no specific objection by a named expert were found."
-        },
-        {
-          "date": "2026-12-06",
-          "status": "unverified",
-          "note": "Re-checked. Added Fortune's report of December 5 (https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/), which describes no outside verification of the findings and does not say which algorithms they involve. The status stays at unverified."
-        },
-        {
-          "date": "2026-12-06",
-          "status": "unverified",
-          "note": "Re-checked. Recorded two reports from The Next Web of December 6. One (https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement) quotes Ollie Whitehouse of the UK's National Cyber Security Centre telling the Financial Times that the discovery is new and valid. The other (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios) describes an Axios report, based on unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, and that the administration asked them to pause the work. A named official vouching for findings nobody outside can inspect does not meet the bar for a higher status, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-07",
-          "status": "unverified",
-          "note": "Re-checked. No algorithm, method or outside check has been published. Recorded The Next Web's account of December 1 (https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet) of a reported OpenAI instruction to staff, dated November 12, to keep its models off encryption-breaking mathematics. The status stays at unverified."
-        },
-        {
-          "date": "2026-12-07",
-          "status": "unverified",
-          "note": "Re-checked. Recorded The Next Web's account of December 7 (https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters) of a Reuters report, based on unnamed sources, that the NSA is weighing security clearances for AI cryptography research and that three labs have paused such work at its request. The report concerns how the research is handled, not what was found. No algorithm, method or outside check has been published, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-08",
-          "status": "unverified",
-          "note": "Re-checked. No algorithm, method or outside check has been published. Recorded Fortune's account of December 7 (https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/) of the Reuters report, which rests on two unnamed sources and names no algorithm. It carries no on-record statement from the NSA or either lab."
-        },
-        {
-          "date": "2026-12-09",
-          "status": "unverified",
-          "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/), in which unnamed sources say the finding is an attack on elliptic curve cryptography. Recorded Anthropic's usage policy change of December 8 (https://claude.com/changelog/cyber-safeguards-cryptanalysis), which names no algorithm. Neither is evidence others can inspect, and the labs have still published no algorithm, method or outside check, so the status stays at unverified. The Times report could not be opened."
-        },
-        {
-          "date": "2026-12-09",
-          "status": "unverified",
-          "note": "Re-checked. Recorded the NSA's on-record statement of December 8, read through The Next Web (https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown): the agency denies slowing the labs' work and does not address the reported request to pause cryptography research. It names no algorithm and describes no finding, and the labs have still published no method or outside check, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-10",
-          "status": "unverified",
-          "note": "Re-checked. Scientific American's explainer of December 9 (https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/) reports no published attack, names no affected algorithm and quotes no outside expert on the finding; it says the scope is unknown. No method, paper or outside check was found, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-12",
-          "status": "unverified",
-          "note": "Re-checked. Recorded Scientific American's report of December 11 (https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) that dozens of cybersecurity experts, Bruce Schneier among them, signed a letter saying limits on cryptography research with the labs' models can hand attackers an advantage. The letter is about the restrictions and adds no evidence about what was found. A second Scientific American piece of the same day (https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/) describes the finding only as reported, and names no attack or paper. No algorithm, method or outside check has been published, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-14",
-          "status": "unverified",
-          "note": "Re-checked. Fortune reported on December 13 (https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/) that NATO's secretary general called the labs' announcements an extra impetus to stay ahead, and quoted Eli Ben-Sasson of StarkWare and Phil Kwok of EasyA saying that no working attack on everyday encryption has been shown. The report names no affected algorithm and cites no published method or outside check, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-14",
-          "status": "unverified",
-          "note": "Re-checked. The Next Web reported on December 14 (https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits) that more than 280 cryptographers, including Martin Hellman, Joan Daemen and Vincent Rijmen, have signed the December 11 letter asking the labs to lift their limits on cryptography research, and it quotes Nicky Mouha of KeyCryptic saying the responsibility is on the labs to make their results public. The letter is about access, not about whether the finding is right. The report relays Axios as saying the findings have had little independent peer review. No algorithm, method or outside check has been published, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-17",
-          "status": "unverified",
-          "note": "Re-checked. Recorded a public paper by Kaiyi Zhang, tracked as zhang-codex-ecdlp-subexponential, that claims a classical elliptic curve algorithm built largely by OpenAI Codex. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) says it is not established whether this is the mathematics the labs found. The labs have still named no algorithm and published no method, and no outside check of their findings was found, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-19",
-          "status": "unverified",
-          "note": "Re-checked. The Next Web reported on December 18 (https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking) that Microsoft now aims to protect its critical products with post-quantum encryption by the end of 2027, not 2029, and that Mark Russinovich of Azure said Microsoft knows of no flaw found by AI that breaks classical cryptography. Companies moving their deadlines shows they take the labs' statement seriously; it is not evidence of what was found. The Bloomberg and Reuters reports behind the account and Russinovich's blog post were not opened. The labs have still named no algorithm and published no method, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-22",
-          "status": "unverified",
-          "note": "Re-checked. On December 21 both labs widened their limits on cryptography work. Anthropic's launch post for Opus 5.6 and Sonnet 5.6 (https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) says classifiers on the new models redirect most research on cryptography, number theory, complexity theory and quantum algorithms to its older models, and that it expects to narrow the policy once a fuller disclosure framework is in place. OpenAI's post on GPT-6.2 Cyber (https://openai.com/index/introducing-gpt-6-2-cyber/) says \"We've introduced additional safeguards across our models to limit the risk\", admits these \"can also get in the way of legitimate research, including in areas of mathematics\", and announces a pilot called Daybreak for Cryptography for trusted researchers. These are restrictions, not disclosures. The labs have still named no algorithm and published no method, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-23",
-          "status": "unverified",
-          "note": "Re-checked. Recorded TechCrunch's report of December 22 (https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/), which quotes Paul Grubbs of the University of Michigan and Christopher Soghoian. Both object to the restrictions and to the NSA's role, and Soghoian argues the weakness is unlikely to be widely exploited because of its reported cost. Neither disputes that a weakness was found, and neither has seen the mathematics. Their own essays are on hosts this tracker could not open. The report says the encryption was later identified as elliptic curve cryptography, but cites no on-record statement by the labs. The labs have still named no algorithm and published no method, and no outside check was found, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-24",
-          "status": "unverified",
-          "note": "Re-checked. Scientific American reported on December 23 (https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) that Anthropic has released 222 cryptography manuscripts credited to Claude in a public repository (https://github.com/anthropics/crypto-notes), whose README calls them \"rough notes and working ideas\". As the article describes them, they mostly build new schemes and have limited practical effect on encryption in use. The article says the weakness disclosed to the US government likely involved elliptic curve schemes and that neither company has confirmed this. It does not say the new notes contain the withheld finding. The labs have still named no algorithm and published no method for it, so the status stays at unverified. The manuscripts are a separate claim; this tracker found only one major outlet's report of them that it could open, so they are not yet listed."
-        },
-        {
-          "date": "2026-12-24",
-          "status": "unverified",
-          "note": "Scientific American reported on December 23 (https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) that researchers find the labs' cryptanalysis restrictions hard to work around, quoting Matthew Green of Johns Hopkins University, and that OpenAI has announced a planned pilot programme to give cryptographers more access to its models. Added as pushback and a source. The report names no affected algorithm and no method, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-24",
-          "status": "unverified",
-          "note": "The 222 manuscripts Anthropic released on December 22 now have a second major outlet's report (https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software) and are tracked separately in the entry anthropic-claude-222-crypto-notes. That report does not say the notes contain the withheld finding, and names no affected algorithm, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-28",
-          "status": "unverified",
-          "note": "Google is adding limits on using Gemini to break widely used cryptography, TechCrunch reported (https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/). A third lab restricting this work is not evidence of what Anthropic and OpenAI found: the report names no algorithm and describes no check of their findings, so the status stays at unverified."
-        },
-        {
-          "date": "2026-12-28",
-          "status": "unverified",
-          "note": "Re-checked later the same day. Added a caveat from The Next Web's report on Google's limits (https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon), on DeepMind's earlier work against retired 1,024-bit RSA keys. The report describes no method, algorithm or outside check for the Anthropic and OpenAI findings, so the status stays at unverified."
-        }
+        { "date": "2026-12-02", "status": "unverified", "note": "The Office of the National Cyber Director, the NSA and CISA say disclosures by American AI companies affect some cryptography in use, without naming the companies or the algorithms." },
+        { "date": "2026-12-05", "status": "unverified", "note": "Anthropic and OpenAI publish a joint statement saying their researchers separately found weaknesses in some internet cryptography. They give no technical details." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Entry added. Kept at unverified because the claim rests on the companies' own statement and a government statement with no details; nothing has been published that others can check. No independent confirmation and no specific objection by a named expert were found." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Added Fortune's report of December 5 (https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/), which describes no outside verification of the findings and does not say which algorithms they involve. The status stays at unverified." },
+        { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Recorded two reports from The Next Web of December 6. One (https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement) quotes Ollie Whitehouse of the UK's National Cyber Security Centre telling the Financial Times that the discovery is new and valid. The other (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios) describes an Axios report, based on unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, and that the administration asked them to pause the work. A named official vouching for findings nobody outside can inspect does not meet the bar for a higher status, so the status stays at unverified." },
+        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded The Next Web's account of December 1 (https://thenextweb.com/news/openai-mark-chen-cryptography-ai-melt-the-internet) of a reported OpenAI instruction to staff, dated November 12, to keep its models off encryption-breaking mathematics. The status stays at unverified." },
+        { "date": "2026-12-07", "status": "unverified", "note": "Re-checked. Recorded The Next Web's account of December 7 (https://thenextweb.com/news/nsa-ai-cryptography-security-clearances-reuters) of a Reuters report, based on unnamed sources, that the NSA is weighing security clearances for AI cryptography research and that three labs have paused such work at its request. The report concerns how the research is handled, not what was found. No algorithm, method or outside check has been published, so the status stays at unverified." },
+        { "date": "2026-12-08", "status": "unverified", "note": "Re-checked. No algorithm, method or outside check has been published. Recorded Fortune's account of December 7 (https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/) of the Reuters report, which rests on two unnamed sources and names no algorithm. It carries no on-record statement from the NSA or either lab." },
+        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/), in which unnamed sources say the finding is an attack on elliptic curve cryptography. Recorded Anthropic's usage policy change of December 8 (https://claude.com/changelog/cyber-safeguards-cryptanalysis), which names no algorithm. Neither is evidence others can inspect, and the labs have still published no algorithm, method or outside check, so the status stays at unverified. The Times report could not be opened." },
+        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the NSA's on-record statement of December 8, read through The Next Web (https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown): the agency denies slowing the labs' work and does not address the reported request to pause cryptography research. It names no algorithm and describes no finding, and the labs have still published no method or outside check, so the status stays at unverified." },
+        { "date": "2026-12-10", "status": "unverified", "note": "Re-checked. Scientific American's explainer of December 9 (https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/) reports no published attack, names no affected algorithm and quotes no outside expert on the finding; it says the scope is unknown. No method, paper or outside check was found, so the status stays at unverified." },
+        { "date": "2026-12-12", "status": "unverified", "note": "Re-checked. Recorded Scientific American's report of December 11 (https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) that dozens of cybersecurity experts, Bruce Schneier among them, signed a letter saying limits on cryptography research with the labs' models can hand attackers an advantage. The letter is about the restrictions and adds no evidence about what was found. A second Scientific American piece of the same day (https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/) describes the finding only as reported, and names no attack or paper. No algorithm, method or outside check has been published, so the status stays at unverified." },
+        { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. Fortune reported on December 13 (https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/) that NATO's secretary general called the labs' announcements an extra impetus to stay ahead, and quoted Eli Ben-Sasson of StarkWare and Phil Kwok of EasyA saying that no working attack on everyday encryption has been shown. The report names no affected algorithm and cites no published method or outside check, so the status stays at unverified." },
+        { "date": "2026-12-14", "status": "unverified", "note": "Re-checked. The Next Web reported on December 14 (https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits) that more than 280 cryptographers, including Martin Hellman, Joan Daemen and Vincent Rijmen, have signed the December 11 letter asking the labs to lift their limits on cryptography research, and it quotes Nicky Mouha of KeyCryptic saying the responsibility is on the labs to make their results public. The letter is about access, not about whether the finding is right. The report relays Axios as saying the findings have had little independent peer review. No algorithm, method or outside check has been published, so the status stays at unverified." },
+        { "date": "2026-12-17", "status": "unverified", "note": "Re-checked. Recorded a public paper by Kaiyi Zhang, tracked as zhang-codex-ecdlp-subexponential, that claims a classical elliptic curve algorithm built largely by OpenAI Codex. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) says it is not established whether this is the mathematics the labs found. The labs have still named no algorithm and published no method, and no outside check of their findings was found, so the status stays at unverified." },
+        { "date": "2026-12-19", "status": "unverified", "note": "Re-checked. The Next Web reported on December 18 (https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking) that Microsoft now aims to protect its critical products with post-quantum encryption by the end of 2027, not 2029, and that Mark Russinovich of Azure said Microsoft knows of no flaw found by AI that breaks classical cryptography. Companies moving their deadlines shows they take the labs' statement seriously; it is not evidence of what was found. The Bloomberg and Reuters reports behind the account and Russinovich's blog post were not opened. The labs have still named no algorithm and published no method, so the status stays at unverified." },
+        { "date": "2026-12-22", "status": "unverified", "note": "Re-checked. On December 21 both labs widened their limits on cryptography work. Anthropic's launch post for Opus 5.6 and Sonnet 5.6 (https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) says classifiers on the new models redirect most research on cryptography, number theory, complexity theory and quantum algorithms to its older models, and that it expects to narrow the policy once a fuller disclosure framework is in place. OpenAI's post on GPT-6.2 Cyber (https://openai.com/index/introducing-gpt-6-2-cyber/) says \"We've introduced additional safeguards across our models to limit the risk\", admits these \"can also get in the way of legitimate research, including in areas of mathematics\", and announces a pilot called Daybreak for Cryptography for trusted researchers. These are restrictions, not disclosures. The labs have still named no algorithm and published no method, so the status stays at unverified." },
+        { "date": "2026-12-23", "status": "unverified", "note": "Re-checked. Recorded TechCrunch's report of December 22 (https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/), which quotes Paul Grubbs of the University of Michigan and Christopher Soghoian. Both object to the restrictions and to the NSA's role, and Soghoian argues the weakness is unlikely to be widely exploited because of its reported cost. Neither disputes that a weakness was found, and neither has seen the mathematics. Their own essays are on hosts this tracker could not open. The report says the encryption was later identified as elliptic curve cryptography, but cites no on-record statement by the labs. The labs have still named no algorithm and published no method, and no outside check was found, so the status stays at unverified." },
+        { "date": "2026-12-24", "status": "unverified", "note": "Re-checked. Scientific American reported on December 23 (https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) that Anthropic has released 222 cryptography manuscripts credited to Claude in a public repository (https://github.com/anthropics/crypto-notes), whose README calls them \"rough notes and working ideas\". As the article describes them, they mostly build new schemes and have limited practical effect on encryption in use. The article says the weakness disclosed to the US government likely involved elliptic curve schemes and that neither company has confirmed this. It does not say the new notes contain the withheld finding. The labs have still named no algorithm and published no method for it, so the status stays at unverified. The manuscripts are a separate claim; this tracker found only one major outlet's report of them that it could open, so they are not yet listed." },
+        { "date": "2026-12-24", "status": "unverified", "note": "Scientific American reported on December 23 (https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) that researchers find the labs' cryptanalysis restrictions hard to work around, quoting Matthew Green of Johns Hopkins University, and that OpenAI has announced a planned pilot programme to give cryptographers more access to its models. Added as pushback and a source. The report names no affected algorithm and no method, so the status stays at unverified." },
+        { "date": "2026-12-24", "status": "unverified", "note": "The 222 manuscripts Anthropic released on December 22 now have a second major outlet's report (https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software) and are tracked separately in the entry anthropic-claude-222-crypto-notes. That report does not say the notes contain the withheld finding, and names no affected algorithm, so the status stays at unverified." },
+        { "date": "2026-12-28", "status": "unverified", "note": "Google is adding limits on using Gemini to break widely used cryptography, TechCrunch reported (https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/). A third lab restricting this work is not evidence of what Anthropic and OpenAI found: the report names no algorithm and describes no check of their findings, so the status stays at unverified." },
+        { "date": "2026-12-28", "status": "unverified", "note": "Re-checked later the same day. Added a caveat from The Next Web's report on Google's limits (https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon), on DeepMind's earlier work against retired 1,024-bit RSA keys. The report describes no method, algorithm or outside check for the Anthropic and OpenAI findings, so the status stays at unverified." },
+        { "date": "2026-12-31", "status": "unverified", "note": "US agencies published a follow-up statement on December 30 (https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography) that names the cryptography put at risk by discoveries at US labs: DSA, deprecated Diffie-Hellman groups and pairing-based cryptography first, then prime-field elliptic curves other than P-384 and P-521. NIST moved its deadlines the same day (https://csrc.nist.gov/projects/crypto-transitions). Rewrote the verdict, which had said the affected algorithms were not on the record. The method is still unpublished and no named outside cryptographer has checked it, so the status stays at unverified." }
       ]
     },
     {
@@ -5101,7 +4946,7 @@
       "date": "2026-12-02",
       "topic": "Cryptography",
       "status": "unverified",
-      "verdict": "Still no public demonstration. The New York Times reported on December 7, citing unnamed sources, that the weakness Anthropic and OpenAI found is a mathematical attack on elliptic curve cryptography that needs no quantum computer, according to TechCrunch and BleepingComputer. That is the first report to name elliptic curves, but it rests on anonymous sources, names no curve, and one source said only a weaker variant appears to be affected. The NSA document does not say any algorithm is broken and the labs have named none, so nothing has been published that others can check.",
+      "verdict": "US agencies now say on the record that P-256 and Ed25519 are among the algorithms put at risk by mathematical discoveries at US AI labs. Their December 30 statement supports the reading that these curves are weaker than thought. It does not say that they are broken, or by how much they are weakened. Still missing: a published method, a figure for the lost security, or a demonstration that others can check.",
       "caveats": [
         "The advisory tells readers to flag elliptic curves other than P-384 and P-521, and points to RSA-3072 or P-384 for roots of trust.",
         "Cloudflare's chief executive told engineers to assume anything using RSA or elliptic curves is at risk. That is a precaution, not a claim of a break.",
@@ -5123,7 +4968,9 @@
         "Whether the labs' private findings and Zhang's algorithm describe the same mathematics is not established, The Hacker News reported on December 17.",
         "Justin Drake, an Ethereum Foundation researcher, said in a webinar that a seven-person Foundation team had found a \"much more devastating\" attack on elliptic curve cryptography that is not yet published, The Hacker News reported, adding that it reviewed the recording's automatic transcript. Nothing about that attack has been published for others to check, and the report names no curve.",
         "The Ethereum Foundation warned on December 6 that BN254, a curve used by some privacy applications, should be treated as insecure even against ordinary computers, and said ordinary wallets and Ethereum itself are not affected, according to The Hacker News. BN254 is not P-256 or Curve25519. This tracker did not open the Foundation's warning.",
-        "Mark Russinovich, chief technology officer of Microsoft's Azure, said on the record that Microsoft does not know of a flaw found by AI that breaks classical cryptography: \"So we don't want people to walk away and go, 'It's broken'\", The Next Web reported on December 18. He named no algorithm."
+        "Mark Russinovich, chief technology officer of Microsoft's Azure, said on the record that Microsoft does not know of a flaw found by AI that breaks classical cryptography: \"So we don't want people to walk away and go, 'It's broken'\", The Next Web reported on December 18. He named no algorithm.",
+        "The December 30 statement puts P-256 and Ed25519 in a second group that should be replaced quickly. The group it calls most vulnerable is DSA, deprecated Diffie-Hellman groups and pairing-based cryptography. P-384 and P-521 are not on the list.",
+        "NIST's page, updated December 30, deprecates elliptic curves smaller than 384 bits now, P-256 and Ed25519 included, and disallows them after December 31, 2027, with an exception for legacy use. A retirement schedule is a precaution, not proof of a break."
       ],
       "pushback": [],
       "sources": [
@@ -5144,7 +4991,10 @@
         { "label": "TechCrunch, December 8: Anthropic's ban and the New York Times report", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" },
         { "label": "The New York Times, December 7: report on the labs' finding (not opened by this tracker)", "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html" },
         { "label": "The Hacker News, December 17: Zhang's public algorithm, the Ethereum Foundation's warnings and Drake's remarks", "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html" },
-        { "label": "The Next Web, December 18: Microsoft moves its post-quantum encryption deadline forward to 2027", "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking" }
+        { "label": "The Next Web, December 18: Microsoft moves its post-quantum encryption deadline forward to 2027", "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking" },
+        { "label": "CISA, December 30: US government follow-up joint statement on post-quantum cryptography", "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography" },
+        { "label": "NIST: revised schedule for retiring older cryptography, updated December 30", "url": "https://csrc.nist.gov/projects/crypto-transitions" },
+        { "label": "The Next Web, December 30: NSA names encryption at risk from AI, and much of the web relies on it", "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027" }
       ],
       "history": [
         { "date": "2026-12-03", "status": "unverified", "note": "The Next Web reports the advisory and Valsorda's reading, and says the NSA has not confirmed it." },
@@ -5154,7 +5004,8 @@
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Axios reported on December 6, citing unnamed sources, that the labs have not broken encryption but believe they plausibly could with enough computing power, according to The Next Web's account (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios). The report names no algorithm and its sources are anonymous, so it does not settle whether 256-bit curves are affected. The status stays at unverified." },
         { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. Recorded the New York Times report of December 7, read through TechCrunch (https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) and BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/): unnamed sources say the labs' finding is a mathematical attack on elliptic curve cryptography that needs no quantum computer, found by Anthropic in October and largely replicated by OpenAI in November. No curve is named and one source said only a weaker variant is affected. Anonymous sources are not enough to change a status, and no method, paper or outside check has been published, so the status stays at unverified. The Times report itself could not be opened." },
         { "date": "2026-12-17", "status": "unverified", "note": "Re-checked. Recorded a public, mostly AI-written paper by Kaiyi Zhang claiming a subexponential classical algorithm for elliptic curve discrete logarithms, now tracked as zhang-codex-ecdlp-subexponential. The Hacker News (https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) reports his own rough estimate of about 2^151 operations on a 256-bit curve, slower than the roughly 2^128 of existing attacks, with no key recovered. Also recorded, from the same report, Justin Drake's remark that an Ethereum Foundation team has an unpublished and \"much more devastating\" attack, and the Foundation's December 6 warning about the BN254 curve. None of this is a published, checkable break of P-256 or Curve25519, and an unpublished attack described in a webinar is one party's word. The status stays at unverified." },
-        { "date": "2026-12-19", "status": "unverified", "note": "Re-checked. Recorded a statement by Mark Russinovich of Microsoft's Azure, as reported by The Next Web on December 18 (https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking), that Microsoft knows of no flaw found by AI that breaks classical cryptography. That is one company's statement, not a published check, and it names no curve. Still no public demonstration, so the status stays at unverified." }
+        { "date": "2026-12-19", "status": "unverified", "note": "Re-checked. Recorded a statement by Mark Russinovich of Microsoft's Azure, as reported by The Next Web on December 18 (https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking), that Microsoft knows of no flaw found by AI that breaks classical cryptography. That is one company's statement, not a published check, and it names no curve. Still no public demonstration, so the status stays at unverified." },
+        { "date": "2026-12-31", "status": "unverified", "note": "US agencies named P-256 and Ed25519 among the algorithms at risk from discoveries at US AI labs (https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography), and NIST set a cut-off after December 31, 2027 (https://csrc.nist.gov/projects/crypto-transitions). This is the first official statement this tracker has read that names these curves in connection with the discoveries. Rewrote the verdict. No method, figure or demonstration has been published (https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027), so there is nothing others can check and the status stays at unverified." }
       ]
     },
     {
@@ -5174,7 +5025,8 @@
         "VentureBeat reported on December 3 that RSA-2048 has not been broken, that no public exploit exists, and that the NSA advisory leaves RSA off its list for urgent removal.",
         "Germany's Federal Office for Information Security told Reuters its experts were reviewing the unsubstantiated claims, BleepingComputer reported on December 1.",
         "Anthropic and OpenAI said on December 5 that they had found weaknesses in some internet cryptography, unrelated to the lattice papers. BleepingComputer reported that they did not identify the affected algorithms.",
-        "The New York Times reported on December 7, citing unnamed sources, that the labs' undisclosed finding concerns elliptic curve cryptography, BleepingComputer reported on December 8. The account does not mention RSA."
+        "The New York Times reported on December 7, citing unnamed sources, that the labs' undisclosed finding concerns elliptic curve cryptography, BleepingComputer reported on December 8. The account does not mention RSA.",
+        "The US agencies' statement of December 30, which names the cryptography put at risk by discoveries at AI labs, does not list RSA, The Next Web reported. NIST plans to deprecate RSA after 2028, as part of the wider move to post-quantum cryptography."
       ],
       "pushback": [
         { "who": "Steven Murdoch, University College London", "said": "the published result is not about RSA.", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/" }
@@ -5189,7 +5041,10 @@
         { "label": "BleepingComputer: the rumour and the reaction to Anthropic's disclosure", "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/" },
         { "label": "BleepingComputer: the joint statement names no algorithm", "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" },
         { "label": "The Next Web: Axios's report on the labs' talks with the NSA", "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios" },
-        { "label": "BleepingComputer, December 8: the New York Times report on an elliptic curve weakness", "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/" }
+        { "label": "BleepingComputer, December 8: the New York Times report on an elliptic curve weakness", "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/" },
+        { "label": "CISA, December 30: US government follow-up joint statement on post-quantum cryptography", "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography" },
+        { "label": "NIST: revised schedule for retiring older cryptography, updated December 30", "url": "https://csrc.nist.gov/projects/crypto-transitions" },
+        { "label": "The Next Web, December 30: NSA names encryption at risk from AI, and much of the web relies on it", "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027" }
       ],
       "history": [
         { "date": "2026-11-25", "status": "unverified", "note": "Scott Aaronson writes that AI labs hold one or more bombshells in cryptography, without knowing what they are." },
@@ -5198,7 +5053,8 @@
         { "date": "2026-12-05", "status": "unverified", "note": "Re-checked. No demonstration, paper or official confirmation of an RSA break was found. VentureBeat's summary of December 3 (https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it) calls the claim an unsubstantiated rumour." },
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. The joint statement by Anthropic and OpenAI of December 5 (https://www.anthropic.com/news/joint-statement-cryptography) says they found weaknesses in some cryptography in use but names no algorithm and gives no details, so it does not confirm an RSA break. The status stays at unverified. The labs' statement is tracked as labs-classical-crypto-weaknesses." },
         { "date": "2026-12-06", "status": "unverified", "note": "Re-checked. Axios reported on December 6, citing unnamed sources, that the labs told the US government they have not broken encryption but believe they plausibly could with enough computing power, according to The Next Web's account (https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios), which says it has not verified the report. That is an anonymous account and names no algorithm, so it neither confirms nor rules out an RSA break. The status stays at unverified." },
-        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. The New York Times report of December 7, as relayed by BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/), says unnamed sources describe the labs' finding as an attack on elliptic curve cryptography. It does not mention RSA. The sources are anonymous, so this does not rule an RSA break out, and no evidence of one has surfaced. The status stays at unverified." }
+        { "date": "2026-12-09", "status": "unverified", "note": "Re-checked. The New York Times report of December 7, as relayed by BleepingComputer (https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/), says unnamed sources describe the labs' finding as an attack on elliptic curve cryptography. It does not mention RSA. The sources are anonymous, so this does not rule an RSA break out, and no evidence of one has surfaced. The status stays at unverified." },
+        { "date": "2026-12-31", "status": "unverified", "note": "US agencies named the algorithms at risk from the AI labs' discoveries (https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography). RSA is not among them (https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027). That does not disprove the rumour, but no evidence for it has surfaced, so the status stays at unverified." }
       ]
     },
     {
