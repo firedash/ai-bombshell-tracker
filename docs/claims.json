@@ -2,6 +2,100 @@
   "updated": "2026-12-31",
   "claims": [
     {
+      "id": "wakefield-ai-agents-glibc-root-flaw",
+      "title": "AI agents found a 26-year-old Linux flaw that gives any local user full control",
+      "claim": "The security start-up Wakefield says its AI agents found and exploited a 26-year-old flaw in glibc, the C library most Linux programs use, that lets an ordinary user take full control of the machine.",
+      "who": "Wakefield, a security start-up",
+      "date": "2026-12-29",
+      "topic": "Security",
+      "status": "review",
+      "verdict": "The flaw is real: Ubuntu lists it as CVE-2026-136270, rates it 7.8 out of 10 and has shipped fixes. That AI agents found it and wrote the attack is Wakefield's own account, and the company does not name the AI model, The Next Web reports. Still missing: a named outside party confirming what the agents did and how much people steered them.",
+      "caveats": [
+        "The attack does not work from the internet alone. The attacker must already have a normal account on the machine, or have broken into one, The Next Web reports.",
+        "Wakefield says the agents had full control of a test machine about two hours after starting, and that writing the attack code cost \"a couple of cents\". The Next Web notes that this leaves out the cost of finding the flaw.",
+        "Four of the company's researchers signed the work, The Next Web reports.",
+        "The attack does not succeed every time. It works within seconds on Ubuntu and took about half an hour on average on Red Hat 9, according to The Next Web.",
+        "The age needs care. The weak code dates to about 2000, but the attack also depends on two changes made to glibc in 2020, The Next Web reports.",
+        "Ubuntu has fixed versions 22.04 and later. Its page still lists 16.04, 18.04 and 20.04 as vulnerable. It does not say who found the flaw or mention AI.",
+        "Wakefield has reported no real-world attacks and has not released its attack code, according to The Next Web.",
+        "This tracker could not open Wakefield's write-up or BleepingComputer's report. Its account comes from The Next Web and Ubuntu's page."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Wakefield: write-up of the glibc flaw (not opened by this tracker)", "url": "https://wakefield.co/research/glibc-local-privilege-escalation" },
+        { "label": "Ubuntu: security page for CVE-2026-136270", "url": "https://ubuntu.com/security/CVE-2026-136270" },
+        { "label": "The Next Web, December 31: AI agents find a 26-year-old Linux flaw that gives any user full control", "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield" },
+        { "label": "BleepingComputer: report on the glibc flaw (not opened by this tracker)", "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/" }
+      ],
+      "history": [
+        { "date": "2026-12-29", "status": "review", "note": "Wakefield published the details, The Next Web reports (https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield). Ubuntu's page for the flaw dates from December 8 (https://ubuntu.com/security/CVE-2026-136270)." },
+        { "date": "2026-12-31", "status": "review", "note": "Entry added, with the earlier date taken from The Next Web's report (https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield). Set to under review: the flaw and its fix are public (https://ubuntu.com/security/CVE-2026-136270), but the role of the AI agents rests on the company's own account and no named independent party was found confirming it." }
+      ]
+    },
+    {
+      "id": "microsoft-30-dollar-ai-agent-campaign",
+      "title": "An AI-run attack on 25 financial targets cost about $30",
+      "claim": "Microsoft says an attacker aimed AI agents at 25 web addresses belonging to financial institutions for almost five days, and spent only about $30 on running the AI models.",
+      "who": "Microsoft",
+      "date": "2026-12-23",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The $30 is Microsoft's own estimate, based on chats and files it found on servers that attackers had left open. It covers the cost of running the AI models only, and the report does not say whether this campaign broke into any of its targets, The Next Web reports. Still missing: the logs themselves, and a named outside party that has checked the figure.",
+      "caveats": [
+        "The post shows translated excerpts from the attackers' chats. It does not say that the raw logs are published.",
+        "The cost was low partly because the attacker used cheap models and nearly 95% of the input was reused from a cache, Microsoft says.",
+        "The attackers' agents are not reliable witnesses. In one chat an agent admitted, \"It's all example data I made up\", according to Microsoft's translation.",
+        "People were still involved. Microsoft says the human operator set the time frame, while the agents coordinated and planned.",
+        "A separate figure, about 19.25 million records reportedly taken in nine minutes, comes from a task summary on a server running a different tool, ARTEX. Microsoft says it counts database records, not people. It is not a result of the $30 campaign.",
+        "The attacker used the tool CyberStrikeAI with two low-cost DeepSeek models, The Next Web reports."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Microsoft, December 23: Behind the prompts: What agentic attackers' own conversations reveal", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" },
+        { "label": "The Next Web, December 24: An AI-run attack on 25 financial targets cost about $30, Microsoft says", "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats" },
+        { "label": "TechRadar: report on the Microsoft findings (not opened by this tracker)", "url": "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks" }
+      ],
+      "history": [
+        { "date": "2026-12-23", "status": "unverified", "note": "Microsoft published its report (https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/). The Next Web covered it the next day (https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats)." },
+        { "date": "2026-12-31", "status": "unverified", "note": "Entry added, with the earlier dates taken from the sources. Set to unverified: the estimate is Microsoft's own (https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/), the logs behind it are not published as far as this tracker could see, and no outside party was found that has checked it." }
+      ]
+    },
+    {
+      "id": "calif-java4shell-ai-found-flaw",
+      "title": "AI found the critical \"Java4Shell\" flaw in about an hour",
+      "claim": "The security start-up Calif says one of its researchers used OpenAI's Codex agent to find a critical flaw in Java in an hour and build a working exploit in two more, for less than $200.",
+      "who": "Calif, a security start-up",
+      "date": "2026-11-17",
+      "topic": "Security",
+      "status": "review",
+      "verdict": "The flaw is real: US agency CISA told organisations to patch it, and The New York Times independently verified the attack in a test, The Next Web reports. The AI part, including the time and the cost, is Calif's own account. Still missing: the AI session logs, or a named outside party confirming what the agent did by itself.",
+      "caveats": [
+        "A person directed the work. Researcher Quang Luong pointed Codex at Java's internals, The Next Web reports. The model was GPT-6 Cyber, The New York Times reported, according to The Next Web.",
+        "A similar overflow was already public. A proposed Java fix posted on September 9 described one, and was closed in early November without being merged, The Hacker News reports. Nothing opened says whether the AI or Calif had seen it.",
+        "Severity is contested. Oracle scores the flaw 8.1 and calls it hard to exploit. Calif scores it 9.2 on a different version of the scale, The Hacker News reports.",
+        "When The Hacker News reported, other labs had reproduced crashes and a memory leak, but not attackers running their own code.",
+        "Only Intel and AMD chips with a feature called AVX-512 VBMI are affected, and each target needs its own tailored attack, according to The Hacker News.",
+        "The security firm watchTowr later saw attackers scanning for the flaw and trying blind attacks, The Hacker News reports.",
+        "CISA's alert and The Hacker News's report on the disclosure do not mention AI's part in finding the flaw.",
+        "This tracker could not open Calif's write-up or The New York Times article. Its account comes from The Next Web, The Hacker News and CISA."
+      ],
+      "pushback": [
+        { "who": "Jan Schaumann of Akamai", "said": "accused Calif of \"publicity-maxxing\" on the Openwall mailing list, The Register reported, according to The Next Web. This is criticism of how the flaw was promoted, not of whether it exists.", "url": "https://thenextweb.com/news/java4shell-java-flaw-ai-calif-gpt-6-cyber" }
+      ],
+      "sources": [
+        { "label": "Calif: Java4Shell write-up (not opened by this tracker)", "url": "https://calif.io/java4shell" },
+        { "label": "CISA, November 17: Critical Java Vulnerability Requires Immediate Patching", "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching" },
+        { "label": "The Next Web, November 19: report on Java4Shell and how Calif found it", "url": "https://thenextweb.com/news/java4shell-java-flaw-ai-calif-gpt-6-cyber" },
+        { "label": "The Hacker News: Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More", "url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html" },
+        { "label": "The Hacker News: CISA Urges Immediate Patching of Java4Shell Flaw", "url": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html" },
+        { "label": "The New York Times, November 17: report on the Java flaw (not opened by this tracker)", "url": "https://www.nytimes.com/2026/11/17/us/politics/ai-security-bug-java.html" }
+      ],
+      "history": [
+        { "date": "2026-11-17", "status": "review", "note": "Calif disclosed the flaw as fixes were released, The Next Web reports (https://thenextweb.com/news/java4shell-java-flaw-ai-calif-gpt-6-cyber). CISA published an alert the same day (https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching)." },
+        { "date": "2026-12-31", "status": "review", "note": "Entry added, with the earlier date taken from the sources. Set to under review: the flaw is confirmed by CISA's alert (https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching) and by a New York Times test relayed by The Next Web (https://thenextweb.com/news/java4shell-java-flaw-ai-calif-gpt-6-cyber), but no named independent party was found confirming how the AI found it." }
+      ]
+    },
+    {
       "id": "spain-dgt-ai-tool-cyberattack",
       "title": "A 21-year-old used an AI hacking tool to attack Spain's traffic authority",
       "claim": "Spain's Guardia Civil says it found signs that a man arrested in Barcelona used an AI hacking tool to automate the December attack on the traffic authority, the DGT.",
@@ -83,7 +177,8 @@
         "Two more users posted their own checks on December 30. One audited 15 of 29 headline theorems and marked most as faithful to the classical statements, but said the definition of shtukas, a geometric object used in the program, is non-standard and needs expert review. The other listed places where the wording of definitions could be made more explicit, and said none of them refutes a main result. These are account names, not named experts, and this tracker did not check their work.",
         "Two further user audits, also from December 30, say most of the headline statements hold up. One asks whether a result on the Hasse-Weil conjecture covers as many shapes as its name suggests, and another user disputes that concern. The second says the project's default checks leave out two folders, on the abc and Zilber-Pink conjectures. These are account names, not named experts. The first audit discloses AI help, and this tracker did not check either.",
         "This tracker did not run the code. It could not open Sutherland's own page, OfficeChai's analysis, or the reports by SiliconANGLE and The Decoder, so its account of the audit comes from Scientific American and The Next Web.",
-        "On December 31 a user reported that 536 files contain long passages matching abc-lean, a repository the user links to Luke Sernau, and that 423 of them are identical. The user says abc-lean's notice names Anthropic as copyright holder and that this repository carries no matching credit. That is a complaint about credit and licence terms, not about the maths, and it does not show who posted the code. This tracker did not check the figures."
+        "On December 31 a user reported that 536 files contain long passages matching abc-lean, a repository the user links to Luke Sernau, and that 423 of them are identical. The user says abc-lean's notice names Anthropic as copyright holder and that this repository carries no matching credit. That is a complaint about credit and licence terms, not about the maths, and it does not show who posted the code. This tracker did not check the figures.",
+        "On December 31 a user reported rebuilding the abc part of the code and rechecking it with Lean's own checker, with no failures. Another asked whether one definition covers only some of the functions it should, and put it as a question, not an error. Both used AI help. These are account names, not named experts, and this tracker did not check their work."
       ],
       "pushback": [],
       "sources": [
@@ -100,7 +195,9 @@
         { "label": "The Decoder: Someone may have proved part of the \"grand unified theory of mathematics\" with AI (not opened by this tracker)", "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/" },
         { "label": "GitHub, December 30: a user's five questions about the headline statements", "url": "https://github.com/constantterm/gln/issues/235" },
         { "label": "GitHub, December 30: a user's audit of what the checks cover", "url": "https://github.com/constantterm/gln/issues/236" },
-        { "label": "GitHub, December 31: a user's complaint about uncredited code", "url": "https://github.com/constantterm/gln/issues/262" }
+        { "label": "GitHub, December 31: a user's complaint about uncredited code", "url": "https://github.com/constantterm/gln/issues/262" },
+        { "label": "constantterm/gln, issue 282: a user's rebuild and recheck of the abc part", "url": "https://github.com/constantterm/gln/issues/282" },
+        { "label": "constantterm/gln, issue 281: a user's tests of the definitions behind one result", "url": "https://github.com/constantterm/gln/issues/281" }
       ],
       "history": [
         { "date": "2026-12-29", "status": "review", "note": "The repository's two commits are dated December 29 (https://github.com/constantterm/gln/commits/main/). Its note carries the dates \"12/25/66–12/25/26\", which Scientific American links to the 60th anniversary of Robert Langlands's first ideas (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). The magazine reported the claim the same day." },
@@ -108,7 +205,8 @@
         { "date": "2026-12-30", "status": "review", "note": "Re-checked later the same day. Two users posted checks of the formal statements (https://github.com/constantterm/gln/issues/179, https://github.com/constantterm/gln/issues/186). One flags the definition of shtukas for expert review, and neither reports an error in a main result. Scientific American still describes Andrew Sutherland's audit as ongoing (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/), so the status stays at under review." },
         { "date": "2026-12-30", "status": "review", "note": "Re-checked in the evening. The Next Web (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) gave a count for Andrew Sutherland's checks as of December 29: five of eight passed, one was running, two gave no verdict and none rejected the proof. Rewrote the verdict and added a caveat on the shared files. The audit is unfinished and does not cover what the definitions mean, so the status stays at under review." },
         { "date": "2026-12-31", "status": "review", "note": "Re-checked. Two more user audits were posted (https://github.com/constantterm/gln/issues/235, https://github.com/constantterm/gln/issues/236). Neither reports an error in a main result. Scientific American (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) still describes Andrew Sutherland's audit as ongoing, and his own page could not be opened, so the status stays at under review." },
-        { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. A user posted a complaint about uncredited code (https://github.com/constantterm/gln/issues/262). It does not concern whether the proof is right. No named expert has confirmed the statements or found an error in a source this tracker could open, and The Next Web's count of Andrew Sutherland's checks (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) has not changed, so the status stays at under review." }
+        { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. A user posted a complaint about uncredited code (https://github.com/constantterm/gln/issues/262). It does not concern whether the proof is right. No named expert has confirmed the statements or found an error in a source this tracker could open, and The Next Web's count of Andrew Sutherland's checks (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) has not changed, so the status stays at under review." },
+        { "date": "2026-12-31", "status": "review", "note": "Re-checked in the evening. One user reported a clean rebuild of the abc part (https://github.com/constantterm/gln/issues/282) and another raised a question about a definition (https://github.com/constantterm/gln/issues/281). Neither is a named expert, and the reports by Scientific American and The Next Web show no new result from Andrew Sutherland's audit, so the status stays at under review." }
       ]
     },
     {
@@ -440,7 +538,9 @@
         "A second outlet, Sulat, examined Anthropic's official downloads, The Next Web reported. It first found the file in a Linux release from December 15. It found version 20.3155.1, from December 24, still has the file, and that 20.3155.2 and 19.39161.8 do not. That supports the file's presence and removal, not the full findings. This tracker could not open Sulat's report.",
         "In July Anthropic removed hidden tracking code from Claude Code that looked for users in China, according to The Next Web.",
         "This tracker read the developers' report and file list. It did not run or decrypt the code, and could not open Osmani's posts. It relies on The Next Web for what he said.",
-        "A separate complaint is not part of this claim. David Bellamy, an AI research scientist, says Claude Desktop also loads a tracker from Sift Science, a fraud-detection company, and that it sent Sift account IDs, device details and the titles of private chats, but not the messages. He published two files from his own app's cache on GitHub. The Hacker News reports the complaint and carries no reply from Anthropic. This tracker did not check the files."
+        "A separate complaint is not part of this claim. David Bellamy, an AI research scientist, says Claude Desktop also loads a tracker from Sift Science, a fraud-detection company, and that it sent Sift account IDs, device details and the titles of private chats, but not the messages. He published two files from his own app's cache on GitHub. The Hacker News reports the complaint and carries no reply from Anthropic. This tracker did not check the files.",
+        "Wardle found that the check could read at least 37 details about a Mac, The Next Web reports. He read the code of one older version with help from an AI tool, could not open its encrypted part, and did not see a real report leave a Mac.",
+        "Two Claude users sued Anthropic in a federal court in California on December 30, in a proposed class action with 11 claims, including invasion of privacy, The Next Web reports. No court has ruled on the claims."
       ],
       "pushback": [
         { "who": "Addy Osmani, who works on Claude Code at Anthropic", "said": "described the check as a test on some accounts to catch account farms and resellers, and said it did not read chats, as reported by The Next Web. He also said he was not involved in the change and pushed for it to be turned off when he learned of it. On December 29 he apologised, writing that the check was \"something we should have been way more transparent about\" and that the code \"was broader than it needed to be\".", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
@@ -454,7 +554,7 @@
         { "label": "LiteLoaderCC, GitHub: record of the check of version 20.3155.2", "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json" },
         { "label": "Anthropic help page: Removing a fraud prevention test from Claude", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" },
         { "label": "Patrick Wardle, Objective-See: analysis of the macOS version (not opened by this tracker)", "url": "https://objective-see.org/blog/blog_0x8B.html" },
-        { "label": "The Next Web, updated December 29: Anthropic's hidden device check in the Claude apps", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
+        { "label": "The Next Web, updated December 31: Anthropic's hidden device check in the Claude apps", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
         { "label": "The Hacker News, December 29: Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code", "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html" },
         { "label": "Addy Osmani on X (not opened by this tracker)", "url": "https://x.com/addyosmani/status/2137276318526148657" },
         { "label": "Cybernews: Claude Desktop device-scanning module sparks spyware claims (not opened by this tracker)", "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/" },
@@ -470,7 +570,8 @@
         { "date": "2026-12-29", "status": "review", "note": "Re-checked. An updated report by The Next Web (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more detail of Sulat's own look at the official downloads, which agrees with the developers that version 20.3155.2 no longer has the file. Rewrote the caveat on Sulat. Its check, as reported, covers which versions contain the file and not what the check collected, so the status stays at under review." },
         { "date": "2026-12-29", "status": "review", "note": "Re-checked later the same day. Anthropic published its own account (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), which gives the dates, the share of accounts and the data collected, and says the code was broader than needed and that its mobile apps had a similar test. The Hacker News reported (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) that Patrick Wardle found the component in the macOS app. Rewrote the verdict and added caveats. Kept at under review: Wardle's own post (https://objective-see.org/blog/blog_0x8B.html) could not be opened, Anthropic is the subject of the claim and not an independent party, and the user-name queries are not confirmed by either." },
         { "date": "2026-12-30", "status": "review", "note": "Re-checked. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) says Addy Osmani of Anthropic apologised on December 29 and that the company is tightening how it reviews changes before release. Added his apology and George Kurtz's criticism. Neither adds evidence about what the check collected, and Patrick Wardle's post still could not be opened, so the status stays at under review." },
-        { "date": "2026-12-31", "status": "review", "note": "Re-checked. Added a caveat on a separate complaint about a Sift Science tracker in the same app (https://github.com/DavidBellamy/claude-sift-beacon-evidence, https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html). It concerns a different component and does not confirm or weaken the findings on \"umber-finch\", so the status stays at under review." }
+        { "date": "2026-12-31", "status": "review", "note": "Re-checked. Added a caveat on a separate complaint about a Sift Science tracker in the same app (https://github.com/DavidBellamy/claude-sift-beacon-evidence, https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html). It concerns a different component and does not confirm or weaken the findings on \"umber-finch\", so the status stays at under review." },
+        { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more of Patrick Wardle's findings, with their limits, and reports a proposed class action against Anthropic. Added two caveats. Wardle's own post still could not be opened, and nothing opened says he confirmed the user-name queries, so the status stays at under review." }
       ]
     },
     {
@@ -694,7 +795,7 @@
       "date": "2026-12-26",
       "topic": "Security",
       "status": "unverified",
-      "verdict": "The count of more than 50 firms still rests on one outlet's report, which others have repeated. Several payment firms have since told another Chinese newspaper that they were attacked, The Next Web reported, but that account does not have them saying AI was used. Still missing: a statement on the record from a regulator, a bank or a named affected firm that AI was involved, and forensic details others can check.",
+      "verdict": "China's industry ministry has now warned that hackers are using AI tools to steal from company bank accounts, The Next Web reports. That puts a government body on record that AI is in use, but it names no victims and does not confirm Caixin's count of more than 50 payment firms. China's payments association described something smaller. Still missing: an official count, a named affected firm, and evidence others can check of what the AI did.",
       "caveats": [
         "This tracker could not open Caixin's report or the Reuters story based on it. Its account comes from TechCrunch and The Next Web.",
         "TechCrunch says it remains unclear which AI tools were used, and whether flaws in the business software itself played a role.",
@@ -705,7 +806,10 @@
         "TechCrunch does not say who was behind the attacks.",
         "Several payment firms told the National Business Daily that they had been attacked, and one said its defences held, The Next Web reported on December 28. It does not name them. This tracker could not open the newspaper's report.",
         "A person inside Kingdee told the Chinese outlet Yicai that several large customers had lost between millions and tens of millions of yuan. Neither Kingdee nor Yonyou, another maker of software used by affected firms, has confirmed those sums, according to The Next Web.",
-        "The security company 360 told Yicai it had caught an attack platform built on ARTEX in a decoy system, and Li Jihui of the security firm Qi An Xin told Yicai that AI helped the attackers find flaws and write code while people confirmed the targets and moved the money. The Next Web, which relayed both, does not say outright that either was describing the attacks on these 50 firms."
+        "The security company 360 told Yicai it had caught an attack platform built on ARTEX in a decoy system, and Li Jihui of the security firm Qi An Xin told Yicai that AI helped the attackers find flaws and write code while people confirmed the targets and moved the money. The Next Web, which relayed both, does not say outright that either was describing the attacks on these 50 firms.",
+        "China's payments association said its first checks found sporadic attacks, mainly on companies' own finance systems, and that payment firms are not part of the direct channel between companies and banks, Global Times reported, according to The Next Web. That sits badly with Caixin's account.",
+        "Reuters, citing unnamed sources, reported that the attacks did compromise accounts tied to dozens of payment firms. It could not confirm how the hackers used AI or how much it mattered, according to The Next Web.",
+        "Shanghai police described one company that lost more than 18 million yuan in over 400 transfers, The Next Web reports. The report does not tie that case to Caixin's 50 firms."
       ],
       "pushback": [],
       "sources": [
@@ -724,7 +828,8 @@
         {
           "label": "Reuters, December 27: AI-powered hack hits over 50 Chinese payment firms, Caixin reports (not opened by this tracker)",
           "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
-        }
+        },
+        { "label": "The Next Web, December 31: China warns again that AI hackers are stealing from company bank accounts", "url": "https://thenextweb.com/news/china-alert-ai-hackers-company-bank-accounts" }
       ],
       "history": [
         {
@@ -741,7 +846,8 @@
           "date": "2026-12-28",
           "status": "unverified",
           "note": "Re-checked. The Next Web (https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms) relayed further Chinese reports: payment firms telling the National Business Daily they were attacked, and comments to Yicai by the security companies 360 and Qi An Xin on the use of AI. Added three caveats and rewrote the verdict to match. No named victim or regulator has said AI was used and no forensic detail on these attacks was found, so the status stays at unverified."
-        }
+        },
+        { "date": "2026-12-31", "status": "unverified", "note": "Re-checked. The Next Web (https://thenextweb.com/news/china-alert-ai-hackers-company-bank-accounts) reported a warning from China's industry ministry that hackers are using AI tools, a smaller picture from the payments association, and a Reuters report that accounts tied to dozens of payment firms were compromised. Rewrote the verdict and added caveats. The Reuters sources are unnamed and AI's role in these attacks is not shown, so the status stays at unverified." }
       ]
     },
     {
