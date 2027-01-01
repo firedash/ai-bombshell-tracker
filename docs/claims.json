@@ -2,6 +2,43 @@
   "updated": "2027-01-01",
   "claims": [
     {
+      "id": "openai-codex-app-uploaded-code-analytics-off",
+      "title": "OpenAI's Codex app uploaded users' unfinished code even with analytics turned off",
+      "claim": "A developer who posts as jimmykane, and the security firm Mooth, say OpenAI's Codex desktop app sent users' unfinished code to OpenAI's servers even when analytics and model training were turned off.",
+      "who": "jimmykane, a developer, and the security firm Mooth",
+      "date": "2026-12-31",
+      "topic": "Security",
+      "status": "review",
+      "verdict": "The test is public. jimmykane's report on GitHub gives the app version, the settings and the four requests that carried raw changes to files, including made-up passwords and keys planted for the test. The Next Web reports that Thibault Sottiaux, who leads Codex at OpenAI, confirmed on X a bug dating from June, and The Hacker News also reports that OpenAI blamed a June bug and turned the feature off. Still missing before this can be marked substantiated: a first-hand reading of a confirmation, because this tracker could not open Sottiaux's posts or Mooth's report.",
+      "caveats": [
+        "jimmykane tested the Linux desktop app, version 26.1218.102019, in a throwaway container on December 30, with analytics set to off and the \"Improve the model for everyone\" setting off. Four requests to an analytics address each carried an event named \"codex_turn_diff_event\", the report says.",
+        "The uploads went beyond the file Codex was asked to change. The report says they held changes to other modified and untracked files, and a file the developer created by hand between turns. A file listed in the project's Git ignore file was not sent.",
+        "Nobody has shown that a real password or key leaked. Both tests used made-up data, The Next Web reports.",
+        "Mooth found the same behaviour on a Mac, according to The Next Web: typing only \"hi\" sent three files of unfinished work, and each upload could hold up to about one million characters.",
+        "Mooth says the uploads happened when Codex was used inside a Git project while signed in with a ChatGPT account, on Free, Plus and Pro plans and some Team accounts, The Next Web reports. It says business customers with a zero data retention agreement and the command-line version of Codex were not affected.",
+        "Sottiaux says OpenAI did not use the code, did not train models on it where users had training turned off, and only stored it, according to The Next Web. That rests on OpenAI's word.",
+        "Deletion is not finished. Sottiaux first said it would be done the same day, then said it would take about five days, The Next Web reports. It adds that OpenAI cannot tell users what it received, because it is deleting the data and keeping no record.",
+        "OpenAI has not said how many people were affected, The Next Web reports.",
+        "The timing is not settled. jimmykane credits Denis Vaulin and Oleksii Mai with an audit in November that first identified the event. Sottiaux says OpenAI learned of the bug on the morning of December 31, The Next Web reports. jimmykane says the earliest release they verified with the event is 26.601.20914, of June 2.",
+        "Two commenters on the GitHub report say the Codex extension for VS Code has the same code or behaved the same way. OpenAI has not confirmed that, and Sottiaux's post mentions only the app, according to The Next Web.",
+        "No OpenAI employee has replied on the GitHub report itself, which was still open when this tracker read it. What Sottiaux said reaches that page only through commenters' summaries of his posts.",
+        "This tracker read the GitHub report and its comments. It did not run the test. It could not open Sottiaux's posts on X or Mooth's report, and relies on The Next Web and The Hacker News for both."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "jimmykane, GitHub, December 31: Codex Desktop sends raw Git diffs to analytics with analytics disabled", "url": "https://github.com/openai/codex/issues/71902" },
+        { "label": "Mooth: report on the ChatGPT desktop app's privacy switch (not opened by this tracker)", "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" },
+        { "label": "Thibault Sottiaux on X: confirmation of the bug (not opened by this tracker)", "url": "https://x.com/thsottiaux/status/2138705110570336332" },
+        { "label": "Thibault Sottiaux on X: update on deletion (not opened by this tracker)", "url": "https://x.com/thsottiaux/status/2138880492208574536" },
+        { "label": "The Next Web, January 1: OpenAI's Codex app sent users' unfinished code even with analytics off", "url": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off" },
+        { "label": "The Hacker News, January 1: Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years (a later section covers the Codex uploads)", "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html" }
+      ],
+      "history": [
+        { "date": "2026-12-31", "status": "review", "note": "jimmykane published the test on GitHub (https://github.com/openai/codex/issues/71902). Thibault Sottiaux of OpenAI confirmed a bug on X the same day, The Next Web reported (https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off)." },
+        { "date": "2027-01-01", "status": "review", "note": "Entry added after a second report, by The Hacker News (https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html). Set to under review: the test is public (https://github.com/openai/codex/issues/71902) and two outlets report OpenAI's confirmation (https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off), but this tracker could not open Sottiaux's posts or Mooth's report, so it has not read a confirmation first-hand. No specific objection by a named expert was found." }
+      ]
+    },
+    {
       "id": "claude-mac-app-sift-chat-titles",
       "title": "Claude's Mac app sent the titles of private chats to an outside company",
       "claim": "AI researcher David Bellamy says Claude's Mac app sent the titles of his private chats, with his account ID and details of his computer, to Sift, a fraud-detection company.",
@@ -23,20 +60,23 @@
         "Anthropic's public list of suppliers names Sift for \"fraud and abuse detection\" but does not say what data it gets. Before Anthropic's notice, The Next Web reported that the company's privacy policy did not mention Sift or chat titles.",
         "Anthropic does not say how many users were affected or how long Sift kept the data. It says it is \"fixing the issue for all users\", and asks people to refresh open tabs and restart Claude Desktop.",
         "This is separate from the hidden device check tracked as claude-desktop-umber-finch-device-check. Anthropic built that one itself.",
-        "This tracker could not open Bellamy's posts on X or Tom's Hardware's report."
+        "This tracker could not open Bellamy's posts on X or Tom's Hardware's report.",
+        "Rahul Patil, who leads engineering at Anthropic, apologised publicly for this incident and for the hidden device check, and said the company had been \"too slow\" to tell users, The Next Web reports. The Hacker News reports that he promised privacy principles \"that you can hold us to\" and an audit of what Anthropic collects. This tracker could not open his post."
       ],
       "pushback": [],
       "sources": [
         { "label": "Anthropic help page: Chat titles and location data erroneously shared with our fraud prevention provider", "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" },
         { "label": "David Bellamy: the two published files and his notes, on GitHub", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence" },
-        { "label": "The Next Web, December 31: Claude's Mac app sent chat titles to an outside firm, researcher says", "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy" },
+        { "label": "The Next Web, December 31, updated January 1: Anthropic admits Claude sent chat titles to an outside firm for 2.5 years", "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy" },
         { "label": "The Hacker News, December 29, later updated: report on Claude Desktop's device checks (its last section covers Sift)", "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html" },
-        { "label": "Tom's Hardware: report on Claude Desktop and Sift (not opened by this tracker)", "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers" }
+        { "label": "Tom's Hardware: report on Claude Desktop and Sift (not opened by this tracker)", "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers" },
+        { "label": "The Hacker News, January 1: Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years", "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html" }
       ],
       "history": [
         { "date": "2026-12-31", "status": "review", "note": "Bellamy made the claim on X, and The Next Web reported it (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). He published two files from his app's cache (https://github.com/DavidBellamy/claude-sift-beacon-evidence)." },
         { "date": "2027-01-01", "status": "review", "note": "Entry added, with the earlier date taken from The Next Web's report (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). Set to under review: the files are public (https://github.com/DavidBellamy/claude-sift-beacon-evidence). Security researcher Lukasz Olejnik also says that Claude Desktop loads Sift and sends it account IDs and device details (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), but his quoted words do not mention chat titles, so they do not confirm the main claim." },
-        { "date": "2027-01-01", "status": "substantiated", "note": "Moved from under review to substantiated. Anthropic published a notice (https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) saying it sent chat titles to Sift from Claude Desktop and the web by mistake. That is a named party, and the one with most reason to deny it, confirming what Bellamy's public files show (https://github.com/DavidBellamy/claude-sift-beacon-evidence). This tracker downloaded the files again and their checksums match. Olejnik's account (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) supports the part about account IDs and device details, which Anthropic's notice does not mention." }
+        { "date": "2027-01-01", "status": "substantiated", "note": "Moved from under review to substantiated. Anthropic published a notice (https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) saying it sent chat titles to Sift from Claude Desktop and the web by mistake. That is a named party, and the one with most reason to deny it, confirming what Bellamy's public files show (https://github.com/DavidBellamy/claude-sift-beacon-evidence). This tracker downloaded the files again and their checksums match. Olejnik's account (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) supports the part about account IDs and device details, which Anthropic's notice does not mention." },
+        { "date": "2027-01-01", "status": "substantiated", "note": "Re-checked later the same day. The Hacker News (https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) and The Next Web's updated report (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy) both cover Anthropic's notice and a public apology by Rahul Patil of Anthropic. Added a caveat and a source. Neither gives a number of users or a statement from Sift, and nothing opened withdraws or contradicts the notice, so the status stays at substantiated." }
       ]
     },
     {
@@ -583,7 +623,8 @@
         "A separate complaint is not part of this claim. David Bellamy, an AI research scientist, said Claude Desktop also sent the titles of private chats to Sift, a fraud-detection company. Anthropic has since confirmed that titles were sent. It is tracked as claude-mac-app-sift-chat-titles.",
         "Wardle found that the check could read at least 37 details about a Mac, The Next Web reports. He read the code of one older version with help from an AI tool, could not open its encrypted part, and did not see a real report leave a Mac.",
         "Two Claude users sued Anthropic in a federal court in California on December 30, in a proposed class action with 11 claims, including invasion of privacy, The Next Web reports. No court has ruled on the claims.",
-        "The Hacker News now also describes a second check, named Glistening Summit, designed to collect 23 data points about the browser and device. It says that check has been removed from Claude Desktop version 20.10192.1."
+        "The Hacker News now also describes a second check, named Glistening Summit, designed to collect 23 data points about the browser and device. It says that check has been removed from Claude Desktop version 20.10192.1.",
+        "Rahul Patil, who leads engineering at Anthropic, apologised publicly for this check and for the separate sharing of chat titles with Sift, and said the company had been \"too slow\" to tell users, The Next Web reports. This tracker could not open his post."
       ],
       "pushback": [
         { "who": "Addy Osmani, who works on Claude Code at Anthropic", "said": "described the check as a test on some accounts to catch account farms and resellers, and said it did not read chats, as reported by The Next Web. He also said he was not involved in the change and pushed for it to be turned off when he learned of it. On December 29 he apologised, writing that the check was \"something we should have been way more transparent about\" and that the code \"was broader than it needed to be\".", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
@@ -602,7 +643,8 @@
         { "label": "Addy Osmani on X (not opened by this tracker)", "url": "https://x.com/addyosmani/status/2137276318526148657" },
         { "label": "Cybernews: Claude Desktop device-scanning module sparks spyware claims (not opened by this tracker)", "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/" },
         { "label": "Sulat, December 28: report on the device check (not opened by this tracker)", "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/" },
-        { "label": "David Bellamy, GitHub: cache files said to show data sent to Sift Science", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence" }
+        { "label": "David Bellamy, GitHub: cache files said to show data sent to Sift Science", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence" },
+        { "label": "The Next Web, updated January 1: Anthropic admits Claude sent chat titles to an outside firm for 2.5 years (reports Rahul Patil's apology)", "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy" }
       ],
       "history": [
         { "date": "2026-12-26", "status": "review", "note": "LiteLoaderCC published its report and evidence files on GitHub (https://github.com/LiteLoaderCC/claude-risk-control-report). The date is taken from the repository's commit history." },
@@ -615,7 +657,8 @@
         { "date": "2026-12-31", "status": "review", "note": "Re-checked. Added a caveat on a separate complaint about a Sift Science tracker in the same app (https://github.com/DavidBellamy/claude-sift-beacon-evidence, https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html). It concerns a different component and does not confirm or weaken the findings on \"umber-finch\", so the status stays at under review." },
         { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more of Patrick Wardle's findings, with their limits, and reports a proposed class action against Anthropic. Added two caveats. Wardle's own post still could not be opened, and nothing opened says he confirmed the user-name queries, so the status stays at under review." },
         { "date": "2027-01-01", "status": "review", "note": "Re-checked. The complaint about Sift now has its own entry, claude-mac-app-sift-chat-titles. Corrected the link for The Hacker News's account of it, which is now in a different article (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), and added that article's report of a second check. Patrick Wardle's own post still could not be opened, so the status stays at under review." },
-        { "date": "2027-01-01", "status": "review", "note": "Re-checked later the same day. Anthropic confirmed the separate complaint about Sift (https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider), so that caveat was updated. The notice does not cover this device check, and Patrick Wardle's own post was not opened, so the status stays at under review." }
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked later the same day. Anthropic confirmed the separate complaint about Sift (https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider), so that caveat was updated. The notice does not cover this device check, and Patrick Wardle's own post was not opened, so the status stays at under review." },
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked a third time. The Next Web reported a public apology by Rahul Patil of Anthropic that covers this check (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). Added a caveat. An apology adds no new technical confirmation, and Patrick Wardle's own post still could not be opened, so the status stays at under review." }
       ]
     },
     {
@@ -1492,7 +1535,8 @@
         "A rise in calls to one vendor's team is not a measure of attacks across the internet.",
         "The Next Web reports that Darché gave three causes: AI tools, a rise in newly found software flaws, and widely available stolen logins. The 3,000% figure is not split between them.",
         "The post promotes Cloudflare products, including its Autonomous WAF, as the answer to the attacks it describes.",
-        "Some numbers in the post's case study do not match each other: one heading gives 141 scraped user sessions and the trace under it shows 200."
+        "Some numbers in the post's case study do not match each other: one heading gives 141 scraped user sessions and the trace under it shows 200.",
+        "The figure is now being repeated more widely than Cloudflare stated it. Virginia's emergency order of December 31 says calls to incident-response companies have risen 3,000% worldwide since December 1 and names no source, The Next Web reports. Cloudflare's figure covers calls to its own team only."
       ],
       "pushback": [],
       "sources": [
@@ -1507,7 +1551,8 @@
         {
           "label": "The Next Web, December 24: An AI-run attack on 25 financial targets cost about $30, Microsoft says",
           "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
-        }
+        },
+        { "label": "The Next Web, January 1: Virginia declares a cyber emergency after hackers reach food aid card data", "url": "https://thenextweb.com/news/virginia-cyber-emergency-food-benefit-cards-national-guard" }
       ],
       "history": [
         {
@@ -1519,7 +1564,8 @@
           "date": "2026-12-26",
           "status": "unverified",
           "note": "Entry added after a second report, by The Next Web (https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats), which notes that Cloudflare did not say how many calls the figure represents. Set to unverified: the number is the vendor's own, the post gives no counts or data that others can inspect, and no outside party has checked it."
-        }
+        },
+        { "date": "2027-01-01", "status": "unverified", "note": "Re-checked. The Next Web reported (https://thenextweb.com/news/virginia-cyber-emergency-food-benefit-cards-national-guard) that Virginia's emergency order cites a 3,000% worldwide rise in calls to incident-response companies without naming a source. Added a caveat. A government repeating the figure is not a check of it, and no counts or outside confirmation were found, so the status stays at unverified." }
       ]
     },
     {
@@ -3576,7 +3622,8 @@
         "OpenAI and Anthropic did not respond to Scientific American's request for comment. Its report is marked as breaking news that will be updated.",
         "This tracker opened the release notes and the repository pages for three of the papers, not the PDFs. It could not open a second news report, hosted by Yahoo Tech.",
         "A preprint by Baiying Liu, submitted to arXiv on December 14, claims an alternative proof of the extended Riemann hypothesis for Dedekind zeta functions. Its listing says it is inspired by OpenAI's proof and uses OpenAI's adelic comparison, and that a Lean formalisation is in progress. It builds on OpenAI's method and is itself unreviewed. It is not a check of OpenAI's paper.",
-        "On December 31 OpenAI published 39 more papers, on what it calls the arithmetic tensor curve. They claim the Grand Riemann Hypothesis for a much wider family of functions than the December 12 paper on the extended Riemann hypothesis. They come from the same company and have no outside check that this tracker found, so they do not confirm the earlier papers."
+        "On December 31 OpenAI published 39 more papers, on what it calls the arithmetic tensor curve. They claim the Grand Riemann Hypothesis for a much wider family of functions than the December 12 paper on the extended Riemann hypothesis. They come from the same company and have no outside check that this tracker found, so they do not confirm the earlier papers.",
+        "The Next Web counted 55 papers in the December 31 release and found 27 of them on OpenAI's list of papers with Lean proofs, including only 11 of the 39 on number theory. It found no independent check of any of them as of the morning of January 1."
       ],
       "pushback": [
         { "who": "Nestor Guillen, New York University", "said": "told Scientific American the companies are behaving like \"people running away with stolen electronics in the middle of a riot\", and that \"the PR value of these things is not going to be there in six months\".", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
@@ -3592,7 +3639,8 @@
         { "label": "Scientific American, December 12: the release, what has been verified and what experts say", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
         { "label": "Yahoo Tech: report on the release (not opened by this tracker)", "url": "https://tech.yahoo.com/ai/articles/openai-just-released-bunch-math-201703441.html" },
         { "label": "Baiying Liu, arXiv, December 14: an alternative proof of the extended Riemann hypothesis, inspired by OpenAI's", "url": "https://arxiv.org/abs/2612.21460" },
-        { "label": "OpenAI: Lean notes for the arithmetic tensor curve papers", "url": "https://github.com/openai/math/blob/main/lean/docs/389.md" }
+        { "label": "OpenAI: Lean notes for the arithmetic tensor curve papers", "url": "https://github.com/openai/math/blob/main/lean/docs/389.md" },
+        { "label": "The Next Web, January 1: report on OpenAI's December 31 papers, with a count of those that have Lean proofs", "url": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking" }
       ],
       "history": [
         { "date": "2026-12-12", "status": "review", "note": "OpenAI adds twelve number theory manuscripts to its public repository, including claimed proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis. Scientific American reports that outside mathematicians have verified some and found bugs in others." },
@@ -3604,7 +3652,8 @@
         { "date": "2026-12-16", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry and records no correction or withdrawal of the December 12 papers. Recorded a preprint by Baiying Liu (https://arxiv.org/abs/2612.21460), submitted December 14, which claims an alternative proof of the extended Riemann hypothesis and says it is inspired by OpenAI's proof and uses part of its method. That is a new unreviewed claim built on OpenAI's work, not a named independent confirmation of it, so the status stays at under review. Scientific American's two reports are unchanged and still name no verifier of OpenAI's proofs. Pages said to carry a named mathematician's Lean checks are on hosts this tracker could not open." },
         { "date": "2026-12-17", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry, with no correction, withdrawal or outside review of the December 12 papers. No assessment by a named number theorist was found. The status stays at under review." },
         { "date": "2026-12-18", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry and records no correction, withdrawal or outside review of the December 12 papers. The December 14 Beal's conjecture papers, which build on the same framework, are now tracked separately as openai-beal-conjecture. No assessment by a named number theorist was found on a page this tracker could open, so the status stays at under review." },
-        { "date": "2027-01-01", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) lists a new series that claims the Grand Riemann Hypothesis, and its December 31 entry records no correction or withdrawal of the December 12 papers. The notes on the new series (https://github.com/openai/math/blob/main/lean/docs/389.md) name no outside checker, so the status stays at under review." }
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) lists a new series that claims the Grand Riemann Hypothesis, and its December 31 entry records no correction or withdrawal of the December 12 papers. The notes on the new series (https://github.com/openai/math/blob/main/lean/docs/389.md) name no outside checker, so the status stays at under review." },
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked later the same day. The Next Web (https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking) reported that most of the December 31 number theory papers are not on OpenAI's list of Lean proofs, and that it found no independent check. Added a caveat. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 31 as its latest entry, with no correction or withdrawal of the December 12 papers, so the status stays at under review." }
       ]
     },
     {
