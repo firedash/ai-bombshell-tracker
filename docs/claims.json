@@ -2,6 +2,37 @@
   "updated": "2027-01-01",
   "claims": [
     {
+      "id": "tesla-optimus-gen-3-no-teleop-video",
+      "title": "Tesla's Optimus robots played football and moved a sofa with nobody controlling them",
+      "claim": "Tesla says its first public videos of the Optimus Gen 3 robot, which show two robots playing football and others carrying a sofa and sorting groceries, are fully autonomous, with no remote control.",
+      "who": "Tesla",
+      "date": "2026-12-31",
+      "topic": "Models",
+      "status": "unverified",
+      "verdict": "The videos are public, but the claim about how the robots were controlled is Tesla's word only. Tesla's post on X says \"Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself\", as quoted by The Next Web, which reports that no outside party has verified it. Still missing: an outside party's check of how the robots were controlled, the number of attempts each scene took, and any demonstration outside Tesla's own filming.",
+      "caveats": [
+        "A video cannot show by itself whether a robot is remotely operated. The Next Web names no outside expert who has examined the robots or their software.",
+        "The football clip shows two robots playing one against one for three minutes on an outdoor pitch at Tesla's engineering headquarters in Palo Alto, The Next Web reports. It says the trade site Humanoids Daily saw no visible cuts in that clip.",
+        "The second clip is edited. It shows robots carrying a sofa, sorting groceries and unscrewing a nut, and some of its scenes show older models, not Gen 3, according to The Next Web.",
+        "Tesla has not said how many attempts each scene took or how much was edited out, The Next Web reports. In one scene a robot misses a small object and picks it up on the second try.",
+        "Tesla has a record here. In October 2024 Optimus robots served drinks at a Tesla event, and Bloomberg later reported that staff had remotely controlled some of their actions, according to The Next Web. It adds that Elon Musk once posted a video of a robot folding a shirt and then said it could not yet do that autonomously.",
+        "Many viewers said the players were people in suits. Humanoids Daily found no evidence of that, The Next Web reports. That is online reaction, not evidence either way.",
+        "The robot is not for sale, a note in the video says, and Tesla gave no price or date.",
+        "This tracker could not open Tesla's post on X or the reports by Forbes and Humanoids Daily. Its account comes from The Next Web."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Tesla on X, December 31: post with the videos and the autonomy claim (not opened by this tracker)", "url": "https://x.com/Tesla/status/2138675713834365309" },
+        { "label": "The Next Web, January 1: Tesla shows Optimus robots playing football and says no one controlled them", "url": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video" },
+        { "label": "Forbes, December 31: Tesla finally shows Optimus Gen 3 (not opened by this tracker)", "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/" },
+        { "label": "Humanoids Daily: review of the match and the \"humans in suits\" reactions (not opened by this tracker)", "url": "https://www.humanoidsdaily.com/news/tesla-optimus-gen-3-humans-in-suits-reactions" }
+      ],
+      "history": [
+        { "date": "2026-12-31", "status": "unverified", "note": "Tesla posted the videos and the claim on X, The Next Web reports (https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video)." },
+        { "date": "2027-01-01", "status": "unverified", "note": "Entry added, with the earlier date taken from The Next Web's report (https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video), which also cites coverage by Forbes. Set to unverified: the videos are public, but that nobody controlled the robots rests on Tesla's own statement, and no outside party has checked it. No specific objection by a named expert was found." }
+      ]
+    },
+    {
       "id": "openai-codex-app-uploaded-code-analytics-off",
       "title": "OpenAI's Codex app uploaded users' unfinished code even with analytics turned off",
       "claim": "A developer who posts as jimmykane, and the security firm Mooth, say OpenAI's Codex desktop app sent users' unfinished code to OpenAI's servers even when analytics and model training were turned off.",
