@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "claims": [
+    {
+      "id": "claude-mac-app-sift-chat-titles",
+      "title": "Claude's Mac app sent the titles of private chats to an outside company",
+      "claim": "AI researcher David Bellamy says Claude's Mac app sent the titles of his private chats, with his account ID and details of his computer, to Sift, a fraud-detection company.",
+      "who": "David Bellamy, AI research scientist",
+      "date": "2026-12-31",
+      "topic": "Security",
+      "status": "review",
+      "verdict": "Bellamy has published one saved request that contains a chat title, the chat's web address and account IDs, along with a security certificate issued to Sift. The Next Web says the certificate supports his account of where the data went, but that it cannot confirm the file came from his computer unchanged. Still missing: a named outside party finding a private chat title in their own copy of the app, and an answer from Anthropic or Sift.",
+      "caveats": [
+        "The messages themselves were not in the request, Bellamy says.",
+        "The published request is from September 11. Bellamy says he found hundreds of background requests to Sift, but does not say how many held a chat title, The Next Web reports.",
+        "This tracker downloaded the two published files. They match Bellamy's checksums, and the request holds a chat title, a chat address and Sift's name. That shows what the files contain, not that they are unaltered.",
+        "One other check did not find titles. An AI commentator who posts as Chubby found 14 requests to Sift on their own Mac from September 27 to December 30. None held the title or address of a private chat, though the 11 from December held the account ID, The Next Web reports.",
+        "Chubby also says the app's code, as of December 30, seems designed to stop Sift from recording chat pages. The Next Web has not checked that code.",
+        "The privacy company Kaamel tested the Mac app in October and reported that requests carried the title and address of the page on screen. It did not say it saw a private chat's title, and could not see whether the data reached Sift, according to The Next Web.",
+        "Anthropic's public list of suppliers names Sift for \"fraud and abuse detection\" but does not say what data it gets. Anthropic's privacy policy does not mention Sift or chat titles, The Next Web reports.",
+        "Nobody has shown how many users were affected, what Sift kept, or whether titles are still sent.",
+        "This is separate from the hidden device check tracked as claude-desktop-umber-finch-device-check. Anthropic built that one itself.",
+        "This tracker could not open Bellamy's posts on X or Tom's Hardware's report."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "David Bellamy: the two published files and his notes, on GitHub", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence" },
+        { "label": "The Next Web, December 31: Claude's Mac app sent chat titles to an outside firm, researcher says", "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy" },
+        { "label": "The Hacker News, December 29, later updated: report on Claude Desktop's device checks (its last section covers Sift)", "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html" },
+        { "label": "Tom's Hardware: report on Claude Desktop and Sift (not opened by this tracker)", "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers" }
+      ],
+      "history": [
+        { "date": "2026-12-31", "status": "review", "note": "Bellamy made the claim on X, and The Next Web reported it (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). He published two files from his app's cache (https://github.com/DavidBellamy/claude-sift-beacon-evidence)." },
+        { "date": "2027-01-01", "status": "review", "note": "Entry added, with the earlier date taken from The Next Web's report (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). Set to under review: the files are public (https://github.com/DavidBellamy/claude-sift-beacon-evidence). Security researcher Lukasz Olejnik also says that Claude Desktop loads Sift and sends it account IDs and device details (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), but his quoted words do not mention chat titles, so they do not confirm the main claim." }
+      ]
+    },
     {
       "id": "wakefield-ai-agents-glibc-root-flaw",
       "title": "AI agents found a 26-year-old Linux flaw that gives any local user full control",
@@ -178,7 +211,8 @@
         "Two further user audits, also from December 30, say most of the headline statements hold up. One asks whether a result on the Hasse-Weil conjecture covers as many shapes as its name suggests, and another user disputes that concern. The second says the project's default checks leave out two folders, on the abc and Zilber-Pink conjectures. These are account names, not named experts. The first audit discloses AI help, and this tracker did not check either.",
         "This tracker did not run the code. It could not open Sutherland's own page, OfficeChai's analysis, or the reports by SiliconANGLE and The Decoder, so its account of the audit comes from Scientific American and The Next Web.",
         "On December 31 a user reported that 536 files contain long passages matching abc-lean, a repository the user links to Luke Sernau, and that 423 of them are identical. The user says abc-lean's notice names Anthropic as copyright holder and that this repository carries no matching credit. That is a complaint about credit and licence terms, not about the maths, and it does not show who posted the code. This tracker did not check the figures.",
-        "On December 31 a user reported rebuilding the abc part of the code and rechecking it with Lean's own checker, with no failures. Another asked whether one definition covers only some of the functions it should, and put it as a question, not an error. Both used AI help. These are account names, not named experts, and this tracker did not check their work."
+        "On December 31 a user reported rebuilding the abc part of the code and rechecking it with Lean's own checker, with no failures. Another asked whether one definition covers only some of the functions it should, and put it as a question, not an error. Both used AI help. These are account names, not named experts, and this tracker did not check their work.",
+        "OpenAI published its own series on December 31, 39 papers on what it calls the arithmetic tensor curve. It claims overlapping results, including reciprocity for the general linear groups over number fields, the Grand Riemann Hypothesis and the generalized Ramanujan conjecture. OpenAI writes that proofs of some of the results \"have also been established elsewhere\" and that it makes \"no priority claim for those results\". It does not say which work it means. This is a second claim, itself unchecked, not a confirmation of this one."
       ],
       "pushback": [],
       "sources": [
@@ -197,7 +231,9 @@
         { "label": "GitHub, December 30: a user's audit of what the checks cover", "url": "https://github.com/constantterm/gln/issues/236" },
         { "label": "GitHub, December 31: a user's complaint about uncredited code", "url": "https://github.com/constantterm/gln/issues/262" },
         { "label": "constantterm/gln, issue 282: a user's rebuild and recheck of the abc part", "url": "https://github.com/constantterm/gln/issues/282" },
-        { "label": "constantterm/gln, issue 281: a user's tests of the definitions behind one result", "url": "https://github.com/constantterm/gln/issues/281" }
+        { "label": "constantterm/gln, issue 281: a user's tests of the definitions behind one result", "url": "https://github.com/constantterm/gln/issues/281" },
+        { "label": "OpenAI: history of its maths repository", "url": "https://github.com/openai/math/blob/main/history.md" },
+        { "label": "OpenAI: Lean notes for the arithmetic tensor curve papers", "url": "https://github.com/openai/math/blob/main/lean/docs/389.md" }
       ],
       "history": [
         { "date": "2026-12-29", "status": "review", "note": "The repository's two commits are dated December 29 (https://github.com/constantterm/gln/commits/main/). Its note carries the dates \"12/25/66–12/25/26\", which Scientific American links to the 60th anniversary of Robert Langlands's first ideas (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). The magazine reported the claim the same day." },
@@ -206,7 +242,8 @@
         { "date": "2026-12-30", "status": "review", "note": "Re-checked in the evening. The Next Web (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) gave a count for Andrew Sutherland's checks as of December 29: five of eight passed, one was running, two gave no verdict and none rejected the proof. Rewrote the verdict and added a caveat on the shared files. The audit is unfinished and does not cover what the definitions mean, so the status stays at under review." },
         { "date": "2026-12-31", "status": "review", "note": "Re-checked. Two more user audits were posted (https://github.com/constantterm/gln/issues/235, https://github.com/constantterm/gln/issues/236). Neither reports an error in a main result. Scientific American (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) still describes Andrew Sutherland's audit as ongoing, and his own page could not be opened, so the status stays at under review." },
         { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. A user posted a complaint about uncredited code (https://github.com/constantterm/gln/issues/262). It does not concern whether the proof is right. No named expert has confirmed the statements or found an error in a source this tracker could open, and The Next Web's count of Andrew Sutherland's checks (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) has not changed, so the status stays at under review." },
-        { "date": "2026-12-31", "status": "review", "note": "Re-checked in the evening. One user reported a clean rebuild of the abc part (https://github.com/constantterm/gln/issues/282) and another raised a question about a definition (https://github.com/constantterm/gln/issues/281). Neither is a named expert, and the reports by Scientific American and The Next Web show no new result from Andrew Sutherland's audit, so the status stays at under review." }
+        { "date": "2026-12-31", "status": "review", "note": "Re-checked in the evening. One user reported a clean rebuild of the abc part (https://github.com/constantterm/gln/issues/282) and another raised a question about a definition (https://github.com/constantterm/gln/issues/281). Neither is a named expert, and the reports by Scientific American and The Next Web show no new result from Andrew Sutherland's audit, so the status stays at under review." },
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked. OpenAI published a series that claims overlapping results (https://github.com/openai/math/blob/main/history.md), with notes on a Lean formalisation (https://github.com/openai/math/blob/main/lean/docs/389.md). Neither page names this repository or an outside checker. Search results point to further progress in Andrew Sutherland's checks, but every page that gives it is on a host this tracker could not open. The status stays at under review." }
       ]
     },
     {
@@ -538,9 +575,10 @@
         "A second outlet, Sulat, examined Anthropic's official downloads, The Next Web reported. It first found the file in a Linux release from December 15. It found version 20.3155.1, from December 24, still has the file, and that 20.3155.2 and 19.39161.8 do not. That supports the file's presence and removal, not the full findings. This tracker could not open Sulat's report.",
         "In July Anthropic removed hidden tracking code from Claude Code that looked for users in China, according to The Next Web.",
         "This tracker read the developers' report and file list. It did not run or decrypt the code, and could not open Osmani's posts. It relies on The Next Web for what he said.",
-        "A separate complaint is not part of this claim. David Bellamy, an AI research scientist, says Claude Desktop also loads a tracker from Sift Science, a fraud-detection company, and that it sent Sift account IDs, device details and the titles of private chats, but not the messages. He published two files from his own app's cache on GitHub. The Hacker News reports the complaint and carries no reply from Anthropic. This tracker did not check the files.",
+        "A separate complaint is not part of this claim. David Bellamy, an AI research scientist, says Claude Desktop also sent the titles of private chats to Sift, a fraud-detection company. It is tracked as claude-mac-app-sift-chat-titles.",
         "Wardle found that the check could read at least 37 details about a Mac, The Next Web reports. He read the code of one older version with help from an AI tool, could not open its encrypted part, and did not see a real report leave a Mac.",
-        "Two Claude users sued Anthropic in a federal court in California on December 30, in a proposed class action with 11 claims, including invasion of privacy, The Next Web reports. No court has ruled on the claims."
+        "Two Claude users sued Anthropic in a federal court in California on December 30, in a proposed class action with 11 claims, including invasion of privacy, The Next Web reports. No court has ruled on the claims.",
+        "The Hacker News now also describes a second check, named Glistening Summit, designed to collect 23 data points about the browser and device. It says that check has been removed from Claude Desktop version 20.10192.1."
       ],
       "pushback": [
         { "who": "Addy Osmani, who works on Claude Code at Anthropic", "said": "described the check as a test on some accounts to catch account farms and resellers, and said it did not read chats, as reported by The Next Web. He also said he was not involved in the change and pushed for it to be turned off when he learned of it. On December 29 he apologised, writing that the check was \"something we should have been way more transparent about\" and that the code \"was broader than it needed to be\".", "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" },
@@ -559,7 +597,6 @@
         { "label": "Addy Osmani on X (not opened by this tracker)", "url": "https://x.com/addyosmani/status/2137276318526148657" },
         { "label": "Cybernews: Claude Desktop device-scanning module sparks spyware claims (not opened by this tracker)", "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/" },
         { "label": "Sulat, December 28: report on the device check (not opened by this tracker)", "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/" },
-        { "label": "The Hacker News, December 31: Anthropic Also Faced Cyberattack Similar to One That Led to Google's Gemini 4 Code Theft (its last section covers the Sift reports)", "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html" },
         { "label": "David Bellamy, GitHub: cache files said to show data sent to Sift Science", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence" }
       ],
       "history": [
@@ -570,8 +607,9 @@
         { "date": "2026-12-29", "status": "review", "note": "Re-checked. An updated report by The Next Web (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more detail of Sulat's own look at the official downloads, which agrees with the developers that version 20.3155.2 no longer has the file. Rewrote the caveat on Sulat. Its check, as reported, covers which versions contain the file and not what the check collected, so the status stays at under review." },
         { "date": "2026-12-29", "status": "review", "note": "Re-checked later the same day. Anthropic published its own account (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), which gives the dates, the share of accounts and the data collected, and says the code was broader than needed and that its mobile apps had a similar test. The Hacker News reported (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) that Patrick Wardle found the component in the macOS app. Rewrote the verdict and added caveats. Kept at under review: Wardle's own post (https://objective-see.org/blog/blog_0x8B.html) could not be opened, Anthropic is the subject of the claim and not an independent party, and the user-name queries are not confirmed by either." },
         { "date": "2026-12-30", "status": "review", "note": "Re-checked. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) says Addy Osmani of Anthropic apologised on December 29 and that the company is tightening how it reviews changes before release. Added his apology and George Kurtz's criticism. Neither adds evidence about what the check collected, and Patrick Wardle's post still could not be opened, so the status stays at under review." },
-        { "date": "2026-12-31", "status": "review", "note": "Re-checked. Added a caveat on a separate complaint about a Sift Science tracker in the same app (https://github.com/DavidBellamy/claude-sift-beacon-evidence, https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html). It concerns a different component and does not confirm or weaken the findings on \"umber-finch\", so the status stays at under review." },
-        { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more of Patrick Wardle's findings, with their limits, and reports a proposed class action against Anthropic. Added two caveats. Wardle's own post still could not be opened, and nothing opened says he confirmed the user-name queries, so the status stays at under review." }
+        { "date": "2026-12-31", "status": "review", "note": "Re-checked. Added a caveat on a separate complaint about a Sift Science tracker in the same app (https://github.com/DavidBellamy/claude-sift-beacon-evidence, https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html). It concerns a different component and does not confirm or weaken the findings on \"umber-finch\", so the status stays at under review." },
+        { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more of Patrick Wardle's findings, with their limits, and reports a proposed class action against Anthropic. Added two caveats. Wardle's own post still could not be opened, and nothing opened says he confirmed the user-name queries, so the status stays at under review." },
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked. The complaint about Sift now has its own entry, claude-mac-app-sift-chat-titles. Corrected the link for The Hacker News's account of it, which is now in a different article (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), and added that article's report of a second check. Patrick Wardle's own post still could not be opened, so the status stays at under review." }
       ]
     },
     {
@@ -3552,7 +3590,8 @@
         "The abc conjecture also has an older claimed proof, by Shinichi Mochizuki in 2012, which has been heavily disputed. This claim is separate from that one.",
         "OpenAI and Anthropic did not respond to Scientific American's request for comment. Its report is marked as breaking news that will be updated.",
         "This tracker opened the release notes and the repository pages for three of the papers, not the PDFs. It could not open a second news report, hosted by Yahoo Tech.",
-        "A preprint by Baiying Liu, submitted to arXiv on December 14, claims an alternative proof of the extended Riemann hypothesis for Dedekind zeta functions. Its listing says it is inspired by OpenAI's proof and uses OpenAI's adelic comparison, and that a Lean formalisation is in progress. It builds on OpenAI's method and is itself unreviewed. It is not a check of OpenAI's paper."
+        "A preprint by Baiying Liu, submitted to arXiv on December 14, claims an alternative proof of the extended Riemann hypothesis for Dedekind zeta functions. Its listing says it is inspired by OpenAI's proof and uses OpenAI's adelic comparison, and that a Lean formalisation is in progress. It builds on OpenAI's method and is itself unreviewed. It is not a check of OpenAI's paper.",
+        "On December 31 OpenAI published 39 more papers, on what it calls the arithmetic tensor curve. They claim the Grand Riemann Hypothesis for a much wider family of functions than the December 12 paper on the extended Riemann hypothesis. They come from the same company and have no outside check that this tracker found, so they do not confirm the earlier papers."
       ],
       "pushback": [
         { "who": "Nestor Guillen, New York University", "said": "told Scientific American the companies are behaving like \"people running away with stolen electronics in the middle of a riot\", and that \"the PR value of these things is not going to be there in six months\".", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
@@ -3567,7 +3606,8 @@
         { "label": "OpenAI: The extended Riemann hypothesis for Dedekind zeta functions (paper and source)", "url": "https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026" },
         { "label": "Scientific American, December 12: the release, what has been verified and what experts say", "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" },
         { "label": "Yahoo Tech: report on the release (not opened by this tracker)", "url": "https://tech.yahoo.com/ai/articles/openai-just-released-bunch-math-201703441.html" },
-        { "label": "Baiying Liu, arXiv, December 14: an alternative proof of the extended Riemann hypothesis, inspired by OpenAI's", "url": "https://arxiv.org/abs/2612.21460" }
+        { "label": "Baiying Liu, arXiv, December 14: an alternative proof of the extended Riemann hypothesis, inspired by OpenAI's", "url": "https://arxiv.org/abs/2612.21460" },
+        { "label": "OpenAI: Lean notes for the arithmetic tensor curve papers", "url": "https://github.com/openai/math/blob/main/lean/docs/389.md" }
       ],
       "history": [
         { "date": "2026-12-12", "status": "review", "note": "OpenAI adds twelve number theory manuscripts to its public repository, including claimed proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis. Scientific American reports that outside mathematicians have verified some and found bugs in others." },
@@ -3578,11 +3618,8 @@
         { "date": "2026-12-15", "status": "review", "note": "Re-checked later the same day. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) now has a December 14 entry adding four further manuscripts, which it says prove Beal's conjecture; it records no correction or withdrawal of the December 12 papers. Search results point to reports that a named outside mathematician has run checks on a Lean proof of the abc result, but every page carrying that account is on a host this tracker could not open, so nothing from them is recorded here. Status stays at under review." },
         { "date": "2026-12-16", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry and records no correction or withdrawal of the December 12 papers. Recorded a preprint by Baiying Liu (https://arxiv.org/abs/2612.21460), submitted December 14, which claims an alternative proof of the extended Riemann hypothesis and says it is inspired by OpenAI's proof and uses part of its method. That is a new unreviewed claim built on OpenAI's work, not a named independent confirmation of it, so the status stays at under review. Scientific American's two reports are unchanged and still name no verifier of OpenAI's proofs. Pages said to carry a named mathematician's Lean checks are on hosts this tracker could not open." },
         { "date": "2026-12-17", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry, with no correction, withdrawal or outside review of the December 12 papers. No assessment by a named number theorist was found. The status stays at under review." },
-        {
-          "date": "2026-12-18",
-          "status": "review",
-          "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry and records no correction, withdrawal or outside review of the December 12 papers. The December 14 Beal's conjecture papers, which build on the same framework, are now tracked separately as openai-beal-conjecture. No assessment by a named number theorist was found on a page this tracker could open, so the status stays at under review."
-        }
+        { "date": "2026-12-18", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) still shows December 14 as its latest entry and records no correction, withdrawal or outside review of the December 12 papers. The December 14 Beal's conjecture papers, which build on the same framework, are now tracked separately as openai-beal-conjecture. No assessment by a named number theorist was found on a page this tracker could open, so the status stays at under review." },
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked. OpenAI's history file (https://github.com/openai/math/blob/main/history.md) lists a new series that claims the Grand Riemann Hypothesis, and its December 31 entry records no correction or withdrawal of the December 12 papers. The notes on the new series (https://github.com/openai/math/blob/main/lean/docs/389.md) name no outside checker, so the status stays at under review." }
       ]
     },
     {
@@ -5299,21 +5336,26 @@
       "verdict": "A 79-page paper and a Lean formalisation are public, but a numerical certificate the proof relies on has not been released, and checking it sits outside the formal proof. Terence Tao says the strategy is clear and a polished proof needs more work.",
       "caveats": [
         "The authors call their write-up unpolished and heavily LLM-assisted.",
-        "The Lean files were patched on the day of release and the package had not been rebuilt when The Next Web reported."
+        "The Lean files were patched on the day of release and the package had not been rebuilt when The Next Web reported.",
+        "OpenAI published five papers on December 31 that also claim blow-up with no outside force, at every positive viscosity. Its fourth paper cites this work and says: \"Our argument is independent of that construction.\" If right, that would support the same conclusion by another route. It is not a check of this proof, and no outside check of OpenAI's papers was found."
       ],
       "pushback": [],
       "sources": [
         { "label": "Buckmaster and Alpöge: paper and Lean files", "url": "https://github.com/tristanbuckmaster/navier-stokes/" },
         { "label": "Terence Tao: blog post on the week's results", "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/" },
         { "label": "The Next Web: what is public and what is missing", "url": "https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge" },
-        { "label": "Newton, Gibbon and Sreenivasan: expository preprint on the recent constructions (arXiv, December 5)", "url": "https://arxiv.org/abs/2612.09131" }
+        { "label": "Newton, Gibbon and Sreenivasan: expository preprint on the recent constructions (arXiv, December 5)", "url": "https://arxiv.org/abs/2612.09131" },
+        { "label": "OpenAI: history of its maths repository", "url": "https://github.com/openai/math/blob/main/history.md" },
+        { "label": "OpenAI: Lean notes for the December 31 Navier–Stokes papers", "url": "https://github.com/openai/math/blob/main/lean/docs/388.md" },
+        { "label": "OpenAI: fourth paper of the December 31 series, with its source", "url": "https://github.com/openai/math/tree/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026" }
       ],
       "history": [
         { "date": "2026-11-20", "status": "review", "note": "Paper and Lean formalisation posted on GitHub." },
         { "date": "2026-12-04", "status": "review", "note": "Re-checked. The repository's README still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt." },
         { "date": "2026-12-07", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. No independent confirmation and no published objection were found." },
         { "date": "2026-12-09", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. No independent confirmation and no published objection were found." },
-        { "date": "2026-12-15", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. A preprint by Paul Newton, John Gibbon and Katepalli Sreenivasan (https://arxiv.org/abs/2612.09131), submitted December 5, discusses this construction and OpenAI's in terms of classical vortex dynamics. Its abstract describes the result as a claim and neither confirms it nor reports an error. No independent confirmation and no published objection were found." }
+        { "date": "2026-12-15", "status": "review", "note": "Re-checked. The repository's README (https://github.com/tristanbuckmaster/navier-stokes/) still says the numerical certificate is not in the repository and that the patched Lean package was not rebuilt. A preprint by Paul Newton, John Gibbon and Katepalli Sreenivasan (https://arxiv.org/abs/2612.09131), submitted December 5, discusses this construction and OpenAI's in terms of classical vortex dynamics. Its abstract describes the result as a claim and neither confirms it nor reports an error. No independent confirmation and no published objection were found." },
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked. OpenAI added its own claim of unforced blow-up to its repository on December 31 (https://github.com/openai/math/blob/main/history.md), with notes on a Lean formalisation (https://github.com/openai/math/blob/main/lean/docs/388.md). It uses a separate argument (https://github.com/openai/math/tree/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026) and has no outside check that this tracker found, so it does not confirm this proof. The status stays at under review." }
       ]
     },
     {
@@ -5642,7 +5684,8 @@
         "TechCrunch reported that the preprint documents at least two discrepancies between the written proof and the Lean code, and that these do not necessarily disprove the solution.",
         "OpenAI officials first said the proof followed a programme by Diego Córdoba and Luis Martínez-Zoroa. Gonzalo Cao-Labora of EPFL told Scientific American that in the details it is a different approach.",
         "Scientific American reported in October that even top experts found the 166-page proof hard to read, and reported no independent verdict that it is correct.",
-        "OpenAI's safety update of December 22 says that on September 10, two days after announcing the result, it \"paused all further research using agent fleets of that model\" until a dedicated safety case was approved, and that work resumed on October 20 \"initially with a limit of 64 concurrent agents\". This is about how the work was run. It does not bear on whether the proof is correct."
+        "OpenAI's safety update of December 22 says that on September 10, two days after announcing the result, it \"paused all further research using agent fleets of that model\" until a dedicated safety case was approved, and that work resumed on October 20 \"initially with a limit of 64 concurrent agents\". This is about how the work was run. It does not bear on whether the proof is correct.",
+        "On December 31 OpenAI published five further papers that claim blow-up with no outside force, which the September result did not cover. Its notes say Lean proves this. It is a separate proof, and no outside check of it was found."
       ],
       "pushback": [
         { "who": "Tristan Buckmaster, New York University", "said": "he questioned whether OpenAI drew on his unpublished work. OpenAI denies it, and its published page credits him and Levent Alpöge for concurrent work on a related problem.", "url": "https://thenextweb.com/news/openai-navier-stokes-proof-published-millennium-prize" },
@@ -5657,14 +5700,17 @@
         { "label": "Scientific American: the method differs from the programme OpenAI first cited", "url": "https://www.scientificamerican.com/article/openais-blockbuster-navier-stokes-proof-isnt-what-we-thought-it-was/" },
         { "label": "TechCrunch: the discrepancies between the written proof and the Lean code", "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/" },
         { "label": "Newton, Gibbon and Sreenivasan: expository preprint on the recent constructions (arXiv, December 5)", "url": "https://arxiv.org/abs/2612.09131" },
-        { "label": "OpenAI, December 22: update on safety cases, including the pause on agent fleets after the Navier-Stokes result", "url": "https://openai.com/index/openai-safety-cases-update/" }
+        { "label": "OpenAI, December 22: update on safety cases, including the pause on agent fleets after the Navier-Stokes result", "url": "https://openai.com/index/openai-safety-cases-update/" },
+        { "label": "OpenAI: history of its maths repository", "url": "https://github.com/openai/math/blob/main/history.md" },
+        { "label": "OpenAI: Lean notes for the December 31 Navier–Stokes papers", "url": "https://github.com/openai/math/blob/main/lean/docs/388.md" }
       ],
       "history": [
         { "date": "2026-09-08", "status": "unverified", "note": "OpenAI announces the result on a press call. The proof is not yet public." },
         { "date": "2026-09-09", "status": "review", "note": "OpenAI publishes a write-up, a paper and a Lean formalisation." },
         { "date": "2026-12-05", "status": "disputed", "note": "Status changed from under review to disputed. A preprint of October 6 by Bastounis, Circelli and Hansen says the Lean proof does not correspond to the written proof, and TechCrunch reported on October 8 that it documents at least two discrepancies. Scientific American reported on October 13 that experts say the proof does not follow the programme OpenAI first cited. This tracker had not recorded these. No reply from OpenAI to the preprint and no named independent confirmation were found in the sources opened." },
         { "date": "2026-12-15", "status": "disputed", "note": "Re-checked. A preprint by Paul Newton, John Gibbon and Katepalli Sreenivasan (https://arxiv.org/abs/2612.09131), submitted December 5, gives a fluid-mechanical reading of OpenAI's construction, in which velocity and forcing are designed together. Its abstract neither confirms the proof nor reports an error, and it does not touch the credit dispute. Nothing found resolves the objections already recorded, so the status stays at disputed." },
-        { "date": "2026-12-23", "status": "disputed", "note": "Re-checked. Recorded OpenAI's safety update of December 22 (https://openai.com/index/openai-safety-cases-update/), which says it paused research with agent fleets of the model behind the result from September 10 to October 20. The post does not answer the preprint by Bastounis, Circelli and Hansen and names no outside check of the proof. Nothing found resolves the objections already recorded, so the status stays at disputed." }
+        { "date": "2026-12-23", "status": "disputed", "note": "Re-checked. Recorded OpenAI's safety update of December 22 (https://openai.com/index/openai-safety-cases-update/), which says it paused research with agent fleets of the model behind the result from September 10 to October 20. The post does not answer the preprint by Bastounis, Circelli and Hansen and names no outside check of the proof. Nothing found resolves the objections already recorded, so the status stays at disputed." },
+        { "date": "2027-01-01", "status": "disputed", "note": "Re-checked. OpenAI published a new series that claims blow-up without an outside force (https://github.com/openai/math/blob/main/history.md, https://github.com/openai/math/blob/main/lean/docs/388.md). The notes do not mention the objection by Bastounis, Circelli and Hansen to the September proof, and name no outside checker. The new papers do not settle that objection, so the status stays at disputed." }
       ]
     },
     {
