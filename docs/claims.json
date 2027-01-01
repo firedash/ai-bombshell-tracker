@@ -8,22 +8,26 @@
       "who": "David Bellamy, AI research scientist",
       "date": "2026-12-31",
       "topic": "Security",
-      "status": "review",
-      "verdict": "Bellamy has published one saved request that contains a chat title, the chat's web address and account IDs, along with a security certificate issued to Sift. The Next Web says the certificate supports his account of where the data went, but that it cannot confirm the file came from his computer unchanged. Still missing: a named outside party finding a private chat title in their own copy of the app, and an answer from Anthropic or Sift.",
+      "status": "substantiated",
+      "verdict": "Anthropic now confirms the main point. Its help page says it \"unintentionally sent chat, project, and artifact titles to Sift\" from Claude on the web and Claude Desktop, on all plans, from June 2024 to December 2026, and that \"we shouldn't have sent it\". Bellamy's published request shows a chat title going out with account IDs and details of his computer, and security researcher Lukasz Olejnik separately says the app sends Sift account IDs and device details. Anthropic's page does not mention those two items, and nobody has said how many users were affected.",
       "caveats": [
-        "The messages themselves were not in the request, Bellamy says.",
+        "Full conversations were not shared, Anthropic says. But it says titles \"can also quote prompts word-for-word\", and that page addresses opened with a pre-filled prompt may have included that prompt.",
+        "The sharing went beyond Bellamy's claim. Anthropic says Claude Code on the web and in Claude Desktop, and Claude Duet, were also affected for shorter periods, and that Sift may have collected the location of phones whose users had given the Claude app location access, on versions released between September 2025 and July 2026.",
+        "Anthropic says titles were not shared from the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party mode, or Claude for Government.",
+        "That the sharing was a mistake, that Sift does not train its models on the titles, and that Sift is deleting the data all rest on Anthropic's word. This tracker found no statement from Sift that it could open.",
         "The published request is from September 11. Bellamy says he found hundreds of background requests to Sift, but does not say how many held a chat title, The Next Web reports.",
         "This tracker downloaded the two published files. They match Bellamy's checksums, and the request holds a chat title, a chat address and Sift's name. That shows what the files contain, not that they are unaltered.",
         "One other check did not find titles. An AI commentator who posts as Chubby found 14 requests to Sift on their own Mac from September 27 to December 30. None held the title or address of a private chat, though the 11 from December held the account ID, The Next Web reports.",
         "Chubby also says the app's code, as of December 30, seems designed to stop Sift from recording chat pages. The Next Web has not checked that code.",
         "The privacy company Kaamel tested the Mac app in October and reported that requests carried the title and address of the page on screen. It did not say it saw a private chat's title, and could not see whether the data reached Sift, according to The Next Web.",
-        "Anthropic's public list of suppliers names Sift for \"fraud and abuse detection\" but does not say what data it gets. Anthropic's privacy policy does not mention Sift or chat titles, The Next Web reports.",
-        "Nobody has shown how many users were affected, what Sift kept, or whether titles are still sent.",
+        "Anthropic's public list of suppliers names Sift for \"fraud and abuse detection\" but does not say what data it gets. Before Anthropic's notice, The Next Web reported that the company's privacy policy did not mention Sift or chat titles.",
+        "Anthropic does not say how many users were affected or how long Sift kept the data. It says it is \"fixing the issue for all users\", and asks people to refresh open tabs and restart Claude Desktop.",
         "This is separate from the hidden device check tracked as claude-desktop-umber-finch-device-check. Anthropic built that one itself.",
         "This tracker could not open Bellamy's posts on X or Tom's Hardware's report."
       ],
       "pushback": [],
       "sources": [
+        { "label": "Anthropic help page: Chat titles and location data erroneously shared with our fraud prevention provider", "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" },
         { "label": "David Bellamy: the two published files and his notes, on GitHub", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence" },
         { "label": "The Next Web, December 31: Claude's Mac app sent chat titles to an outside firm, researcher says", "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy" },
         { "label": "The Hacker News, December 29, later updated: report on Claude Desktop's device checks (its last section covers Sift)", "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html" },
@@ -31,7 +35,8 @@
       ],
       "history": [
         { "date": "2026-12-31", "status": "review", "note": "Bellamy made the claim on X, and The Next Web reported it (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). He published two files from his app's cache (https://github.com/DavidBellamy/claude-sift-beacon-evidence)." },
-        { "date": "2027-01-01", "status": "review", "note": "Entry added, with the earlier date taken from The Next Web's report (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). Set to under review: the files are public (https://github.com/DavidBellamy/claude-sift-beacon-evidence). Security researcher Lukasz Olejnik also says that Claude Desktop loads Sift and sends it account IDs and device details (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), but his quoted words do not mention chat titles, so they do not confirm the main claim." }
+        { "date": "2027-01-01", "status": "review", "note": "Entry added, with the earlier date taken from The Next Web's report (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). Set to under review: the files are public (https://github.com/DavidBellamy/claude-sift-beacon-evidence). Security researcher Lukasz Olejnik also says that Claude Desktop loads Sift and sends it account IDs and device details (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), but his quoted words do not mention chat titles, so they do not confirm the main claim." },
+        { "date": "2027-01-01", "status": "substantiated", "note": "Moved from under review to substantiated. Anthropic published a notice (https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) saying it sent chat titles to Sift from Claude Desktop and the web by mistake. That is a named party, and the one with most reason to deny it, confirming what Bellamy's public files show (https://github.com/DavidBellamy/claude-sift-beacon-evidence). This tracker downloaded the files again and their checksums match. Olejnik's account (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) supports the part about account IDs and device details, which Anthropic's notice does not mention." }
       ]
     },
     {
@@ -575,7 +580,7 @@
         "A second outlet, Sulat, examined Anthropic's official downloads, The Next Web reported. It first found the file in a Linux release from December 15. It found version 20.3155.1, from December 24, still has the file, and that 20.3155.2 and 19.39161.8 do not. That supports the file's presence and removal, not the full findings. This tracker could not open Sulat's report.",
         "In July Anthropic removed hidden tracking code from Claude Code that looked for users in China, according to The Next Web.",
         "This tracker read the developers' report and file list. It did not run or decrypt the code, and could not open Osmani's posts. It relies on The Next Web for what he said.",
-        "A separate complaint is not part of this claim. David Bellamy, an AI research scientist, says Claude Desktop also sent the titles of private chats to Sift, a fraud-detection company. It is tracked as claude-mac-app-sift-chat-titles.",
+        "A separate complaint is not part of this claim. David Bellamy, an AI research scientist, said Claude Desktop also sent the titles of private chats to Sift, a fraud-detection company. Anthropic has since confirmed that titles were sent. It is tracked as claude-mac-app-sift-chat-titles.",
         "Wardle found that the check could read at least 37 details about a Mac, The Next Web reports. He read the code of one older version with help from an AI tool, could not open its encrypted part, and did not see a real report leave a Mac.",
         "Two Claude users sued Anthropic in a federal court in California on December 30, in a proposed class action with 11 claims, including invasion of privacy, The Next Web reports. No court has ruled on the claims.",
         "The Hacker News now also describes a second check, named Glistening Summit, designed to collect 23 data points about the browser and device. It says that check has been removed from Claude Desktop version 20.10192.1."
@@ -609,7 +614,8 @@
         { "date": "2026-12-30", "status": "review", "note": "Re-checked. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) says Addy Osmani of Anthropic apologised on December 29 and that the company is tightening how it reviews changes before release. Added his apology and George Kurtz's criticism. Neither adds evidence about what the check collected, and Patrick Wardle's post still could not be opened, so the status stays at under review." },
         { "date": "2026-12-31", "status": "review", "note": "Re-checked. Added a caveat on a separate complaint about a Sift Science tracker in the same app (https://github.com/DavidBellamy/claude-sift-beacon-evidence, https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html). It concerns a different component and does not confirm or weaken the findings on \"umber-finch\", so the status stays at under review." },
         { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more of Patrick Wardle's findings, with their limits, and reports a proposed class action against Anthropic. Added two caveats. Wardle's own post still could not be opened, and nothing opened says he confirmed the user-name queries, so the status stays at under review." },
-        { "date": "2027-01-01", "status": "review", "note": "Re-checked. The complaint about Sift now has its own entry, claude-mac-app-sift-chat-titles. Corrected the link for The Hacker News's account of it, which is now in a different article (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), and added that article's report of a second check. Patrick Wardle's own post still could not be opened, so the status stays at under review." }
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked. The complaint about Sift now has its own entry, claude-mac-app-sift-chat-titles. Corrected the link for The Hacker News's account of it, which is now in a different article (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), and added that article's report of a second check. Patrick Wardle's own post still could not be opened, so the status stays at under review." },
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked later the same day. Anthropic confirmed the separate complaint about Sift (https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider), so that caveat was updated. The notice does not cover this device check, and Patrick Wardle's own post was not opened, so the status stays at under review." }
       ]
     },
     {
@@ -1535,44 +1541,23 @@
         "The post says the scanner uses Anthropic's \"most capable models\" and does not name the model behind each version. It says results vary by about 11% between runs on the same code.",
         "The outlets differ on enrolment. Anthropic's post says 594 projects are enrolled. The Hacker News reported more than 1,800 enrolled or asked to enrol.",
         "The favourable maintainer quotes, including Ulises Gascón's \"I did not find a single hallucinated vulnerability\" across roughly 120 reports, were collected and published by Anthropic.",
-        "This tracker could not open Daniel Stenberg's blog post and relies on The Next Web's account of it."
+        "This tracker could not open Daniel Stenberg's blog post and relies on The Next Web's account of it.",
+        "OpenSSH's maintainers credit the scanner, along with many community members, for the unusually large number of fixes in version 10.7, The Hacker News reports. That is one project's credit, not a count, and this tracker could not open the release notes."
       ],
       "pushback": [
-        {
-          "who": "Daniel Stenberg, lead developer of curl",
-          "said": "wrote that curl received 45 security reports in one email, and that his team confirmed five as security flaws, all low severity, judged 36 to be ordinary bugs and three not to be bugs, and found one completely wrong, as reported by The Next Web. It quotes him: \"These reports have high quality, but are way too eager to call them vulnerabilities.\" It reported that he said curl may reconsider taking part if findings stay this minor.",
-          "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl"
-        }
+        { "who": "Daniel Stenberg, lead developer of curl", "said": "wrote that curl received 45 security reports in one email, and that his team confirmed five as security flaws, all low severity, judged 36 to be ordinary bugs and three not to be bugs, and found one completely wrong, as reported by The Next Web. It quotes him: \"These reports have high quality, but are way too eager to call them vulnerabilities.\" It reported that he said curl may reconsider taking part if findings stay this minor.", "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl" }
       ],
       "sources": [
-        {
-          "label": "Anthropic, December 22: OSS Scanner: Early results and updates",
-          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
-        },
-        {
-          "label": "The Hacker News, December 23: Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-          "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-        },
-        {
-          "label": "The Next Web, December 25: Anthropic's AI sent developers 85,077 bug reports, and a quarter are fixed",
-          "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl"
-        },
-        {
-          "label": "Daniel Stenberg, November 18: curl on OSS Scanner (not opened by this tracker)",
-          "url": "https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/"
-        }
+        { "label": "Anthropic, December 22: OSS Scanner: Early results and updates", "url": "https://www.anthropic.com/research/oss-scanner-dec-2026" },
+        { "label": "The Hacker News, December 23: Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner", "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html" },
+        { "label": "The Next Web, December 25: Anthropic's AI sent developers 85,077 bug reports, and a quarter are fixed", "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl" },
+        { "label": "Daniel Stenberg, November 18: curl on OSS Scanner (not opened by this tracker)", "url": "https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/" },
+        { "label": "The Hacker News, January 1: weekly round-up, with OpenSSH's credit to OSS Scanner", "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html" }
       ],
       "history": [
-        {
-          "date": "2026-12-22",
-          "status": "unverified",
-          "note": "Anthropic's Frontier Red Team published early results for OSS Scanner (https://www.anthropic.com/research/oss-scanner-dec-2026), which launched on October 8. It reported 85,077 reports sent and 21,337 patched as of December 15."
-        },
-        {
-          "date": "2026-12-25",
-          "status": "unverified",
-          "note": "Entry added after reports by The Hacker News (https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html) and The Next Web (https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl). Set to unverified: the totals are Anthropic's own, no list of reports or fixes is published, and the sample review was arranged by Anthropic with unnamed experts. The Next Web's account of Daniel Stenberg's count for curl is an independent look at one project, and it does not confirm the headline totals."
-        }
+        { "date": "2026-12-22", "status": "unverified", "note": "Anthropic's Frontier Red Team published early results for OSS Scanner (https://www.anthropic.com/research/oss-scanner-dec-2026), which launched on October 8. It reported 85,077 reports sent and 21,337 patched as of December 15." },
+        { "date": "2026-12-25", "status": "unverified", "note": "Entry added after reports by The Hacker News (https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html) and The Next Web (https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl). Set to unverified: the totals are Anthropic's own, no list of reports or fixes is published, and the sample review was arranged by Anthropic with unnamed experts. The Next Web's account of Daniel Stenberg's count for curl is an independent look at one project, and it does not confirm the headline totals." },
+        { "date": "2027-01-01", "status": "unverified", "note": "Added OpenSSH's credit to the scanner, as reported by The Hacker News (https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html). It supports the scanner finding real bugs in one more project, but does not check Anthropic's totals, so the status stays at unverified." }
       ]
     },
     {
