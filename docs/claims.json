@@ -1,6 +1,37 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "claims": [
+    {
+      "id": "lupovis-numa-ai-agents-halopsa-probe",
+      "title": "AI agents probed HaloPSA's weak point weeks before the flaw was public",
+      "claim": "The security firm Lupovis says an AI agent tool called Numa tested a customer's HaloPSA IT support system on December 3 through the same entry point as the Halo2Shell flaw, 24 days before that flaw's details were public.",
+      "who": "Lupovis, a security firm",
+      "date": "2026-12-31",
+      "topic": "Security",
+      "status": "unverified",
+      "verdict": "The probing itself has some support: Halo, the maker, says the customer reported the activity at the time and that it switched off the ticket function on that system, The Next Web reports. That AI agents did the work rests on Lupovis, which says it obtained the operators' scripts, logs and saved replies from their server. Still missing: those files in a form others can check, and a named outside party confirming that AI agents ran the session. This tracker could not open Lupovis's report.",
+      "caveats": [
+        "Lupovis does not say the agents found or used the flaw. It writes \"We have no evidence it knew about the bug\", and says the operators never sent the two inputs that the Halo2Shell attack uses to reach an administrator key, as quoted by The Hacker News.",
+        "The Hacker News says the activity \"raises the possibility\" that an agent found the entry point by itself by sweeping the vendor's public list of API calls. That is an inference, not a finding.",
+        "What Lupovis describes: 1,506 requests sent without a login, of which 48 got an answer other than a refusal, and support tickets created without an account on December 3 with titles such as \"numa pentest probe\". An attempt to mint a login token and an attempt to crack a signing secret were both blocked, The Hacker News reports.",
+        "Lupovis describes Numa as a tool in which one AI agent attacks each target and a second checks its work, and assesses that a Russian-speaking operator runs it. The attribution is an assessment. Neither report names the AI model involved.",
+        "Halo says it found no evidence that the agents gained administrator access or saw customer data, and that they did not use the published flaw, so it treats the case as separate and has opened an investigation, The Next Web reports. Its statement concerns the activity, not whether AI carried it out.",
+        "Halo separately describes \"widespread automated scanning\" of its systems and names ARTEX, an AI hacking tool, according to The Next Web. That is a different claim, and it rests on Halo's word.",
+        "The attacks on Halo2Shell that began in late December are a separate matter. Halo has confirmed limited exploitation, and the US agency CISA has told civilian agencies to fix the flaw by January 3. Neither report ties those attacks to Numa.",
+        "This tracker could not open Lupovis's report, the earlier write-up on Numa that The Hacker News links, or Halo's status page. Its account comes from The Hacker News and The Next Web."
+      ],
+      "pushback": [],
+      "sources": [
+        { "label": "Lupovis: report on Numa and the anonymous tickets (not opened by this tracker)", "url": "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before" },
+        { "label": "Halo: status page on the incident (not opened by this tracker)", "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306" },
+        { "label": "The Hacker News, December 31: AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure", "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html" },
+        { "label": "The Next Web, January 1: US agencies must fix HaloPSA by 3 January, as AI tools hunt for ways in", "url": "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa" }
+      ],
+      "history": [
+        { "date": "2026-12-31", "status": "unverified", "note": "The Hacker News reported Lupovis's findings (https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)." },
+        { "date": "2027-01-02", "status": "unverified", "note": "Entry added after a second report, by The Next Web (https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa), which adds Halo's response. Set to unverified: Halo's account supports that the probing happened, but that AI agents did it rests on Lupovis's reading of files that this tracker could not open and that no outside party is reported to have checked. Not set to under review: this tracker could not confirm what evidence Lupovis has published. No specific objection by a named expert was found." }
+      ]
+    },
     {
       "id": "tesla-optimus-gen-3-no-teleop-video",
       "title": "Tesla's Optimus robots played football and moved a sofa with nobody controlling them",
@@ -288,7 +319,9 @@
         "This tracker did not run the code. It could not open Sutherland's own page, OfficeChai's analysis, or the reports by SiliconANGLE and The Decoder, so its account of the audit comes from Scientific American and The Next Web.",
         "On December 31 a user reported that 536 files contain long passages matching abc-lean, a repository the user links to Luke Sernau, and that 423 of them are identical. The user says abc-lean's notice names Anthropic as copyright holder and that this repository carries no matching credit. That is a complaint about credit and licence terms, not about the maths, and it does not show who posted the code. This tracker did not check the figures.",
         "On December 31 a user reported rebuilding the abc part of the code and rechecking it with Lean's own checker, with no failures. Another asked whether one definition covers only some of the functions it should, and put it as a question, not an error. Both used AI help. These are account names, not named experts, and this tracker did not check their work.",
-        "OpenAI published its own series on December 31, 39 papers on what it calls the arithmetic tensor curve. It claims overlapping results, including reciprocity for the general linear groups over number fields, the Grand Riemann Hypothesis and the generalized Ramanujan conjecture. OpenAI writes that proofs of some of the results \"have also been established elsewhere\" and that it makes \"no priority claim for those results\". It does not say which work it means. This is a second claim, itself unchecked, not a confirmation of this one."
+        "OpenAI published its own series on December 31, 39 papers on what it calls the arithmetic tensor curve. It claims overlapping results, including reciprocity for the general linear groups over number fields, the Grand Riemann Hypothesis and the generalized Ramanujan conjecture. OpenAI writes that proofs of some of the results \"have also been established elsewhere\" and that it makes \"no priority claim for those results\". It does not say which work it means. This is a second claim, itself unchecked, not a confirmation of this one.",
+        "On January 1 a user who signs as Filipe Bastos opened several issues on the definitions. One says the object the code calls a shtuka over the integers is a new definition under a standard name, and asks for it to be renamed or explained. Other users replied that this object feeds into at least two headline results, and he accepted that. A second issue says one definition of the Riemann hypothesis can be made to fail by a choice of parameter, but adds that \"the main theorems are not affected\". He alleges no error in a main result. This tracker does not know his standing in the field and did not check his work.",
+        "The same user points to a comment in one code file that refers to \"Alpöge–Anonymous–Claude's\" November 2026 work, and asks the author to state who wrote the repository and what part an AI system generated. The Next Web also reports a code comment naming \"Anonymous\", Alpöge and Claude. A comment in a file does not establish who posted the code, and the owner had not replied when this tracker read the issue."
       ],
       "pushback": [],
       "sources": [
@@ -309,7 +342,10 @@
         { "label": "constantterm/gln, issue 282: a user's rebuild and recheck of the abc part", "url": "https://github.com/constantterm/gln/issues/282" },
         { "label": "constantterm/gln, issue 281: a user's tests of the definitions behind one result", "url": "https://github.com/constantterm/gln/issues/281" },
         { "label": "OpenAI: history of its maths repository", "url": "https://github.com/openai/math/blob/main/history.md" },
-        { "label": "OpenAI: Lean notes for the arithmetic tensor curve papers", "url": "https://github.com/openai/math/blob/main/lean/docs/389.md" }
+        { "label": "OpenAI: Lean notes for the arithmetic tensor curve papers", "url": "https://github.com/openai/math/blob/main/lean/docs/389.md" },
+        { "label": "GitHub, January 1: a user's issue on the definition of shtukas", "url": "https://github.com/constantterm/gln/issues/291" },
+        { "label": "GitHub, January 1: a user's issue on a definition of the Riemann hypothesis", "url": "https://github.com/constantterm/gln/issues/301" },
+        { "label": "GitHub, January 1: a user's issue on the authorship comment in the code", "url": "https://github.com/constantterm/gln/issues/292" }
       ],
       "history": [
         { "date": "2026-12-29", "status": "review", "note": "The repository's two commits are dated December 29 (https://github.com/constantterm/gln/commits/main/). Its note carries the dates \"12/25/66–12/25/26\", which Scientific American links to the 60th anniversary of Robert Langlands's first ideas (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/). The magazine reported the claim the same day." },
@@ -319,7 +355,8 @@
         { "date": "2026-12-31", "status": "review", "note": "Re-checked. Two more user audits were posted (https://github.com/constantterm/gln/issues/235, https://github.com/constantterm/gln/issues/236). Neither reports an error in a main result. Scientific American (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) still describes Andrew Sutherland's audit as ongoing, and his own page could not be opened, so the status stays at under review." },
         { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. A user posted a complaint about uncredited code (https://github.com/constantterm/gln/issues/262). It does not concern whether the proof is right. No named expert has confirmed the statements or found an error in a source this tracker could open, and The Next Web's count of Andrew Sutherland's checks (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) has not changed, so the status stays at under review." },
         { "date": "2026-12-31", "status": "review", "note": "Re-checked in the evening. One user reported a clean rebuild of the abc part (https://github.com/constantterm/gln/issues/282) and another raised a question about a definition (https://github.com/constantterm/gln/issues/281). Neither is a named expert, and the reports by Scientific American and The Next Web show no new result from Andrew Sutherland's audit, so the status stays at under review." },
-        { "date": "2027-01-01", "status": "review", "note": "Re-checked. OpenAI published a series that claims overlapping results (https://github.com/openai/math/blob/main/history.md), with notes on a Lean formalisation (https://github.com/openai/math/blob/main/lean/docs/389.md). Neither page names this repository or an outside checker. Search results point to further progress in Andrew Sutherland's checks, but every page that gives it is on a host this tracker could not open. The status stays at under review." }
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked. OpenAI published a series that claims overlapping results (https://github.com/openai/math/blob/main/history.md), with notes on a Lean formalisation (https://github.com/openai/math/blob/main/lean/docs/389.md). Neither page names this repository or an outside checker. Search results point to further progress in Andrew Sutherland's checks, but every page that gives it is on a host this tracker could not open. The status stays at under review." },
+        { "date": "2027-01-02", "status": "review", "note": "Re-checked. A user who signs as Filipe Bastos questioned the definition of shtukas (https://github.com/constantterm/gln/issues/291) and one definition of the Riemann hypothesis (https://github.com/constantterm/gln/issues/301), and asked the author to clarify authorship (https://github.com/constantterm/gln/issues/292). He reports no error in a main result, and the owner has not replied. The reports by Scientific American (https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) and The Next Web (https://thenextweb.com/news/anonymous-langlands-proof-github-18-million-lines-lean) show no new result from Andrew Sutherland's audit, and his own page could not be opened. No named expert has confirmed the statements, so the status stays at under review." }
       ]
     },
     {
