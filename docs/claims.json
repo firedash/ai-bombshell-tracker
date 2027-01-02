@@ -2,6 +2,62 @@
   "updated": "2027-01-02",
   "claims": [
     {
+      "id": "claude-desktop-glistening-summit-browser-check",
+      "title": "Claude Desktop carried a second hidden check, built to fingerprint the browser and graphics hardware",
+      "claim": "Independent developers and press reports say Anthropic's Claude Desktop app carried a second undisclosed check, called \"Glistening Summit\", built to report browser details, graphics hardware and a canvas test result, and that Anthropic has since removed it.",
+      "who": "LiteLoaderCC, an unofficial plugin-tool project, and press reports",
+      "date": "2026-12-30",
+      "topic": "Safety",
+      "status": "review",
+      "verdict": "The code was there. The LiteLoaderCC developers published a search record showing it in the web code bundled with version 20.3155.2, switched off, and absent from later Mac and Windows builds, and The Hacker News separately reports that the check was removed. Nobody has shown that it ran or sent data: the developers write \"I did not observe it actually starting\". Still missing: a named outside party's check that this tracker could open, and any statement from Anthropic about what the check was for and whether it ever ran.",
+      "caveats": [
+        "The developers say the code sits in the copy of the claude.ai web code that ships inside the desktop app, not in the app's native code. They quote a code comment that reads \"Anti-fraud control for claude.ai sign-in\".",
+        "According to the developers, the collector reads \"browser/navigator properties, WebGL graphics renderer information, and a canvas test result\". The Hacker News says the check was \"designed to collect 23 data points about the browser and device\". Neither lists all the items.",
+        "In the shipped copy of version 20.3155.2 the switch that starts the check defaults to off, the developers say. Whether Anthropic turned it on for any user is not shown by anything this tracker opened.",
+        "The developers searched Mac builds 20.10192.0, 20.10192.1 and 20.10767.0 and Windows builds 20.10192.0 and 20.10192.1 and found none of the check's names. They add that this \"only shows that this version's static files no longer include that web code\", because web code and switches delivered from Anthropic's servers can change separately.",
+        "The developers were not the first to name the check. Their note calls it \"recently discussed\", and does not say who found it. The Hacker News credits nobody for the finding either.",
+        "Anthropic's help page on the earlier device check, as read by this tracker on January 2, does not mention this check, a browser report, or canvas or WebGL fingerprinting.",
+        "Search results show an Axios report of January 1 on this check. This tracker could not open it, so nothing here rests on it.",
+        "This tracker read the developers' report and their search record. It did not download or search the app packages itself.",
+        "This is separate from the device check tracked as claude-desktop-umber-finch-device-check and from the sharing of chat titles tracked as claude-mac-app-sift-chat-titles."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "LiteLoaderCC, GitHub: report on Claude's device checks, with a follow-up on Glistening Summit dated December 30",
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"
+        },
+        {
+          "label": "LiteLoaderCC, GitHub: search record for Glistening Summit",
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/glistening-summit/verification.json"
+        },
+        {
+          "label": "The Hacker News, December 29, later updated: Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+        },
+        {
+          "label": "Anthropic help page: Removing a fraud prevention test from Claude (does not mention this check)",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "label": "Axios, January 1: Anthropic's data scandal grows as more tracking tools surface (not opened by this tracker)",
+          "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "status": "review",
+          "note": "LiteLoaderCC published its follow-up check and search record (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md, https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/glistening-summit/verification.json). The date is the one given in the report."
+        },
+        {
+          "date": "2027-01-02",
+          "status": "review",
+          "note": "Entry added. The Hacker News also reports the check and its removal (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html). Set to under review: the search record is public (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/glistening-summit/verification.json), but no named outside party's check could be opened, Anthropic has not commented on this check in anything this tracker read (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), and nobody has shown that it ran. No specific objection by a named expert was found."
+        }
+      ]
+    },
+    {
       "id": "openai-cosmic-censorship-vacuum",
       "title": "An OpenAI model disproved cosmic censorship, Penrose's rule that black holes hide singularities",
       "claim": "OpenAI says an unreleased model proved that gravitational waves alone, in empty space, can collapse into a singularity that no black hole hides, so that both the weak and the strong form of Penrose's cosmic censorship conjecture fail.",
@@ -165,7 +221,8 @@
       ],
       "history": [
         { "date": "2026-12-31", "status": "review", "note": "jimmykane published the test on GitHub (https://github.com/openai/codex/issues/71902). Thibault Sottiaux of OpenAI confirmed a bug on X the same day, The Next Web reported (https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off)." },
-        { "date": "2027-01-01", "status": "review", "note": "Entry added after a second report, by The Hacker News (https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html). Set to under review: the test is public (https://github.com/openai/codex/issues/71902) and two outlets report OpenAI's confirmation (https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off), but this tracker could not open Sottiaux's posts or Mooth's report, so it has not read a confirmation first-hand. No specific objection by a named expert was found." }
+        { "date": "2027-01-01", "status": "review", "note": "Entry added after a second report, by The Hacker News (https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html). Set to under review: the test is public (https://github.com/openai/codex/issues/71902) and two outlets report OpenAI's confirmation (https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off), but this tracker could not open Sottiaux's posts or Mooth's report, so it has not read a confirmation first-hand. No specific objection by a named expert was found." },
+        { "date": "2027-01-02", "status": "review", "note": "Re-checked. The GitHub report (https://github.com/openai/codex/issues/71902) is still open, with no linked fix and no reply from an OpenAI employee on the page. The Next Web's report (https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off) cites no official OpenAI page, only Thibault Sottiaux's posts on X, which this tracker still could not open. Mooth's report could not be opened either. The status stays at under review." }
       ]
     },
     {
@@ -759,7 +816,7 @@
         "A separate complaint is not part of this claim. David Bellamy, an AI research scientist, said Claude Desktop also sent the titles of private chats to Sift, a fraud-detection company. Anthropic has since confirmed that titles were sent. It is tracked as claude-mac-app-sift-chat-titles.",
         "Wardle found that the check could read at least 37 details about a Mac, The Next Web reports. He read the code of one older version with help from an AI tool, could not open its encrypted part, and did not see a real report leave a Mac.",
         "Two Claude users sued Anthropic in a federal court in California on December 30, in a proposed class action with 11 claims, including invasion of privacy, The Next Web reports. No court has ruled on the claims.",
-        "The Hacker News now also describes a second check, named Glistening Summit, designed to collect 23 data points about the browser and device. It says that check has been removed from Claude Desktop version 20.10192.1.",
+        "The Hacker News now also describes a second check, named Glistening Summit, designed to collect 23 data points about the browser and device. It says that check has been removed from Claude Desktop version 20.10192.1. It is tracked as claude-desktop-glistening-summit-browser-check.",
         "Rahul Patil, who leads engineering at Anthropic, apologised publicly for this check and for the separate sharing of chat titles with Sift, and said the company had been \"too slow\" to tell users, The Next Web reports. This tracker could not open his post."
       ],
       "pushback": [
@@ -794,7 +851,8 @@
         { "date": "2026-12-31", "status": "review", "note": "Re-checked later the same day. The Next Web's updated report (https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) gives more of Patrick Wardle's findings, with their limits, and reports a proposed class action against Anthropic. Added two caveats. Wardle's own post still could not be opened, and nothing opened says he confirmed the user-name queries, so the status stays at under review." },
         { "date": "2027-01-01", "status": "review", "note": "Re-checked. The complaint about Sift now has its own entry, claude-mac-app-sift-chat-titles. Corrected the link for The Hacker News's account of it, which is now in a different article (https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html), and added that article's report of a second check. Patrick Wardle's own post still could not be opened, so the status stays at under review." },
         { "date": "2027-01-01", "status": "review", "note": "Re-checked later the same day. Anthropic confirmed the separate complaint about Sift (https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider), so that caveat was updated. The notice does not cover this device check, and Patrick Wardle's own post was not opened, so the status stays at under review." },
-        { "date": "2027-01-01", "status": "review", "note": "Re-checked a third time. The Next Web reported a public apology by Rahul Patil of Anthropic that covers this check (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). Added a caveat. An apology adds no new technical confirmation, and Patrick Wardle's own post still could not be opened, so the status stays at under review." }
+        { "date": "2027-01-01", "status": "review", "note": "Re-checked a third time. The Next Web reported a public apology by Rahul Patil of Anthropic that covers this check (https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy). Added a caveat. An apology adds no new technical confirmation, and Patrick Wardle's own post still could not be opened, so the status stays at under review." },
+        { "date": "2027-01-02", "status": "review", "note": "Re-checked. The second check, Glistening Summit, now has its own entry, claude-desktop-glistening-summit-browser-check. Anthropic's help page (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) still describes only this device check and the mobile test. Patrick Wardle's own post still could not be opened, so the status stays at under review." }
       ]
     },
     {
