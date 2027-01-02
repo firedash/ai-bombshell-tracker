@@ -2,6 +2,74 @@
   "updated": "2027-01-02",
   "claims": [
     {
+      "id": "openai-cosmic-censorship-vacuum",
+      "title": "An OpenAI model disproved cosmic censorship, Penrose's rule that black holes hide singularities",
+      "claim": "OpenAI says an unreleased model proved that gravitational waves alone, in empty space, can collapse into a singularity that no black hole hides, so that both the weak and the strong form of Penrose's cosmic censorship conjecture fail.",
+      "who": "OpenAI",
+      "date": "2026-12-31",
+      "topic": "Science",
+      "status": "review",
+      "verdict": "Six papers and a Lean formalisation are public, so the evidence can be inspected. Nobody independent has confirmed it: the papers are not peer reviewed, OpenAI's own Lean catalogue marks its review status as \"unchecked\", and The Next Web found no outside check. Still missing: a named relativity expert's check of the argument, and of whether the Lean statement matches what physicists mean by cosmic censorship.",
+      "caveats": [
+        "The first paper says it builds \"an open set of smooth vacuum data in four spacetime dimensions for which weak and strong cosmic censorship both fail\", and that no black hole forms. An open set means the result would survive small changes to the starting conditions. Earlier examples needed exact fine-tuning.",
+        "This is a mathematical statement about Einstein's equations, not an observation. It does not show that such objects exist in nature.",
+        "OpenAI's notes say Lean proves the joint failure of both conjectures. A Lean check shows that a proof follows from the definitions as written. It does not show that those definitions match the experts' meaning, The Next Web notes.",
+        "OpenAI's repository says the papers come from \"an unnamed internal OpenAI model\" and are best read as \"raw research data, rather than polished academic papers\". OpenAI is the only named author.",
+        "John Preskill of Caltech wrote on X that he is \"not completely sure, but (if correct)\" the result seems to settle in his and Kip Thorne's favour their 1997 bet with Stephen Hawking, as quoted by The Next Web. That is a conditional remark, not a check of the proof. Whether the result meets the bet's terms is still for experts to decide, The Next Web reports.",
+        "OpenAI has withdrawn work from this collection before. In October it withdrew three papers over a sign error and revised 14, The Next Web reports. Its history file shows no correction to these six papers so far.",
+        "The six papers arrived in a batch of 55 on December 31. The batch also claims Navier–Stokes blow-up and the grand Riemann hypothesis, which are noted under navier-stokes-unforced-blowup and openai-abc-schanuel-extended-rh.",
+        "This tracker read OpenAI's history file, the first paper's summary page, the Lean notes and the Lean catalogue. It did not check the proof or run the Lean code. It could not open Preskill's post, Interesting Engineering's report, or an alphaXiv page that search results describe as a response paper."
+      ],
+      "pushback": [],
+      "sources": [
+        {
+          "label": "OpenAI: history of its maths repository (December 31 entry)",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "label": "OpenAI: first paper of the series, with its summary and source",
+          "url": "https://github.com/openai/math/tree/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026"
+        },
+        {
+          "label": "OpenAI: Lean notes for the cosmic censorship papers",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/390.md"
+        },
+        {
+          "label": "OpenAI: catalogue of Lean formalisations, with its review status",
+          "url": "https://github.com/openai/math/blob/main/lean/formalization.yaml"
+        },
+        {
+          "label": "The Next Web, January 1: OpenAI's gravity proof may settle a 1997 bet against Stephen Hawking",
+          "url": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking"
+        },
+        {
+          "label": "Preskill, Thorne and Hawking: text of the 1997 bet (linked by The Next Web)",
+          "url": "https://www.preskill.caltech.edu/new_naked_bet.html"
+        },
+        {
+          "label": "Interesting Engineering: report on the 55 papers (not opened by this tracker)",
+          "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "status": "review",
+          "note": "OpenAI added six papers on vacuum gravitational collapse to its maths repository (https://github.com/openai/math/blob/main/history.md), with notes on a Lean formalisation (https://github.com/openai/math/blob/main/lean/docs/390.md)."
+        },
+        {
+          "date": "2027-01-01",
+          "status": "review",
+          "note": "The Next Web reported the claim and John Preskill's conditional remark about the 1997 bet (https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking). It found no independent check."
+        },
+        {
+          "date": "2027-01-02",
+          "status": "review",
+          "note": "Entry added after a second report, by Interesting Engineering, which this tracker could not open. Set to under review: the papers (https://github.com/openai/math/tree/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026) and the Lean notes (https://github.com/openai/math/blob/main/lean/docs/390.md) are public, but OpenAI's Lean catalogue marks its review status as \"unchecked\" (https://github.com/openai/math/blob/main/lean/formalization.yaml) and no named outside expert has confirmed the result. Preskill's remark is conditional and is not a confirmation. No specific objection by a named expert was found in a source this tracker could open."
+        }
+      ]
+    },
+    {
       "id": "lupovis-numa-ai-agents-halopsa-probe",
       "title": "AI agents probed HaloPSA's weak point weeks before the flaw was public",
       "claim": "The security firm Lupovis says an AI agent tool called Numa tested a customer's HaloPSA IT support system on December 3 through the same entry point as the Halo2Shell flaw, 24 days before that flaw's details were public.",
